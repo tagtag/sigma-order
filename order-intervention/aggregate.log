@@ -1,0 +1,74 @@
+
+======================================================================================================================
+token-level reversal
+======================================================================================================================
+model             corpus                    order          ft       U        r      p_exact    p_asym+cc     med_C     med_N
+LLaDA-8B-Base     fixed_text_Fable5.json    l2r             n    2957  -0.4086   3.7922e-07   6.0185e-07    2.8155    3.1599
+LLaDA-8B-Base     fixed_text_Fable5.json    l2r             Y    3555  -0.2890   3.7729e-04   4.1638e-04    2.7902    3.0334
+LLaDA-8B-Base     fixed_text_Fable5.json    r2l             n    3951  -0.2098   1.0203e-02   1.0410e-02    2.7423    2.9677
+LLaDA-8B-Base     fixed_text_Fable5.json    random:1        n    3365  -0.3270   5.4734e-05   6.5045e-05    2.8351    3.1701
+LLaDA-8B-Base     fixed_text_Fable5.json    random:2        n    3455  -0.3090   1.4064e-04   1.6077e-04    2.7708    3.0983
+LLaDA-8B-Base     fixed_text_GPT54.json     l2r             n    5566   0.1132   1.6740e-01   1.6705e-01    2.5984    2.5274
+LLaDA-8B-Base     fixed_text_GPT54.json     l2r             Y    5660   0.1320   1.0720e-01   1.0709e-01    2.4846    2.4602
+LLaDA-8B-Base     fixed_text_GPT54.json     r2l             n    5952   0.1904   1.9851e-02   2.0078e-02    2.4573    2.3563
+LLaDA-8B-Base     fixed_text_GPT54.json     random:1        n    5686   0.1372   9.3994e-02   9.3945e-02    2.7023    2.5917
+LLaDA-8B-Base     fixed_text_GPT54.json     random:2        n    6046   0.2092   1.0423e-02   1.0632e-02    2.7102    2.5498
+LLaDA-8B-Base     fixed_text_GPT56.json     l2r             n    2531  -0.4938   5.6215e-10   1.6244e-09    2.3675    2.7413
+LLaDA-8B-Base     fixed_text_GPT56.json     l2r             Y    2974  -0.4052   4.7769e-07   7.4563e-07    2.3341    2.6389
+LLaDA-8B-Base     fixed_text_GPT56.json     r2l             n    3182  -0.3636   6.7955e-06   8.9600e-06    2.2025    2.4765
+LLaDA-8B-Base     fixed_text_GPT56.json     random:1        n    3611  -0.2778   6.3764e-04   6.9221e-04    2.4178    2.6471
+LLaDA-8B-Base     fixed_text_GPT56.json     random:2        n    3531  -0.2938   2.9947e-04   3.3308e-04    2.4730    2.6838
+LLaDA-8B-Base     fixed_text_Gemini31.json  l2r             n    7026   0.4052   4.7769e-07   7.4563e-07    2.6633    2.3303
+LLaDA-8B-Base     fixed_text_Gemini31.json  l2r             Y    7028   0.4056   4.6494e-07   7.2714e-07    2.5974    2.2071
+LLaDA-8B-Base     fixed_text_Gemini31.json  r2l             n    7086   0.4172   2.0948e-07   3.4748e-07    2.5496    2.2071
+LLaDA-8B-Base     fixed_text_Gemini31.json  random:1        n    6978   0.3956   9.0623e-07   1.3530e-06    2.7282    2.4276
+LLaDA-8B-Base     fixed_text_Gemini31.json  random:2        n    6889   0.3778   2.8425e-06   3.9435e-06    2.7044    2.4635
+LLaDA-8B-Base     fixed_text_Opus46.json    l2r             n    4352  -0.1296   1.1376e-01   1.1363e-01    3.1633    3.2335
+LLaDA-8B-Base     fixed_text_Opus46.json    l2r             Y    4334  -0.1332   1.0403e-01   1.0393e-01    3.0555    3.1326
+LLaDA-8B-Base     fixed_text_Opus46.json    r2l             n    4347  -0.1306   1.1099e-01   1.1087e-01    2.9525    3.1084
+LLaDA-8B-Base     fixed_text_Opus46.json    random:1        n    4294  -0.1412   8.4749e-02   8.4742e-02    3.1329    3.1611
+LLaDA-8B-Base     fixed_text_Opus46.json    random:2        n    4372  -0.1256   1.2541e-01   1.2522e-01    3.0231    3.1354
+
+======================================================================================================================
+block-level reversal
+======================================================================================================================
+model             corpus                    order          ft       U        r      p_exact    p_asym+cc     med_C     med_N
+LLaDA-8B-Base     fixed_text_Fable5.json    l2r             n    6464   0.2928   3.1433e-04   3.4903e-04    0.2878    0.2080
+LLaDA-8B-Base     fixed_text_Fable5.json    l2r             Y    5662   0.1324   1.0613e-01   1.0603e-01    0.4389    0.3989
+LLaDA-8B-Base     fixed_text_Fable5.json    r2l             n    6670   0.3340   3.7375e-05   4.5184e-05    0.4152    0.3136
+LLaDA-8B-Base     fixed_text_Fable5.json    random:1        n    6218   0.2436   2.8059e-03   2.9315e-03    0.4353    0.3169
+LLaDA-8B-Base     fixed_text_Fable5.json    random:2        n    6193   0.2386   3.4329e-03   3.5713e-03    0.4318    0.3186
+LLaDA-8B-Base     fixed_text_GPT54.json     l2r             n    7058   0.4116   3.0878e-07   4.9750e-07    0.3601    0.2354
+LLaDA-8B-Base     fixed_text_GPT54.json     l2r             Y    7243   0.4486   2.1297e-08   4.2701e-08    0.6693    0.4775
+LLaDA-8B-Base     fixed_text_GPT54.json     r2l             n    8076   0.6152   3.3295e-15   5.7067e-14    0.6082    0.3865
+LLaDA-8B-Base     fixed_text_GPT54.json     random:1        n    6454   0.2908   3.4613e-04   3.8309e-04    0.5186    0.3978
+LLaDA-8B-Base     fixed_text_GPT54.json     random:2        n    7408   0.4816   1.5627e-09   4.0422e-09    0.5938    0.3630
+LLaDA-8B-Base     fixed_text_GPT56.json     l2r             n    5965   0.1930   1.8214e-02   1.8441e-02    0.3008    0.2379
+LLaDA-8B-Base     fixed_text_GPT56.json     l2r             Y    5838   0.1676   4.0542e-02   4.0723e-02    0.5124    0.4354
+LLaDA-8B-Base     fixed_text_GPT56.json     r2l             n    6585   0.3170   9.3069e-05   1.0815e-04    0.4084    0.3067
+LLaDA-8B-Base     fixed_text_GPT56.json     random:1        n    6304   0.2608   1.3621e-03   1.4478e-03    0.4768    0.3941
+LLaDA-8B-Base     fixed_text_GPT56.json     random:2        n    5782   0.1564   5.6076e-02   5.6197e-02    0.4172    0.3776
+LLaDA-8B-Base     fixed_text_Gemini31.json  l2r             n    7292   0.4584   1.0032e-08   2.1556e-08    0.3372    0.2193
+LLaDA-8B-Base     fixed_text_Gemini31.json  l2r             Y    7556   0.5112   1.2378e-10   4.2630e-10    0.5773    0.3894
+LLaDA-8B-Base     fixed_text_Gemini31.json  r2l             n    7626   0.5252   3.4909e-11   1.4071e-10    0.5354    0.3630
+LLaDA-8B-Base     fixed_text_Gemini31.json  random:1        n    7320   0.4640   6.4687e-09   1.4495e-08    0.5608    0.3582
+LLaDA-8B-Base     fixed_text_Gemini31.json  random:2        n    7082   0.4164   2.2150e-07   3.6586e-07    0.5223    0.3503
+LLaDA-8B-Base     fixed_text_Opus46.json    l2r             n    8541   0.7082   2.0871e-20   5.1131e-18    0.4150    0.1716
+LLaDA-8B-Base     fixed_text_Opus46.json    l2r             Y    7817   0.5634   8.7761e-13   5.9099e-12    0.5295    0.3233
+LLaDA-8B-Base     fixed_text_Opus46.json    r2l             n    7995   0.5990   2.0536e-14   2.5409e-13    0.4674    0.2751
+LLaDA-8B-Base     fixed_text_Opus46.json    random:1        n    7673   0.5346   1.4556e-11   6.5789e-11    0.4786    0.2485
+LLaDA-8B-Base     fixed_text_Opus46.json    random:2        n    7168   0.4336   6.4991e-08   1.1834e-07    0.4390    0.3080
+
+======================================================================================================================
+ORDER INVARIANCE of the block-level effect size r, per corpus
+  spread near zero -> the arrow is in the content
+  spread large     -> part of it is a generation-protocol artifact
+======================================================================================================================
+model             corpus                     n_orders    min r    max r   spread       sd     mean
+LLaDA-8B-Base     fixed_text_Fable5.json            4   0.2386   0.3340   0.0954   0.0451   0.2772
+LLaDA-8B-Base     fixed_text_GPT54.json             4   0.2908   0.6152   0.3244   0.1355   0.4498
+LLaDA-8B-Base     fixed_text_GPT56.json             4   0.1564   0.3170   0.1606   0.0714   0.2318
+LLaDA-8B-Base     fixed_text_Gemini31.json          4   0.4164   0.5252   0.1088   0.0448   0.4660
+LLaDA-8B-Base     fixed_text_Opus46.json            4   0.4336   0.7082   0.2746   0.1152   0.5688
+
+# wrote /workspace/results/order_intervention_summary.json
