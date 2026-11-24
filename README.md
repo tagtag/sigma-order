@@ -396,6 +396,16 @@ paper/
   make_tables_selftest.py   its checks, no measurements required
   check_paper.py            the relations a built PDF cannot show
   check_paper_selftest.py   proof that it catches each of them
+  check_pdf_text.py         what the built PDF itself shows, which no
+                            source check can see: a build older than
+                            the tables it quotes, a withdrawn word that
+                            survived into print, a macro whose value
+                            reaches no page
+  check_pdf_text.log        its output
+  check_pdf_text_selftest.py
+                            proof that it catches each of them
+  check_pdf_text_selftest.log
+                            its output
   glossary.txt              terms this paper settled on, and the banned ones
   apply_terms.py            the terminology table, applied once; kept so the
                             replacements are auditable rather than a diff

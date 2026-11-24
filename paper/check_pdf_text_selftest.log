@@ -1,0 +1,17 @@
+check_pdf_text_selftest.py
+------------------------------------------------------------------
+  PASS  title present                          no failure expected
+  PASS  title missing from PDF                 title failure expected
+  PASS  title absent from source               title failure expected
+  PASS  withdrawn word with budget 0 present   withdrawn failure expected
+  PASS  withdrawn word with budget 0 absent    no failure expected
+  PASS  budget exceeded warns, does not fail   warning, not failure
+  PASS  budget of - is skipped                 a budget of - is another check's business
+  PASS  distinctive values recognised          decimals of four characters or more, nothing else
+  PASS  macro value absent warns               warning naming the absent macro
+  PASS  all macro values present               48 is not distinctive; 0.0208 is
+  PASS  PDF newer than its inputs              no failure expected
+  PASS  a table newer than the PDF             this is the failure the file exists for
+  PASS  no PDF at all                          a missing PDF is a freshness failure
+------------------------------------------------------------------
+13/13 passed.

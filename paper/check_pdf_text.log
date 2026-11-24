@@ -1,0 +1,9 @@
+check_pdf_text.py: main.pdf
+------------------------------------------------------------------
+  ok    [fresh] main.pdf is newer than all 18 inputs.
+  ok    [title] the title in \title{} is in the PDF.
+  ok    [withdrawn] "bert-large" within budget (0 of 0).
+  ok    [withdrawn] "pseudo-log-likelihood" within budget (1 of 1).
+  warn  [macros] 7 of 108 distinctive macro values are nowhere in the PDF: BlkPctCCausal, BlkPctCMasked, CtrlSigMedian, CtrlSigMin, PctCGPTtwo, PctNGPTtwoXL, PctNQwen.  Each is either retired, and its definition should go, or meant to be printed and is not.
+------------------------------------------------------------------
+0 failure(s), 1 warning(s).

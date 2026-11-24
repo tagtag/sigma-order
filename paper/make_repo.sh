@@ -66,7 +66,8 @@ cp "$SRC/paper"/*.txt "$REPO/paper/" 2>/dev/null || true
 # would take build.log and the arXiv logs with it.  Named one by one, so
 # that a log added later and listed in the README fails check_readme.py
 # here rather than reaching a reader as a dangling line.
-for f in ceiling_resolution.log ceiling_gap.log; do
+for f in ceiling_resolution.log ceiling_gap.log \
+         check_pdf_text.log check_pdf_text_selftest.log; do
     [ -f "$SRC/paper/$f" ] && cp "$SRC/paper/$f" "$REPO/paper/"
 done
 # top-level scripts that belong to the repository rather than to one subtree
@@ -109,6 +110,13 @@ paper/*.log
 # ...and the one beside it, which records what the rise in the
 # ceiling-fraction gap is made of.  README.md names both.
 !paper/ceiling_gap.log
+# ...and the PDF audit's two.  One records what the built PDF itself
+# showed -- whether it is older than the tables it quotes, whether a
+# withdrawn word survived into print, whether a macro's value reaches
+# any page -- and the other that the audit catches each of those.
+# README.md names both.
+!paper/check_pdf_text.log
+!paper/check_pdf_text_selftest.log
 paper/main.pdf
 # the preview of the arXiv build, kept by make_arxiv.sh for checking
 paper/arxiv_main.pdf
