@@ -11,6 +11,8 @@
 #
 # What goes in:
 #   main.tex            the source
+#   cuted.sty           full-width material in two columns; shipped
+#                       because not every TeX installation has it
 #   tables/*.tex        generated tables and the prose macros (\input by name)
 #   figures/*.pdf       figures only as PDF; the .png copies are for screen
 #   anc/                ancillary files: the measurement and figure scripts,
@@ -169,6 +171,10 @@ rm -rf "$OUT" "$TGZ"
 mkdir -p "$OUT/tables" "$OUT/figures" "$OUT/anc"
 
 cp main.tex "$OUT/"
+# cuted.sty is shipped with the paper rather than relied on: the two
+# columns need its strip environment, and a TeX installation that
+# lacks it (the Kyoto ICR login nodes do) would otherwise stop here.
+cp cuted.sty "$OUT/"
 cp tables/*.tex "$OUT/tables/"
 cp figures/*.pdf "$OUT/figures/"
 

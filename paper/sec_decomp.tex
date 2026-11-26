@@ -98,7 +98,8 @@ being renormalised.
 
 Nothing here says the causal contribution is absent.  The rank test of
 Section~\ref{sec:blkord} separates the two label groups in
-\ContrastNRejecting\ of the \ContrastNCells\ (evaluator, corpus) cells at a
+\ContrastNRejecting\ of the \ContrastNCells\ (evaluator, corpus) cells ---
+\ContrastNEval\ evaluators by \ContrastNCorpora\ corpora --- at a
 Bonferroni threshold of $\ContrastBonferroni$.  A total of \ContrastNRejecting\ does not say how those cells fall across
 the AR ladder, so the breakdown is given: \ContrastRejectByEval, and
 Table~\ref{tab:blkcells} prints every cell.  The separation is not
@@ -115,7 +116,7 @@ expressed as a share of the authored distance.
 % where the table is read row by row; the first-citation distance grew
 % when 2.1's missing reference was ADDED, which this metric scores as a
 % regression.  Accepted as a WARN rather than moved.
-\begin{table}[tbp]
+\begin{table*}[tbp]
 \centering
 {\small\input{tables/tab_blkcells}}
 \caption{Every (evaluator, corpus) cell of the AR ladder.  Columns from the
@@ -132,7 +133,7 @@ $\Dblock$ column is the quantity Section~\ref{sec:capacity} reports a range
 of, and the denominators of the factor quoted in
 Section~\ref{sec:fixedtext}.}
 \label{tab:blkcells}
-\end{table}
+\end{table*}
 
 \paragraph{The median is one statistic of the contrast, and not a
 representative one.}
@@ -194,7 +195,7 @@ Table~\ref{tab:sweep} gives the separation at every intermediate cut.  The
 decomposition of Section~\ref{sec:decomp}, and the share it yields, remain
 median quantities and are reported as such throughout.
 
-\begin{table}[tbp]
+\begin{table*}[tbp]
 \centering
 \small
 \input{tables/tab_sweep}
@@ -211,9 +212,9 @@ Table~\ref{tab:tail}, which is the cut Section~\ref{sec:window} follows;
 it is not the widest, and this table is printed so that choice can be
 seen.}
 \label{tab:sweep}
-\end{table}
+\end{table*}
 
-\begin{table}[tbp]
+\begin{table*}[tbp]
 \centering
 \small
 \input{tables/tab_tail}
@@ -238,7 +239,7 @@ upper block and \TailZNRejecting\ in the lower, against $0.05$ expected by
 chance.  The per-cell $p$ values themselves are summarised rather than
 printed, because what the section uses from them is the count.}
 \label{tab:tail}
-\end{table}
+\end{table*}
 
 \subsection{Along the AR ladder the tail moves and the median does not}
 \label{sec:window}
@@ -308,7 +309,7 @@ counts, and any trend on it is offered as a trend over those
 \TrendNEval\ points.  An AR ladder of \TrendNEval\ is also why the one trend this section does
 report is reported carefully, below.
 
-\begin{table}[tbp]
+\begin{table*}[tbp]
 \centering
 \input{tables/tab_saturation}
 \caption{How far each evaluator has already driven an authored arrangement
@@ -334,7 +335,7 @@ not its width, for the reason Section~\ref{sec:resolution} gives about the
 midrank.  It is also not the ratio of the two medians printed beside it;
 those are medians of different per-corpus quantities.  }
 \label{tab:saturation}
-\end{table}
+\end{table*}
 
 That exact floor also fixes what the other correlations in this section can
 be asked to say, and we state the rule once and keep to it.  A null with

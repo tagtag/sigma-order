@@ -9,16 +9,19 @@
 %
 % Build:  sh build_paper.sh
 % =====================================================================
-\documentclass[11pt]{article}
+\documentclass[10pt,twocolumn]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=0.8in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{microtype}
+% full-width material in place, for the two tabulars that are
+% introduced by the sentence above them and so cannot float
+\usepackage{cuted}
 
 % Line numbers for the read-through.  Every revision item so far has been
 % addressed by a main.tex line number, which is not visible to anyone
@@ -164,142 +167,38 @@ Tokyo, Japan\\
 \maketitle
 
 \begin{abstract}
-For an ensemble of trajectories the fluctuation theorems give the entropy
-production $\sigma$ both its meaning and its zero: $\langle e^{-\sigma}
-\rangle = 1$, so $\langle \sigma \rangle \geq 0$ by Jensen's inequality, and
-$\sigma$ vanishes precisely when the dynamics is reversible.
-The same expression has recently been evaluated~\cite{sagawa2026} on a single
-fixed text ---
-$\Delta = [\log P(x) - \log P(\tilde{x})]/L$, for a text $x$ of $L$ tokens and
-$\tilde{x}$ the same text with its own order reversed --- and read as an
-entropy production separating causally ordered prose from prose whose
-sentence order is arbitrary.  The reported separation is obtained by
-reversing the text's sentence blocks, not its tokens: Ref.~\cite{sagawa2026}
-reports the token reversal to be dominated by a syntactic artifact, and
-coarse-grains to blocks in response to that artifact, and
-Section~\ref{sec:fixedtext} measures both reversals on the same texts.
-A single
-text is neither a distribution over trajectories nor a dynamics.  The
-theorems supply the zero and the sign for an average under the model's own
-distribution, and the texts at issue were produced by other models, not by
-the \emph{evaluator}, the model that scores
-them (Section~\ref{sec:notareversal}).  No theorem
-fixes where the zero of a quantity evaluated on a fixed text lies.  The expression carries
-over from an ensemble of trajectories to a fixed text; its zero does not
-carry over.
-Ref.~\cite{sagawa2026} reads its quantity in two settings, and this paper
-disputes one of them.  In the \emph{ensemble reading}, on trajectories the
-model itself generated, the fluctuation theorem applies and the average is
-non-negative; nothing here disputes it.  Every objection below to the
-quantity is to the \emph{fixed-text reading}, on texts prepared by other
-models, which is the setting applied to the corpora re-measured here.  What
-the labels record is a separate question, about the corpora rather than
-about the quantity, and Section~\ref{sec:construct} weighs it on its own.
+For an ensemble of trajectories the fluctuation theorems fix the entropy
+production's zero.  The same expression was recently
+evaluated~\cite{sagawa2026} on one fixed text, $\Delta = [\log P(x) - \log
+P(\tilde{x})]/L$ with $\tilde{x}$ the text reversed, and read as an entropy
+production separating causal from arbitrary sentence order.  A single text
+is neither a distribution nor a dynamics, and these came from other models.
+No theorem fixes that zero for a fixed text: the expression carries over
+from an ensemble, its zero does not.
 
-We supply a zero from an exact antisymmetry instead.  Score a text's $n$
-sentences in all $n!$ orders: those values are the text's
-\emph{permutation set}.  From here the reversal rearranges the
-sentence blocks rather than the tokens.  That is the coarse-graining
-Ref.~\cite{sagawa2026} adopts, and every number below is read on it.  Reversal carries the
-order $\pi$ to
-$\pi \circ \mathrm{rev}$, a measure-preserving involution on the symmetric
-group, so $\Delta(\pi) = -\Delta(\pi \circ \mathrm{rev})$ identically and the
-set of values is centred at zero for any score whatever.  A text's
-\emph{authored arrangement} is the order it came in; every text here was
-produced by a language model, so the word names an order and not an act of
-authorship.  Its \emph{midrank} --- where its own $\Delta$ falls among the
-$n!$ values --- is then unitless, bounded, and exactly $0.50$ for a score
-blind to sentence order, and it uses no causal labels.  The
-decomposition referred to that $0.50$ null does use them.  Taking them at face
-value --- granting that they record whether the sentences stand in a causal
-sequence --- the decomposition runs across an autoregressive
-(AR) ladder of \TrendNEval\ evaluators, from $\ParamsGPTtwo$ to $\ParamsQwen$ parameters.
-Between $\ShareZMin\%$ and $\ShareZMax\%$ of the median midrank's distance
-from the $0.50$ null is attributable to causal order, and the rest to the
-arrangement simply being the order the passage was produced in.  That figure is in the
-ceiling-free
-normalisation of Section~\ref{sec:resolution}: the distance in standard
-deviations of the permutation set, which has no upper bound and so cannot
-saturate.  The figure this paper quotes for a size is that one.  In midrank
-units the same share is $\ShareEvalMin\%$ to $\ShareEvalMax\%$, which is the
-form the grid argument below is read in.  That
-part separates the two label groups in \ContrastNRejecting\ of the
-\ContrastNCells\ (evaluator, corpus) cells --- \ContrastNEval\ evaluators by
-\ContrastNCorpora\ corpora --- at
-$0.05/\ContrastNCells = \ContrastBonferroni$, worst cell
-$p = \ContrastPWorst$, and is
-\CausalCompStepsMin\ to \CausalCompStepsMax\ steps of the $1/2n!$ grid the
-statistic lives on, measured on a midrank that is bounded above and
-already near its ceiling, so what the median
-establishes is that the two label groups differ and not by how much.  That part stays
-there at every rung of the AR ladder,
-over a \TrendCapSpan-fold range of parameters.  Nothing we measure shows
-the gap between an authored arrangement's midrank and the ceiling of $1.00$
---- the fraction of arrangements that still score above it --- narrowing as
-that parameter count grows.  The same contrast read at higher midranks
-behaves differently.  No evaluator separates the groups by more
-than $\TailBelowOnsetMax$ points below a midrank of $\TailOnsetThr$, and
-from there up every one of them does; in the tail, where an
-authored arrangement is the strict maximum over all $n!$, the causal group
-reaches it $\TailDiffGPTtwo$ to $\TailDiffQwen$ points more often than the
-non-causal group, as a median over corpora and across the \TrendNEval\
-evaluators.  A second statistic reads the same contrast in the ceiling-free form.  Take
-the non-causal group's own $\TailZQ$th percentile, and count the share of
-causal texts above it.  Read that way the separation grows monotonically
-along the AR ladder, from
-$\TailZGPTtwo\%$ to $\TailZQwen\%$ against a null of $\TailZNull\%$
-($\rho = \TailZTrendRho$ over \TrendNEval\ evaluators; $p = \TailZTrendP$,
-which is the smallest two-sided value \TrendNEval\ points admit, and is not
-corrected for the other correlations the same section runs).  Higher up the AR ladder an evaluator does not rank the
-median causal text further above its own rearrangements; it puts more
-causal texts at the very top.  All of this is measured on
-Ref.~\cite{sagawa2026}'s own corpora, which are prose that language models
-produced; Section~\ref{sec:authoredspecial} says
-what that provenance leaves open about the authored component, and what it
-leaves untouched.
+We supply one from an exact antisymmetry.  Scoring a text's $n$ sentences in
+all $n!$ orders, reversal is a measure-preserving involution on those
+orders, so $\Delta$ is odd under it and the values are centred at zero for
+any score.  The authored arrangement's midrank is then unitless, bounded,
+and $0.50$ for an order-blind score.  Across \TrendNEval\ autoregressive
+evaluators from $\ParamsGPTtwo$ to $\ParamsQwen$ parameters, taking the
+prompt-defined labels at face value, $\ShareZMin\%$ to $\ShareZMax\%$ of the median
+midrank's distance from that null is attributable to causal order and the
+rest to its being the order the passage was produced in.
 
-The question the thermodynamic reading poses needs a comparison whose zero
-holds on the text being read, and for a fixed text one can be constructed
-and measured.
-For a masked model the any-order chain rule gives a genuine log-probability,
-and taking its left-to-right and right-to-left orders for \emph{the same}
-text gives two assembly orders of one text,
-$\sigma = [\log P_{\mathrm{l2r}}(x) - \log P_{\mathrm{r2l}}(x)]/L$.  That
-defines $\sigma$ for the class; what this paper measures is $\sigma$ on two
-masked evaluators.  It vanishes identically whenever the model's
-conditionals come from a joint.
-A masked model's conditionals need not come from a joint: it supplies a
-distribution for each unmasking order, and no single one of them covers all
-orders.  That failure to derive from one joint is what we call the
-evaluator's \emph{incompatibility}.  Where the identity holds, $\sigma$ is
-the same number, zero, whatever the text; where it fails, what the range
-carries is that incompatibility.  An
-autoregressive evaluator cannot supply the conditionals on the future this
-comparison asks for, which is why $\Delta$ stands in its place.  Measured on two masked evaluators over
-$\FbNCorpora$ corpora, $\sigma$ places the authored arrangement
-$\FbAuthoredStepsLLaDA$ grid steps from the null under one and
-$\FbAuthoredStepsBertBase$ under the other, on identical texts, while the
-causal contrast keeps the same sign in $\FbNNegative$ of $\FbNCells$ cells
-and reaches significance in $\FbNSurviving$ of them after a correction for
-multiplicity.  The measurement therefore says what the identity predicted
-it would: what $\sigma$ reports is the evaluator, not the text, and a contrast it did show would be a contrast in how much of that
-incompatibility a text exposes.
-
-The question the thermodynamic reading poses is whether a fixed text has an
-entropy production: a number that is a property of the text and has a zero.
-Neither quantity answers it, and for different reasons.  $\Delta$ reverses the text, which moves to another point
-of the same law and leaves a fixed text without an origin.  That much
-follows from the structure of the theorems and needs no measurement.  What
-the measurement adds is that what $\Delta$ does separate is mostly the order
-the passage was produced in.  $\sigma$ reverses
-the order in which the model assembles the text, with the text
-held fixed, and Eq.~\eqref{eq:fbzero} gives that an origin, so its value
-reports the evaluator's incompatibility rather than the text; that too
-follows from the identity, before anything is measured.  What survives is the permutation set --- a reference configuration
-supplied by an \emph{antisymmetry} rather than by a theorem --- and the
-identity that makes $\sigma$ vanish wherever the conditionals derive from a
-joint.
+A masked model supplies a comparison whose zero holds: the any-order
+chain rule gives a log-probability, and one text's left-to-right and
+right-to-left assembly orders give $\sigma$.  Both run from the empty
+sequence to the same text, so neither is the other's time reverse.  $\sigma$
+vanishes identically whenever the evaluator's conditionals come from a
+joint, so a non-zero reading reports the evaluator, not the text.  Neither
+is a fixed-text entropy production, for different reasons.
 \end{abstract}
+
+\vspace{0.5em}
+\noindent\textbf{Keywords:} stochastic thermodynamics; entropy production;
+fluctuation theorems; language models; permutation test; masked language
+models
 
 % =====================================================================
 \input{sec_intro}
@@ -351,7 +250,7 @@ turns over when only the reversal operation is changed is not measuring
 that contrast, so the block-level analysis is the one followed from here
 on, and $\Dtok$ appears only in Table~\ref{tab:token}.
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering
 \input{tables/tab_token}
 \caption{Token reversal and block reversal side by side on the same texts,
@@ -365,7 +264,7 @@ in \NTokLarger\ of \NTokCells\ cells, and $r$ is negative --- the
 non-causal texts scoring higher --- in \NTokNegAR\ of the
 \NTokNegARTot\ cells of this table, and small and positive in the rest.  Nothing else in this paper reads $\Dtok$.}
 \label{tab:token}
-\end{table}
+\end{table*}
 
 \subsection{What a reversal of a fixed text is, and is not}
 \label{sec:notareversal}
@@ -402,12 +301,12 @@ the distribution those trajectories are drawn from.
 
 One functional, read in two settings, and this paper names them apart:
 \begin{align}
-\textit{the ensemble reading:}\quad
-  &\mathbb{E}_{P_c}\!\left[\log \frac{P(x)}{P(Rx)}\right] \;\ge\; 0 ,
+&\textit{the ensemble reading:} \notag\\
+&\qquad \mathbb{E}_{P_c}\!\left[\log \frac{P(x)}{P(Rx)}\right] \;\ge\; 0 ,
   \label{eq:ensembleread}\\[2pt]
-\textit{the fixed-text reading:}\quad
-  &\log \frac{P(x)}{P(Rx)} \quad \text{for a single } x ,
-   \text{ with no average taken.}
+&\textit{the fixed-text reading:} \notag\\
+&\qquad \log \frac{P(x)}{P(Rx)} \quad \text{for a single } x ,
+   \text{ no average taken.}
   \label{eq:fixedtextread}
 \end{align}
 Equation~\eqref{eq:ensembleread} is Ref.~\cite{sagawa2026}'s Section~V~A
@@ -623,7 +522,9 @@ from one with a reading from the other.
 The paper asks the reader to hold the two apart for its whole length, so
 here they are together once.
 
-\begin{center}
+\begin{strip}
+\centering
+\small
 \begin{tabular}{lll}
 \toprule
  & $\Delta$, Eq.~\eqref{eq:delta} & $\sigma$, Eq.~\eqref{eq:fb} \\
@@ -663,7 +564,7 @@ what was measured   & significant in \ContrastNRejecting\ of
                     & \quad comparisons \\
 \bottomrule
 \end{tabular}
-\end{center}
+\end{strip}
 
 The last two rows are the ones most easily collapsed.  Neither quantity is
 claimed to be unable to separate the sets --- $\Delta$ separates them in the
@@ -679,7 +580,9 @@ measured.
 \subsection{Evaluators}
 Two instruments, two disjoint sets of evaluators.  Section~\ref{sec:scope}
 gives the reason the sets cannot overlap; here is what is in them.
-\begin{center}
+\begin{strip}
+\centering
+\small
 \begin{tabular}{llll}
 \toprule
 model & parameters & direction & role \\
@@ -694,7 +597,7 @@ model & parameters & direction & role \\
 \texttt{GSAI-ML/LLaDA-8B-Base}~\cite{llada} & $\ParamsLLaDA$   & masked & $\sigma$: trained at all of them \\
 \bottomrule
 \end{tabular}
-\end{center}
+\end{strip}
 
 One word has to be reserved before anything else.  An autoregressive model is
 commonly said to use \emph{causal} attention, and the texts under study carry
@@ -800,10 +703,11 @@ Writing the definition out at both members of that pair, for any score $S$ ---
 the evaluator's score of Section~\ref{sec:scope}, or any other function of a
 token sequence ---
 \begin{equation}
-\Delta_S(\pi) = \frac{S(x_\pi) - S(x_{\pi\circ\mathrm{rev}})}{L},
-\qquad
+\begin{aligned}
+\Delta_S(\pi) &= \frac{S(x_\pi) - S(x_{\pi\circ\mathrm{rev}})}{L},\\
 \Delta_S(\pi\circ\mathrm{rev})
-  = \frac{S(x_{\pi\circ\mathrm{rev}}) - S(x_\pi)}{L} ,
+  &= \frac{S(x_{\pi\circ\mathrm{rev}}) - S(x_\pi)}{L} ,
+\end{aligned}
 \label{eq:pair}
 \end{equation}
 which are the same two numbers subtracted in the opposite order.  The two
@@ -1066,7 +970,7 @@ This reaches the authored component and stops there.  The causal component
 is a difference between two groups produced the same way, so an effect
 common to both subtracts out of it.
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering
 \input{tables/tab_decomposition}
 \caption{Decomposition of the within-text distance from the $0.50$ null into
@@ -1091,9 +995,9 @@ nothing either way at that $n$.  Section~\ref{sec:resolution} is where that
 belongs: a quantity measured in the room a bounded statistic leaves does not
 have a share that survives renormalisation.}
 \label{tab:decomposition}
-\end{table}
+\end{table*}
 
-\begin{figure}[tbp]
+\begin{figure*}[tbp]
 \centering
 \includegraphics[width=\textwidth]{fig1_block_order.pdf}
 \caption{Where the authored arrangement sits among all orders of the same text, by
@@ -1111,7 +1015,7 @@ it does not close as the AR ladder is climbed --- it is $\CausalGPTtwo$ at
 \CausalCompStepsMin--\CausalCompStepsMax\ steps
 of that same grid at every evaluator (Section~\ref{sec:resolution}).  The gap between the non-causal series and the ceiling of $1.00$ goes from $\RoomGPTtwo$ to $\RoomQwen$, which is \AuthoredCompSpanSteps\ steps of the same grid, so it does not measurably close either (Section~\ref{sec:window}).  Bars are bootstrap $95\%$ intervals of the median.}
 \label{fig:blkord}
-\end{figure}
+\end{figure*}
 
 \subsection{$\Delta$ has neither a stable scale, nor a sign, nor an origin}
 \label{sec:capacity}
@@ -1530,7 +1434,10 @@ architecture and scale at once (Section~\ref{sec:fbresult}).
 All code and all measured values are available at \repoline, including the
 per-text JSON behind every table, the self-tests described below, and the
 scripts that build this document.  The same files are attached to this
-submission as ancillary material.
+submission as ancillary material.  The release this paper was prepared
+from is archived at \url{https://doi.org/10.5281/zenodo.24549561}, which is the
+persistent identifier for the deposit and resolves to every released
+version of it.
 
 Every number in this paper, in the tables and in the running text alike, is
 generated by \fn{make_tables.py} from the measurement JSON files, and every
@@ -1577,14 +1484,6 @@ column exactly before giving each of them the second route.
 
 \section*{Acknowledgments}
 
-The author used two AI assistants in preparing this paper and records
-their use here.  Claude (Anthropic, claude-opus-5) assisted in
-drafting and revising the text, in a sentence-by-sentence review of the
-manuscript that produced most of the corrections it went through, and in
-writing several of the verification scripts distributed with it.
-ChatGPT (OpenAI, GPT-6) gave a critical reading of a late draft.
-Neither was used to produce any measurement or any figure.
-
 Every number in this paper comes from the author's own code, run on the
 author's machines, and every quoted value was checked against the script
 that generates it.  The author directed the work, accepted or rejected
@@ -1613,8 +1512,8 @@ for a site,
 \begin{equation}
 w(x \to y) \;=\;
   \begin{cases}
-    \dfrac{1}{L}\, p_\theta\!\left(y_k \mid x_{-k}\right)
-      & \text{if $x$ and $y$ differ at site $k$ alone},\\[1.8ex]
+    \frac{1}{L}\, p_\theta(y_k \mid x_{-k})
+      & \text{$x,y$ differ at $k$ alone},\\[1.2ex]
     0 & \text{otherwise},
   \end{cases}
 \label{eq:glauber}
@@ -1721,10 +1620,11 @@ w_{\mathrm{emit}}(x \to y) \;=\; \frac{1}{L}\, p_\theta(y_k \mid x_{-k}) ,
 and the \emph{recovered} route builds a joint $Q$ over whole sequences from
 the same model and renormalises it at site $k$,
 \begin{equation}
-w_{\mathrm{rec}}(x \to y) \;=\; \frac{1}{L}\, p_Q(y_k \mid x_{-k}) ,
-\qquad
-p_Q(y_k \mid x_{-k}) \;=\;
+\begin{aligned}
+w_{\mathrm{rec}}(x \to y) &\;=\; \frac{1}{L}\, p_Q(y_k \mid x_{-k}) ,\\
+p_Q(y_k \mid x_{-k}) &\;=\;
   \frac{Q(x_{-k}, y_k)}{\sum_{v} Q(x_{-k}, v)} .
+\end{aligned}
 \label{eq:wrec}
 \end{equation}
 An autoregressive model has no emitted route, so the autoregressive row of
@@ -1807,7 +1707,7 @@ artefact.
 \centering
 % One panel now, 3.4in wide: \textwidth would upscale it to 6.5in and
 % enlarge every label by the same factor.
-\includegraphics[width=0.52\textwidth]{fig2_capacity.pdf}
+\includegraphics[width=\columnwidth]{fig2_capacity.pdf}
 \caption{$\sigEP$ of Eq.~\eqref{eq:sigep}, the entropy production of the chain
 induced by a model's own conditionals, in the exactly solvable system.  An
 autoregressive model sits on zero by construction, to within $\ToySigmaAR$,
@@ -1821,7 +1721,7 @@ with the comparison it belonged to.}
 \label{fig:capacity}
 \end{figure}
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering
 \input{tables/tab_capacity}
 \caption{Capacity sweep in the exactly solvable system
@@ -1837,12 +1737,12 @@ the \emph{loss} column is not comparable between the two rows, the two
 objectives differing in what they condition on; the masked rows are what conditionals belonging to no joint
 produce instead.}
 \label{tab:capacity}
-\end{table}
+\end{table*}
 
 % Placed after the capacity table, not before it: LaTeX fills float
 % slots in source order, and this one sitting first pushed
 % Table~\ref{tab:capacity} three pages past its first citation.
-\begin{table}[t]
+\begin{table*}[t]
 \centering
 \input{tables/tab_bayesroute}
 \caption{The route, controlled for.  One masked model at each width of
@@ -1863,7 +1763,7 @@ The emitted column reproduces Table~\ref{tab:capacity} exactly, same seed and
 same training call, so the comparison is within one model rather than between
 two.}
 \label{tab:bayesroute}
-\end{table}
+\end{table*}
 
 
 % The appendix's own floats were deferred past the bibliography:
@@ -1872,6 +1772,19 @@ two.}
 \clearpage
 
 \bibliographystyle{unsrt}
+\section*{Declaration of generative AI and AI-assisted technologies in the
+manuscript preparation process}
+
+During the preparation of this work the author used Claude (Anthropic,
+claude-opus-5) to assist in drafting and revising the text, in a
+sentence-by-sentence review of the manuscript that produced most of the
+corrections it went through, and in writing several of the verification
+scripts distributed with it; and ChatGPT (OpenAI, GPT-6) for a critical
+reading of a late draft.  Neither was used to produce any measurement or any
+figure.  After using these tools the author reviewed and edited the content
+as needed and takes full responsibility for the content of the published
+article.
+
 \begin{thebibliography}{9}
 \bibitem{sagawa2026}
 T. Sagawa,

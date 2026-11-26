@@ -389,6 +389,10 @@ bert-affinity/
 check_readme.py             this README against the repository it describes
 paper/
   main.tex                  the paper
+  cuted.sty                 the strip environment, which sets the two
+                            tabulars that stand in running text across
+                            both columns; shipped with the paper so the
+                            source builds where TeX lacks it
   sec_intro.tex             Section 1
   sec_decomp.tex            Sections 5.2-5.4
   sec_truesigma.tex         Section 6, the assembly-order quantity
