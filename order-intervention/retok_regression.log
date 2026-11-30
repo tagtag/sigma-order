@@ -1,0 +1,6 @@
+gpt2 without leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 1800/1800 differ, mean 2.0 positions apart
+gpt2 with leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 0/1800 differ
+bert-base-uncased without leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 0/1800 differ
+bert-base-uncased with leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 0/1800 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 1800/1800 differ, mean 2.0 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 100 texts | orders starting with A: 0/600 differ | other orders: 0/1800 differ

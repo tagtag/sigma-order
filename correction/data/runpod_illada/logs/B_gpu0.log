@@ -1,0 +1,117 @@
+--- GPU 0: graphcorpus, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 153.36it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_graphcorpus
+# shard 0/2: 344 texts
+#   20/344  485s
+#   40/344  987s
+#   60/344  1421s
+#   80/344  1870s
+#   100/344  2268s
+#   120/344  2645s
+#   140/344  3030s
+#   160/344  3412s
+#   180/344  3817s
+#   200/344  4300s
+#   220/344  4810s
+#   240/344  5222s
+#   260/344  5658s
+#   280/344  6070s
+#   300/344  6460s
+#   320/344  6849s
+#   340/344  7235s
+# 344 texts, 0 skipped, 0 degenerate, 7309s
+# median percentile  causal 0.4792   non-causal 0.5208
+# rank-biserial r = -0.071   p = 0.258
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus__0-2.json
+--- GPU 0: graphcorpus_gpt, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 164.66it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_graphcorpus_gpt
+# shard 0/2: 80 texts
+#   20/80  425s
+#   40/80  869s
+#   60/80  1252s
+#   80/80  1642s
+# 80 texts, 0 skipped, 0 degenerate, 1642s
+# median percentile  causal 0.4167   non-causal 0.5417
+# rank-biserial r = -0.166   p = 0.203
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus_gpt__0-2.json
+--- GPU 0: Opus46, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 156.47it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_Opus46
+# shard 0/2: 100 texts
+#   20/100  167s
+#   40/100  379s
+#   60/100  609s
+#   80/100  857s
+#   100/100  1137s
+# 100 texts, 0 skipped, 0 degenerate, 1137s
+# median percentile  causal 0.5417   non-causal 0.4792
+# rank-biserial r = +0.162   p = 0.163
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__Opus46__0-2.json
+--- GPU 0: GPT54, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 153.70it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_GPT54
+# shard 0/2: 100 texts
+#   20/100  131s
+#   40/100  253s
+#   60/100  395s
+#   80/100  516s
+#   100/100  651s
+# 100 texts, 0 skipped, 0 degenerate, 651s
+# median percentile  causal 0.2917   non-causal 0.5208
+# rank-biserial r = -0.298   p = 0.0102
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__GPT54__0-2.json
+--- GPU 0: GPT56, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 162.28it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_GPT56
+# shard 0/2: 100 texts
+#   20/100  196s
+#   40/100  386s
+#   60/100  552s
+#   80/100  705s
+#   100/100  875s
+# 100 texts, 0 skipped, 0 degenerate, 875s
+# median percentile  causal 0.5208   non-causal 0.5625
+# rank-biserial r = +0.002   p = 0.989
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__GPT56__0-2.json
+--- GPU 0: Gemini31, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 157.00it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_Gemini31
+# shard 0/2: 100 texts
+#   20/100  150s
+#   40/100  296s
+#   60/100  434s
+#   80/100  579s
+#   100/100  733s
+# 100 texts, 0 skipped, 0 degenerate, 733s
+# median percentile  causal 0.3958   non-causal 0.5208
+# rank-biserial r = -0.169   p = 0.145
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__Gemini31__0-2.json
+--- GPU 0: Fable5, shard 0/2 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+# no masked-LM head (ValueError); falling back to AutoModel
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 167.35it/s]
+# model=GSAI-ML/iLLaDA-8B-Base  mask_id=5  device=cuda  corpus=fixed_text_Fable5
+# shard 0/2: 100 texts
+#   20/100  196s
+#   40/100  397s
+#   60/100  588s
+#   80/100  769s
+#   100/100  973s
+# 100 texts, 0 skipped, 0 degenerate, 973s
+# median percentile  causal 0.5208   non-causal 0.4167
+# rank-biserial r = +0.136   p = 0.242
+# wrote /workspace/prefix2_send/runpod_all/results_sigma/sigfb_iLLaDA-8B-Base__Fable5__0-2.json
+GPU 0 phase B done

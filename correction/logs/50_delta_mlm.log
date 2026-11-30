@@ -1,0 +1,44 @@
+# 50_delta_mlm   2026-11-30 11:03:52   host fe1
+# step md5 370973fe1239db69aef07593fddab411
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+== LLaDA-graph
+  log P from l2r : written-order midrank causal 0.729 non-causal 0.479  r +0.368 p 6.0e-17 | raw Delta(written) median causal +0.0720 non-causal -0.0077, Welch p 5.9e-17  (n 338/350)
+  log P from r2l : written-order midrank causal 0.729 non-causal 0.521  r +0.274 p 4.6e-10 | raw Delta(written) median causal +0.0826 non-causal +0.0054, Welch p 1.5e-09  (n 338/350)
+  log P from mean: written-order midrank causal 0.771 non-causal 0.521  r +0.381 p 5.0e-18 | raw Delta(written) median causal +0.0696 non-causal +0.0064, Welch p 3.8e-25  (n 338/350)
+== LLaDA-gpt
+  log P from l2r : written-order midrank causal 0.854 non-causal 0.562  r +0.565 p 6.8e-10 | raw Delta(written) median causal +0.1246 non-causal +0.0095, Welch p 2.8e-12  (n 79/80)
+  log P from r2l : written-order midrank causal 0.854 non-causal 0.521  r +0.446 p 1.1e-06 | raw Delta(written) median causal +0.1591 non-causal +0.0082, Welch p 4.2e-08  (n 79/80)
+  log P from mean: written-order midrank causal 0.938 non-causal 0.604  r +0.657 p 6.0e-13 | raw Delta(written) median causal +0.1375 non-causal +0.0098, Welch p 2.5e-18  (n 79/80)
+== LLaDA-sagawa
+  log P from l2r : written-order midrank causal 0.854 non-causal 0.562  r +0.450 p 5.2e-35 | raw Delta(written) median causal +0.1359 non-causal +0.0185, Welch p 2.7e-37  (n 500/500)
+  log P from r2l : written-order midrank causal 0.854 non-causal 0.562  r +0.464 p 4.0e-37 | raw Delta(written) median causal +0.1810 non-causal +0.0206, Welch p 1.4e-41  (n 500/500)
+  log P from mean: written-order midrank causal 0.896 non-causal 0.604  r +0.565 p 1.6e-54 | raw Delta(written) median causal +0.1594 non-causal +0.0240, Welch p 3.9e-69  (n 500/500)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+== iLLaDA-graph
+  log P from l2r : written-order midrank causal 0.729 non-causal 0.521  r +0.354 p 8.6e-16 | raw Delta(written) median causal +0.0595 non-causal +0.0011, Welch p 6.8e-16  (n 338/350)
+  log P from r2l : written-order midrank causal 0.771 non-causal 0.479  r +0.380 p 5.8e-18 | raw Delta(written) median causal +0.0788 non-causal -0.0010, Welch p 1.1e-18  (n 338/350)
+  log P from mean: written-order midrank causal 0.812 non-causal 0.479  r +0.463 p 6.3e-26 | raw Delta(written) median causal +0.0658 non-causal -0.0008, Welch p 7.9e-32  (n 338/350)
+== iLLaDA-gpt
+  log P from l2r : written-order midrank causal 0.812 non-causal 0.396  r +0.511 p 2.5e-08 | raw Delta(written) median causal +0.0936 non-causal -0.0328, Welch p 1.2e-09  (n 79/80)
+  log P from r2l : written-order midrank causal 0.812 non-causal 0.521  r +0.556 p 1.3e-09 | raw Delta(written) median causal +0.1373 non-causal +0.0058, Welch p 6.3e-11  (n 79/80)
+  log P from mean: written-order midrank causal 0.896 non-causal 0.479  r +0.644 p 1.9e-12 | raw Delta(written) median causal +0.0963 non-causal -0.0068, Welch p 4.7e-16  (n 79/80)
+== iLLaDA-sagawa
+  log P from l2r : written-order midrank causal 0.812 non-causal 0.521  r +0.409 p 3.0e-29 | raw Delta(written) median causal +0.1186 non-causal +0.0145, Welch p 3.8e-29  (n 500/500)
+  log P from r2l : written-order midrank causal 0.854 non-causal 0.562  r +0.444 p 4.4e-34 | raw Delta(written) median causal +0.1524 non-causal +0.0184, Welch p 1.6e-37  (n 500/500)
+  log P from mean: written-order midrank causal 0.896 non-causal 0.562  r +0.570 p 2.6e-55 | raw Delta(written) median causal +0.1337 non-causal +0.0196, Welch p 3.7e-64  (n 500/500)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+== bert-graph
+  log P from l2r : written-order midrank causal 0.562 non-causal 0.479  r +0.143 p 1.1e-03 | raw Delta(written) median causal +0.0416 non-causal -0.0105, Welch p 3.2e-04  (n 338/350)
+  log P from r2l : written-order midrank causal 0.438 non-causal 0.521  r -0.116 p 8.3e-03 | raw Delta(written) median causal -0.0499 non-causal +0.0160, Welch p 7.8e-03  (n 338/350)
+  log P from mean: written-order midrank causal 0.500 non-causal 0.479  r +0.038 p 3.9e-01 | raw Delta(written) median causal +0.0009 non-causal -0.0032, Welch p 6.4e-01  (n 338/350)
+== bert-gpt
+  log P from l2r : written-order midrank causal 0.562 non-causal 0.562  r +0.097 p 2.9e-01 | raw Delta(written) median causal +0.0260 non-causal +0.0197, Welch p 2.0e-01  (n 79/80)
+  log P from r2l : written-order midrank causal 0.521 non-causal 0.500  r +0.038 p 6.8e-01 | raw Delta(written) median causal +0.0128 non-causal -0.0054, Welch p 7.5e-01  (n 79/80)
+  log P from mean: written-order midrank causal 0.562 non-causal 0.521  r +0.095 p 3.0e-01 | raw Delta(written) median causal +0.0249 non-causal +0.0141, Welch p 1.7e-01  (n 79/80)
+== bert-sagawa
+  log P from l2r : written-order midrank causal 0.479 non-causal 0.521  r -0.048 p 1.9e-01 | raw Delta(written) median causal -0.0184 non-causal +0.0075, Welch p 5.8e-02  (n 500/500)
+  log P from r2l : written-order midrank causal 0.562 non-causal 0.521  r +0.058 p 1.1e-01 | raw Delta(written) median causal +0.0351 non-causal +0.0145, Welch p 1.8e-02  (n 500/500)
+  log P from mean: written-order midrank causal 0.521 non-causal 0.521  r +0.003 p 9.3e-01 | raw Delta(written) median causal +0.0032 non-causal +0.0097, Welch p 6.2e-01  (n 500/500)

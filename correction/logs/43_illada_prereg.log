@@ -1,0 +1,20 @@
+# 43_illada_prereg   2026-11-30 11:03:15   host fe1
+# step md5 ee3e05f67887f207b0920a97622881df
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+== graph-defined
+  causal    D-last best in 316/1014 cases = 0.312 (chance 0.333); H1 one-sided (less) p = 7.54e-02 | per text mean 0.935 (n 338), t vs 1: two-sided p 2.39e-01, less p 1.19e-01
+  noncausal D-last best in 358/1050 cases = 0.341 (chance 0.333); H2 two-sided p = 6.01e-01 | per text mean 1.023 (n 350), t vs 1: two-sided p 7.02e-01, less p 6.49e-01
+  H2 causal < non-causal: Fisher one-sided p = 8.49e-02 (odds ratio 0.875)
+== ChatGPT
+  causal    D-last best in 70/237 cases = 0.295 (chance 0.333); H1 one-sided (less) p = 1.20e-01 | per text mean 0.886 (n 79), t vs 1: two-sided p 3.26e-01, less p 1.63e-01
+  noncausal D-last best in 105/240 cases = 0.438 (chance 0.333); H2 two-sided p = 7.74e-04 | per text mean 1.312 (n 80), t vs 1: two-sided p 1.77e-02, less p 9.91e-01
+  H2 causal < non-causal: Fisher one-sided p = 8.67e-04 (odds ratio 0.539)
+== Ref.[1]
+  causal    D-last best in 460/1500 cases = 0.307 (chance 0.333); H1 one-sided (less) p = 1.48e-02 | per text mean 0.920 (n 500), t vs 1: two-sided p 9.39e-02, less p 4.69e-02
+  noncausal D-last best in 504/1500 cases = 0.336 (chance 0.333); H2 two-sided p = 8.27e-01 | per text mean 1.008 (n 500), t vs 1: two-sided p 8.76e-01, less p 5.62e-01
+  H2 causal < non-causal: Fisher one-sided p = 4.64e-02 (odds ratio 0.874)
+== pooled over the three corpus sets
+  causal    D-last best in 846/2751 cases = 0.308 (chance 0.333); H1 one-sided (less) p = 2.06e-03 | per text mean 0.923 (n 917), t vs 1: two-sided p 2.47e-02, less p 1.24e-02
+  noncausal D-last best in 967/2790 cases = 0.347 (chance 0.333); H2 two-sided p = 1.37e-01 | per text mean 1.040 (n 930), t vs 1: two-sided p 2.86e-01, less p 8.57e-01
+  H2 causal < non-causal: Fisher one-sided p = 1.07e-03 (odds ratio 0.837)

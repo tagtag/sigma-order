@@ -1,0 +1,325 @@
+# 41_sigma_raw   2026-11-30 11:01:54   host fe1
+# step md5 5979290e506e364a714bd6a59c31bb37
+################ llada_graph
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:01:54  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/sigma.csv fd6ca16ed8794bc8757eab8f8e13e17c 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+     evaluator    subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ LLaDA-8B-Base         all      338      0.0518     7.94e-07         350
+ LLaDA-8B-Base graphcorpus      338      0.0518     7.94e-07         350
+ mean_noncausal p_noncausal_vs0   diff    ci_lo  ci_hi p_welch
+         0.0326        0.000176 0.0191 -0.00719 0.0455   0.154
+         0.0326        0.000176 0.0191 -0.00719 0.0455   0.154
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:01:55
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/sigma.csv fd6ca16ed8794bc8757eab8f8e13e17c 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+     evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ LLaDA-8B-Base  written     338     350    0.05175    7.94e-07    0.03262
+ LLaDA-8B-Base   excess     338     350   -0.00141    8.32e-01   -0.01215
+ LLaDA-8B-Base    slope     338     350   -0.00012    9.71e-01    0.00484
+ LLaDA-8B-Base slope_fs     338     350   -0.00521    4.85e-02    0.00320
+ p_empty_vs0     diff    ci_lo    ci_hi p_welch
+    0.000176  0.01914 -0.00719  0.04547  0.1540
+    0.034764  0.01075 -0.00647  0.02797  0.2208
+    0.097624 -0.00496 -0.01356  0.00364  0.2576
+    0.139773 -0.00841 -0.01509 -0.00172  0.0138
+################ llada_gpt
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:01:57  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/sigma.csv 0af0d663886fcf9dee77d825be52d922 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+     evaluator    subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ LLaDA-8B-Base         all       79    -0.00805        0.636          80
+ LLaDA-8B-Base graphcorpus       79    -0.00805        0.636          80
+ mean_noncausal p_noncausal_vs0    diff  ci_lo  ci_hi p_welch
+         0.0087           0.635 -0.0168 -0.066 0.0325   0.502
+         0.0087           0.635 -0.0168 -0.066 0.0325   0.502
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:01:57
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/sigma.csv 0af0d663886fcf9dee77d825be52d922 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+     evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ LLaDA-8B-Base  written      79      80   -0.00805       0.636   0.008698
+ LLaDA-8B-Base   excess      79      80   -0.01460       0.284  -0.000475
+ LLaDA-8B-Base    slope      79      80   -0.00113       0.882   0.001873
+ LLaDA-8B-Base slope_fs      79      80    0.00154       0.825   0.005063
+ p_empty_vs0     diff   ci_lo  ci_hi p_welch
+       0.635 -0.01675 -0.0660 0.0325   0.502
+       0.969 -0.01413 -0.0501 0.0218   0.439
+       0.738 -0.00300 -0.0216 0.0156   0.750
+       0.284 -0.00352 -0.0201 0.0130   0.674
+################ llada_sagawa
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:01:58  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/sigma.csv d507e2c4e942c9c532b4c48dc0fb45cc 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+     evaluator subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ LLaDA-8B-Base      all      500      0.0691     1.14e-15         500
+ LLaDA-8B-Base   Fable5      100      0.0464     2.05e-02         100
+ LLaDA-8B-Base Gemini31      100      0.0458     1.83e-02         100
+ LLaDA-8B-Base    GPT54      100      0.0624     2.03e-03         100
+ LLaDA-8B-Base    GPT56      100      0.1105     3.25e-09         100
+ LLaDA-8B-Base   Opus46      100      0.0804     9.64e-06         100
+ mean_noncausal p_noncausal_vs0    diff   ci_lo   ci_hi  p_welch
+         0.1144        3.84e-36 -0.0453 -0.0686 -0.0221 0.000137
+         0.1314        4.27e-11 -0.0850 -0.1373 -0.0327 0.001568
+         0.0789        4.32e-05 -0.0330 -0.0854  0.0193 0.214614
+         0.1376        7.20e-10 -0.0752 -0.1308 -0.0196 0.008232
+         0.1476        9.20e-12 -0.0371 -0.0876  0.0133 0.148083
+         0.0767        2.97e-05  0.0037 -0.0448  0.0522 0.880551
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:01:58
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/sigma.csv d507e2c4e942c9c532b4c48dc0fb45cc 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+     evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ LLaDA-8B-Base  written     500     500    0.06911    1.14e-15   0.114437
+ LLaDA-8B-Base   excess     500     500   -0.01911    3.26e-03   0.006768
+ LLaDA-8B-Base    slope     500     500    0.00945    3.74e-03   0.000797
+ LLaDA-8B-Base slope_fs     500     500    0.00756    5.09e-03   0.003780
+ p_empty_vs0     diff     ci_lo    ci_hi  p_welch
+    3.84e-36 -0.04533 -0.068572 -0.02209 0.000137
+    2.72e-01 -0.02588 -0.043406 -0.00836 0.003834
+    8.03e-01  0.00865 -0.000272  0.01757 0.057385
+    1.48e-01  0.00378 -0.003567  0.01113 0.312744
+################ illada_graph
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:01  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/sigma.csv a800961595c115b3fc20c3f43278c882 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+      evaluator    subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ iLLaDA-8B-Base         all      338      0.0264      0.00122         350
+ iLLaDA-8B-Base graphcorpus      338      0.0264      0.00122         350
+ mean_noncausal p_noncausal_vs0   diff    ci_lo  ci_hi p_welch
+        0.00568           0.402 0.0207 4.85e-07 0.0415    0.05
+        0.00568           0.402 0.0207 4.85e-07 0.0415    0.05
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:02
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/sigma.csv a800961595c115b3fc20c3f43278c882 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+      evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ iLLaDA-8B-Base  written     338     350   0.026407     0.00122   0.005681
+ iLLaDA-8B-Base   excess     338     350  -0.009399     0.08263  -0.002182
+ iLLaDA-8B-Base    slope     338     350   0.004366     0.09124   0.000064
+ iLLaDA-8B-Base slope_fs     338     350  -0.000345     0.87045   0.001749
+ p_empty_vs0     diff     ci_lo   ci_hi p_welch
+       0.402  0.02073  4.85e-07 0.04145   0.050
+       0.616 -0.00722 -2.08e-02 0.00640   0.298
+       0.976  0.00430 -2.29e-03 0.01089   0.200
+       0.328 -0.00209 -7.52e-03 0.00334   0.449
+################ illada_gpt
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:04  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/sigma.csv aa2a2dff2c817cbd797ad88ae76feaeb 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+      evaluator    subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ iLLaDA-8B-Base         all       79       0.016        0.289          80
+ iLLaDA-8B-Base graphcorpus       79       0.016        0.289          80
+ mean_noncausal p_noncausal_vs0   diff   ci_lo  ci_hi p_welch
+        -0.0175           0.304 0.0335 -0.0112 0.0781   0.141
+        -0.0175           0.304 0.0335 -0.0112 0.0781   0.141
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:05
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/sigma.csv aa2a2dff2c817cbd797ad88ae76feaeb 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+      evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ iLLaDA-8B-Base  written      79      80    0.01600      0.2892   -0.01747
+ iLLaDA-8B-Base   excess      79      80   -0.02122      0.0543   -0.00263
+ iLLaDA-8B-Base    slope      79      80    0.01007      0.0873    0.00181
+ iLLaDA-8B-Base slope_fs      79      80    0.00471      0.4229    0.00107
+ p_empty_vs0     diff    ci_lo  ci_hi p_welch
+       0.304  0.03347 -0.01116 0.0781   0.141
+       0.809 -0.01859 -0.04888 0.0117   0.227
+       0.739  0.00826 -0.00742 0.0239   0.300
+       0.790  0.00364 -0.01037 0.0176   0.609
+################ illada_sagawa
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:05  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/sigma.csv b09128346be2b40b7cd8094cc9c41837 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+      evaluator subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ iLLaDA-8B-Base      all      500     0.03270     0.000026         500
+ iLLaDA-8B-Base   Fable5      100     0.02646     0.102249         100
+ iLLaDA-8B-Base Gemini31      100     0.03935     0.021582         100
+ iLLaDA-8B-Base    GPT54      100    -0.00951     0.613830         100
+ iLLaDA-8B-Base    GPT56      100     0.04147     0.017002         100
+ iLLaDA-8B-Base   Opus46      100     0.06575     0.000152         100
+ mean_noncausal p_noncausal_vs0    diff    ci_lo    ci_hi p_welch
+         0.0457        1.53e-08 -0.0130 -0.03475  0.00869  0.2394
+         0.0587        1.46e-03 -0.0322 -0.07965  0.01523  0.1821
+        -0.0123        4.73e-01  0.0517  0.00429  0.09905  0.0327
+         0.0575        1.71e-03 -0.0670 -0.11812 -0.01594  0.0104
+         0.0812        3.47e-05 -0.0397 -0.08968  0.01026  0.1186
+         0.0436        7.98e-03  0.0221 -0.02361  0.06787  0.3412
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:06
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/sigma.csv b09128346be2b40b7cd8094cc9c41837 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+      evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ iLLaDA-8B-Base  written     500     500   0.032704    0.000026   0.045735
+ iLLaDA-8B-Base   excess     500     500  -0.016903    0.005498   0.007895
+ iLLaDA-8B-Base    slope     500     500   0.004329    0.148493  -0.001426
+ iLLaDA-8B-Base slope_fs     500     500   0.000835    0.730827   0.000433
+ p_empty_vs0      diff    ci_lo    ci_hi p_welch
+    1.53e-08 -0.013031 -0.03475  0.00869 0.23935
+    2.05e-01 -0.024798 -0.04184 -0.00776 0.00438
+    6.29e-01  0.005755 -0.00249  0.01400 0.17118
+    8.52e-01  0.000402 -0.00618  0.00698 0.90471
+################ bert_sagawa
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:09  by = prefix
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/sigma.csv 1ad41f15b369e102b02f000770ae5747 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+         evaluator subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ bert-base-uncased      all      500      -0.205     1.61e-35         500
+ bert-base-uncased   Fable5      100      -0.240     1.45e-09         100
+ bert-base-uncased Gemini31      100      -0.186     2.11e-07         100
+ bert-base-uncased    GPT54      100      -0.209     3.12e-10         100
+ bert-base-uncased    GPT56      100      -0.111     3.12e-03         100
+ bert-base-uncased   Opus46      100      -0.279     8.12e-14         100
+ mean_noncausal p_noncausal_vs0   diff  ci_lo  ci_hi  p_welch
+         0.1169        4.49e-13 -0.322 -0.365 -0.279 1.63e-44
+         0.1727        1.05e-06 -0.412 -0.509 -0.316 7.07e-15
+        -0.0242        4.35e-01 -0.161 -0.251 -0.072 4.64e-04
+         0.2198        8.34e-08 -0.429 -0.524 -0.334 5.41e-16
+         0.2450        4.62e-10 -0.356 -0.457 -0.256 4.29e-11
+        -0.0289        2.95e-01 -0.251 -0.334 -0.167 1.48e-08
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:09
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/sigma.csv 1ad41f15b369e102b02f000770ae5747 
+input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+         evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ bert-base-uncased  written     500     500   -0.20506    1.61e-35    0.11689
+ bert-base-uncased   excess     500     500   -0.04385    2.53e-05    0.01422
+ bert-base-uncased    slope     500     500    0.01203    2.37e-02   -0.00844
+ bert-base-uncased slope_fs     500     500   -0.00132    7.44e-01   -0.00247
+ p_empty_vs0     diff    ci_lo   ci_hi  p_welch
+    4.49e-13 -0.32195 -0.36488 -0.2790 1.63e-44
+    1.47e-01 -0.05807 -0.08597 -0.0302 4.75e-05
+    6.33e-02  0.02047  0.00678  0.0342 3.42e-03
+    4.89e-01  0.00115 -0.00942  0.0117 8.31e-01
+################ bert_graph
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:12  by = generator
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert.csv 7becec810b1e64b0a0d5a904a7a31220 
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted.jsonl a6db53c048e8dab186c02718b1b946c5 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+         evaluator subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ bert-base-uncased      all      338      0.0918     6.10e-08         350
+ bert-base-uncased   claude      175      0.0965     4.26e-05         171
+ bert-base-uncased   gemini      163      0.0867     3.98e-04         179
+ mean_noncausal p_noncausal_vs0    diff   ci_lo   ci_hi p_welch
+         0.1071        1.28e-10 -0.0153 -0.0607  0.0301  0.5081
+         0.0439        5.67e-02  0.0526 -0.0111  0.1164  0.1055
+         0.1675        1.33e-12 -0.0808 -0.1447 -0.0169  0.0134
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:13
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert.csv 7becec810b1e64b0a0d5a904a7a31220 
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted.jsonl a6db53c048e8dab186c02718b1b946c5 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+         evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ bert-base-uncased  written     338     350     0.0918    6.10e-08    0.10708
+ bert-base-uncased   excess     338     350     0.0364    4.63e-03   -0.01248
+ bert-base-uncased    slope     338     350    -0.0217    6.84e-04    0.00631
+ bert-base-uncased slope_fs     338     350    -0.0175    1.39e-04    0.00731
+ p_empty_vs0    diff   ci_lo   ci_hi  p_welch
+    1.28e-10 -0.0153 -0.0607  0.0301 0.508057
+    2.83e-01  0.0488  0.0150  0.0827 0.004775
+    2.96e-01 -0.0280 -0.0452 -0.0109 0.001407
+    1.28e-01 -0.0248 -0.0378 -0.0119 0.000183
+################ bert_gpt
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_bygroup.R 2026-11-30 11:02:14  by = generator
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert_gpt.csv a820014627461eff536a89113167f493 
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted_gpt.jsonl d0217ea07eabf2aba1e38edcc810aefc 
+
+written text only (no rearrangement); sigma per token; diff = causal - non-causal
+         evaluator subgroup n_causal mean_causal p_causal_vs0 n_noncausal
+ bert-base-uncased      all       79      0.0741        0.019          80
+ bert-base-uncased  chatgpt       79      0.0741        0.019          80
+ mean_noncausal p_noncausal_vs0 diff  ci_lo ci_hi p_welch
+        -0.0662          0.0278 0.14 0.0558 0.225 0.00128
+        -0.0662          0.0278 0.14 0.0558 0.225 0.00128
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+raw_sigma_within.R 2026-11-30 11:02:15
+R version 4.2.0 (2022-04-22)
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert_gpt.csv a820014627461eff536a89113167f493 
+input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted_gpt.jsonl d0217ea07eabf2aba1e38edcc810aefc 
+
+sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch between groups)
+         evaluator  measure n_chain n_empty mean_chain p_chain_vs0 mean_empty
+ bert-base-uncased  written      79      80     0.0741     0.01896   -0.06620
+ bert-base-uncased   excess      79      80     0.0459     0.06710    0.02045
+ bert-base-uncased    slope      79      80    -0.0336     0.00492   -0.01725
+ bert-base-uncased slope_fs      79      80    -0.0291     0.00262   -0.00805
+ p_empty_vs0    diff   ci_lo   ci_hi p_welch
+      0.0278  0.1403  0.0558 0.22481 0.00128
+      0.3308  0.0255 -0.0385 0.08948 0.43227
+      0.1466 -0.0163 -0.0490 0.01631 0.32463
+      0.3527 -0.0211 -0.0462 0.00406 0.09977

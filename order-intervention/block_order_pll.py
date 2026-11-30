@@ -82,7 +82,15 @@ from scipy.stats import mannwhitneyu
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from aoar_core import split_into_blocks  # noqa: E402
 from order_intervention import load_texts  # noqa: E402
-from pll_sigma import CausalScorer, MaskedScorer  # noqa: E402
+from pll_sigma import PREFIX_SPACE, CausalScorer, MaskedScorer  # noqa: E402
+
+
+def block_text(sc, block):
+    """The sentence a token block spells, without its leading/trailing space."""
+    tok = getattr(sc, "tok", None)
+    if tok is not None:
+        return tok.decode(list(block)).strip()
+    return "".join(sc.decode_one(t) for t in block).strip()
 
 
 def permutation_set(n, max_perms, rng):
@@ -126,6 +134,14 @@ def main():
     ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--shard", default="0/1")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--rearrange", choices=("text", "blocks"), default="text",
+                    help="text (default): join the reordered sentence strings with "
+                         "single spaces and tokenize afresh. blocks: reorder the "
+                         "token blocks of one tokenization, as in the first version; "
+                         "with tokenizers that fold the preceding space into a token "
+                         "this leaves a spaced token at the start and a space-less "
+                         "one after a full stop in every order not starting with "
+                         "the first sentence")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
@@ -141,7 +157,8 @@ def main():
                 mask_token_id=args.mask_token_id)
     corpus = os.path.basename(args.texts)
     print(f"# model={args.model} ({args.kind})  corpus={corpus}  "
-          f"max_perms={args.max_perms}  shard={shard_i}/{shard_n}", flush=True)
+          f"max_perms={args.max_perms}  shard={shard_i}/{shard_n}  "
+          f"rearrange={args.rearrange}  prefix_space={PREFIX_SPACE}", flush=True)
 
     cats = load_texts(args.texts)
     records = []
@@ -158,9 +175,14 @@ def main():
                 continue
 
             perms, exact = permutation_set(n, args.max_perms, rng)
+            if args.rearrange == "text":
+                sents = [block_text(sc, b) for b in blocks]
             score = {}
             for p in perms:
-                sids = [t for b in p for t in blocks[b]]
+                if args.rearrange == "text":
+                    sids = sc.encode(" ".join(sents[k] for k in p))
+                else:
+                    sids = [t for b in p for t in blocks[b]]
                 score[p] = sc.score(sids)
 
             L = float(len(ids))
@@ -224,6 +246,7 @@ def main():
                         "median_noncausal": float(np.median(b)) if len(b) else None}
 
     out = {"model": args.model, "kind": args.kind, "corpus": corpus,
+           "rearrange": args.rearrange, "prefix_space": PREFIX_SPACE,
            "max_perms": args.max_perms, "shard": args.shard,
            "n_records": len(records), "elapsed_sec": time.time() - t0,
            "summary": summary, "between": between, "records": records}

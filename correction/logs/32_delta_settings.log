@@ -1,0 +1,68 @@
+# 32_delta_settings   2026-11-30 11:00:06   host fe1
+# step md5 11890bd59fd32c902db9971aa462d0c4
+######## 1_graphcorpus (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-large              causal    +0.062   +0.167    73%   +0.104   +0.579      85%      13%
+gpt2-xl                 causal    +0.083   +0.146    64%   +0.209   +0.543      72%      14%
+gpt2-medium             causal    +0.062   +0.125    67%   +0.191   +0.394      67%       7%
+gpt2                    causal    +0.000   +0.104   100%   -0.002   +0.375     101%       9%
+Qwen/Qwen3-4B-Base      causal    +0.021   +0.208    91%   +0.017   +0.666      98%      14%
+
+######## 2a_graphcorpus (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-medium             causal    +0.396   +0.000     0%   +1.371   +0.052       4%      28%
+gpt2-xl                 causal    +0.396   +0.042    10%   +1.328   +0.109       8%      33%
+gpt2-large              causal    +0.354   +0.042    11%   +1.292   +0.137      10%      28%
+gpt2                    causal    +0.354   +0.042    11%   +1.194   +0.115       9%      24%
+Qwen/Qwen3-4B-Base      causal    +0.354   +0.083    19%   +1.284   +0.202      14%      40%
+
+######## 2b_graphcorpus (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.062   +0.167    73%   +0.241   +0.451      65%      13%
+gpt2-large              causal    +0.021   +0.208    91%   +0.082   +0.617      88%      13%
+gpt2-medium             causal    +0.062   +0.125    67%   +0.182   +0.425      70%       9%
+gpt2                    causal    +0.021   +0.125    86%   +0.057   +0.378      87%       9%
+Qwen/Qwen3-4B-Base      causal    -0.021   +0.292   108%   -0.051   +0.886     106%      17%
+
+######## 1_graphcorpus_gpt (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-medium             causal    +0.021   +0.292    93%   +0.047   +0.863      95%      14%
+gpt2-large              causal    +0.021   +0.292    93%   +0.074   +0.826      92%      19%
+gpt2-xl                 causal    +0.104   +0.167    62%   +0.330   +0.485      60%      13%
+gpt2                    causal    -0.062   +0.292   127%   -0.113   +0.844     115%       9%
+Qwen/Qwen3-4B-Base      causal    -0.021   +0.292   108%   -0.061   +0.927     107%      22%
+
+######## 2a_graphcorpus_gpt (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.396   +0.042    10%   +1.313   +0.201      13%      30%
+gpt2-medium             causal    +0.354   +0.083    19%   +1.285   +0.281      18%      44%
+gpt2-large              causal    +0.354   +0.083    19%   +1.231   +0.322      21%      42%
+gpt2                    causal    +0.312   +0.083    21%   +1.145   +0.256      18%      24%
+Qwen/Qwen3-4B-Base      causal    +0.354   +0.083    19%   +1.222   +0.395      24%      47%
+
+######## 2b_graphcorpus_gpt (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.062   +0.208    77%   +0.293   +0.539      65%      15%
+gpt2-large              causal    +0.021   +0.250    92%   +0.091   +0.769      89%      18%
+gpt2-medium             causal    +0.042   +0.271    87%   +0.074   +0.936      93%      14%
+gpt2                    causal    -0.021   +0.208   111%   -0.087   +0.749     113%       9%
+Qwen/Qwen3-4B-Base      causal    -0.021   +0.333   107%   -0.046   +1.095     104%      23%
+
+######## 2b_sagawa_qwen (5 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+Qwen/Qwen3-4B-Base      causal    +0.021   +0.292    93%   +0.062   +0.822      93%      23%
+

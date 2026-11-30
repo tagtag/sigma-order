@@ -1,0 +1,90 @@
+--- GPU 3: graphcorpus, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 292.26it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_graphcorpus
+# shard 3/4: 172 texts
+#   20/172  352s
+#   40/172  642s
+#   60/172  913s
+#   80/172  1195s
+#   100/172  1497s
+#   120/172  1797s
+#   140/172  2088s
+#   160/172  2357s
+# 172 texts, 0 skipped, 0 degenerate, 2516s
+# median percentile  causal 0.4375   non-causal 0.4167
+# rank-biserial r = -0.011   p = 0.898
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus__3-4.json
+--- GPU 3: graphcorpus_gpt, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 293.40it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_graphcorpus_gpt
+# shard 3/4: 39 texts
+#   20/39  303s
+# 39 texts, 0 skipped, 0 degenerate, 535s
+# median percentile  causal 0.4792   non-causal 0.4375
+# rank-biserial r = -0.053   p = 0.789
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus_gpt__3-4.json
+--- GPU 3: Opus46, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 294.26it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_Opus46
+# shard 3/4: 50 texts
+#   20/50  146s
+#   40/50  310s
+# 50 texts, 0 skipped, 0 degenerate, 406s
+# median percentile  causal 0.4375   non-causal 0.4375
+# rank-biserial r = +0.070   p = 0.676
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__Opus46__3-4.json
+--- GPU 3: GPT54, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 292.66it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_GPT54
+# shard 3/4: 50 texts
+#   20/50  83s
+#   40/50  169s
+# 50 texts, 0 skipped, 0 degenerate, 216s
+# median percentile  causal 0.3125   non-causal 0.4792
+# rank-biserial r = -0.096   p = 0.566
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__GPT54__3-4.json
+--- GPU 3: GPT56, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 279.60it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_GPT56
+# shard 3/4: 50 texts
+#   20/50  125s
+#   40/50  236s
+# 50 texts, 0 skipped, 0 degenerate, 297s
+# median percentile  causal 0.6042   non-causal 0.5625
+# rank-biserial r = +0.114   p = 0.496
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__GPT56__3-4.json
+--- GPU 3: Gemini31, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 282.12it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_Gemini31
+# shard 3/4: 50 texts
+#   20/50  107s
+#   40/50  207s
+# 50 texts, 0 skipped, 0 degenerate, 260s
+# median percentile  causal 0.4792   non-causal 0.5625
+# rank-biserial r = -0.234   p = 0.159
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__Gemini31__3-4.json
+--- GPU 3: Fable5, shard 3/4 ---
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 295.67it/s]
+# model built on meta and materialised from the checkpoint
+# model=GSAI-ML/LLaDA-8B-Base  mask_id=126336  device=cuda  corpus=fixed_text_Fable5
+# shard 3/4: 50 texts
+#   20/50  134s
+#   40/50  267s
+# 50 texts, 0 skipped, 0 degenerate, 331s
+# median percentile  causal 0.5625   non-causal 0.5208
+# rank-biserial r = -0.091   p = 0.586
+# wrote /workspace/prefix_send/runpod_all/results_sigma/sigfb_LLaDA-8B-Base__Fable5__3-4.json
+GPU 3 phase B done

@@ -1,0 +1,19 @@
+# 01_code   2026-11-30 10:53:08   host fe1
+# step md5 a736c50217c61ef914c7c8568aca56bf
+same      aoar_core.py
+DIFFERENT block_order_pll.py (ICR 5d2ac5337e19c2ed065e9cf3ceb52988, RunPod 0f50f4e4710773808a14e64eb1635d3e)
+same      block_order_selftest.py
+same      block_sigma_fb.py
+same      block_sigma_fb_selftest.py
+same      block_vs_fb_selftest.py
+same      order_intervention.py
+same      pll_sigma.py
+same      retok_regression.py
+absent    rented_run_delta_ab.sh
+absent    start_ab.sh
+absent    status_ab.sh
+same      fixed_text_Fable5.json
+same      fixed_text_GPT54.json
+same      fixed_text_GPT56.json
+same      fixed_text_Gemini31.json
+same      fixed_text_Opus46.json

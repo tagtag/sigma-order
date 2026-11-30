@@ -1,0 +1,6 @@
+Fable5: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 1.92e-05, median 4.92e-06  (rearrange=text, prefix_space=True)
+GPT54: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.16e-05, median 5.07e-06  (rearrange=text, prefix_space=True)
+GPT56: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.40e-05, median 4.66e-06  (rearrange=text, prefix_space=True)
+Gemini31: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.43e-05, median 4.47e-06  (rearrange=text, prefix_space=True)
+Opus46: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 1.85e-05, median 4.90e-06  (rearrange=text, prefix_space=True)
+largest difference over all corpora: 2.43e-05 (tolerance 0.0001)

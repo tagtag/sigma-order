@@ -1,0 +1,237 @@
+# 42_sigma_crosstab   2026-11-30 11:02:15   host fe1
+# step md5 783c3c2f22a6b8063601ec0311df6352
+################ LLaDA
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+== graph
+  causal: n=338, chi2 vs 1/12 p=1.74e-03, Monte Carlo exact p=1.87e-03 (expected 28.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     15     23     18      56
+             B         28      -     27     37      92
+             C         17     30      -     44      91
+             D         34     31     34      -      99
+    col total          79     76     84     99
+  noncausal: n=350, chi2 vs 1/12 p=6.25e-01, Monte Carlo exact p=6.28e-01 (expected 29.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     29     21     29      79
+             B         24      -     25     25      74
+             C         30     35      -     29      94
+             D         35     31     37      -     103
+    col total          89     95     83     83
+== gpt
+  causal: n=79, chi2 vs 1/12 p=7.89e-01, Monte Carlo exact p=8.05e-01 (expected 6.6 per cell)
+    first\last          A      B      C      D   row total
+             A          -      7      5      8      20
+             B          5      -     11      6      22
+             C          5      3      -      8      16
+             D          6      7      8      -      21
+    col total          16     17     24     22
+  noncausal: n=80, chi2 vs 1/12 p=3.34e-01, Monte Carlo exact p=3.43e-01 (expected 6.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -      9      2      5      16
+             B          8      -      8     10      26
+             C         11      5      -      8      24
+             D          6      4      4      -      14
+    col total          25     18     14     23
+== sagawa
+  causal: n=500, chi2 vs 1/12 p=6.88e-02, Monte Carlo exact p=6.87e-02 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     46     34     29     109
+             B         38      -     34     40     112
+             C         43     50      -     33     126
+             D         48     48     57      -     153
+    col total         129    144    125    102
+  noncausal: n=500, chi2 vs 1/12 p=3.31e-01, Monte Carlo exact p=3.31e-01 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     50     44     47     141
+             B         52      -     33     36     121
+             C         38     31      -     38     107
+             D         46     47     38      -     131
+    col total         136    128    115    121
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+== graph causal: n texts = 338
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    102    116    120    4.57e-01
+             B        104      -    121    113    5.33e-01
+             C        103    112      -    123    4.22e-01
+             D        103    118    117      -    5.41e-01
+    col total         310    332    354    356
+== graph noncausal: n texts = 350
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    138    106    106    5.54e-02
+             B        129      -    105    116    2.92e-01
+             C        120    110      -    120    7.53e-01
+             D        118    129    103      -    2.34e-01
+    col total         367    377    314    342
+== gpt causal: n texts = 79
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -     29     23     27    7.32e-01
+             B         24      -     31     24    5.71e-01
+             C         22     31      -     26    4.87e-01
+             D         23     26     30      -    6.47e-01
+    col total          69     86     84     77
+== gpt noncausal: n texts = 80
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -     27     20     33    2.12e-01
+             B         28      -     19     33    1.55e-01
+             C         34     21      -     25    1.99e-01
+             D         30     33     17      -    6.86e-02
+    col total          92     81     56     91
+== sagawa causal: n texts = 500
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    198    161    141    6.74e-03
+             B        182      -    173    145    1.08e-01
+             C        170    196      -    134    2.90e-03
+             D        164    173    163      -    8.45e-01
+    col total         516    567    497    420
+== sagawa noncausal: n texts = 500
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    189    152    159    9.84e-02
+             B        181      -    153    166    3.14e-01
+             C        165    160      -    175    7.03e-01
+             D        177    177    146      -    1.48e-01
+    col total         523    526    451    500
+################ iLLaDA
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+== graph
+  causal: n=338, chi2 vs 1/12 p=1.73e-02, Monte Carlo exact p=1.71e-02 (expected 28.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     28     32     16      76
+             B         20      -     40     29      89
+             C         23     31      -     21      75
+             D         29     42     27      -      98
+    col total          72    101     99     66
+  noncausal: n=350, chi2 vs 1/12 p=1.40e-01, Monte Carlo exact p=1.40e-01 (expected 29.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     36     21     35      92
+             B         27      -     44     31     102
+             C         29     25      -     29      83
+             D         24     26     23      -      73
+    col total          80     87     88     95
+== gpt
+  causal: n=79, chi2 vs 1/12 p=3.21e-01, Monte Carlo exact p=3.29e-01 (expected 6.6 per cell)
+    first\last          A      B      C      D   row total
+             A          -      5      4      6      15
+             B          2      -     12      5      19
+             C          6      8      -      8      22
+             D          8     10      5      -      23
+    col total          16     23     21     19
+  noncausal: n=80, chi2 vs 1/12 p=4.77e-01, Monte Carlo exact p=4.90e-01 (expected 6.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -      8      8      6      22
+             B          4      -      3      6      13
+             C          6      5      -     13      24
+             D          6      7      8      -      21
+    col total          16     20     19     25
+== sagawa
+  causal: n=500, chi2 vs 1/12 p=1.40e-04, Monte Carlo exact p=1.50e-04 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     26     32     34      92
+             B         35      -     32     32      99
+             C         46     65      -     44     155
+             D         46     54     54      -     154
+    col total         127    145    118    110
+  noncausal: n=500, chi2 vs 1/12 p=1.39e-02, Monte Carlo exact p=1.42e-02 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     62     38     56     156
+             B         35      -     37     42     114
+             C         45     30      -     31     106
+             D         37     44     43      -     124
+    col total         117    136    118    129
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+== graph causal: n texts = 338
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    120    119     99    2.92e-01
+             B         80      -    145    113    8.00e-05
+             C        103    131      -    104    1.09e-01
+             D        101    127    110      -    2.16e-01
+    col total         284    378    374    316
+== graph noncausal: n texts = 350
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    129    109    112    3.71e-01
+             B        107      -    117    126    4.62e-01
+             C        118    112      -    120    8.62e-01
+             D        116    117    117      -    1.00e+00
+    col total         341    358    343    358
+== gpt causal: n texts = 79
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -     31     26     22    4.87e-01
+             B         21      -     35     23    1.15e-01
+             C         19     35      -     25    8.80e-02
+             D         26     27     26      -    1.00e+00
+    col total          66     93     87     70
+== gpt noncausal: n texts = 80
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -     26     20     34    1.65e-01
+             B         18      -     22     40    5.74e-03
+             C         26     23      -     31    5.75e-01
+             D         23     27     30      -    6.50e-01
+    col total          67     76     72    105
+== sagawa causal: n texts = 500
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    175    172    153    4.31e-01
+             B        161      -    178    161    5.67e-01
+             C        168    186      -    146    9.11e-02
+             D        168    167    165      -    9.90e-01
+    col total         497    528    515    460
+== sagawa noncausal: n texts = 500
+    first\last          A      B      C      D    row exact p (vs 1/3)
+             A          -    189    156    155    1.07e-01
+             B        157      -    164    179    4.69e-01
+             C        169    161      -    170    8.71e-01
+             D        158    178    164      -    5.31e-01
+    col total         484    528    484    504
+################ bert-base
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+== graph bert-base-uncased chain: n=338, chi2 p=1.70e-03, MC exact p=1.83e-03 (expected 28.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     25     42     28      95
+             B         18      -     45     31      94
+             C         19     24      -     26      69
+             D         18     28     34      -      80
+    col total          55     77    121     85
+    first: MC exact p=1.45e-01   last: MC exact p=5.00e-06
+== graph bert-base-uncased empty: n=350, chi2 p=3.85e-01, MC exact p=3.87e-01 (expected 29.2 per cell)
+    first\last          A      B      C      D   row total
+             A          -     32     31     30      93
+             B         33      -     40     25      98
+             C         25     32      -     22      79
+             D         20     27     33      -      80
+    col total          78     91    104     77
+    first: MC exact p=3.83e-01   last: MC exact p=1.38e-01
+== gpt bert-base-uncased chain: n=79, chi2 p=1.32e-01, MC exact p=1.34e-01 (expected 6.6 per cell)
+    first\last          A      B      C      D   row total
+             A          -      7     11      8      26
+             B          4      -      2     10      16
+             C          3      7      -      5      15
+             D          3     10      9      -      22
+    col total          10     24     22     23
+    first: MC exact p=2.54e-01   last: MC exact p=9.07e-02
+== gpt bert-base-uncased empty: n=80, chi2 p=1.53e-01, MC exact p=1.55e-01 (expected 6.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -      8      5      8      21
+             B          8      -     10      3      21
+             C          6      8      -     11      25
+             D          9      1      3      -      13
+    col total          23     17     18     22
+    first: MC exact p=2.79e-01   last: MC exact p=7.54e-01
+== sagawa bert-base-uncased chain: n=500, chi2 p=3.82e-02, MC exact p=3.84e-02 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     31     42     30     103
+             B         47      -     38     41     126
+             C         33     53      -     38     124
+             D         38     53     56      -     147
+    col total         118    137    136    109
+    first: MC exact p=5.18e-02   last: MC exact p=2.08e-01
+== sagawa bert-base-uncased empty: n=500, chi2 p=1.90e-01, MC exact p=1.90e-01 (expected 41.7 per cell)
+    first\last          A      B      C      D   row total
+             A          -     42     37     60     139
+             B         49      -     33     36     118
+             C         41     35      -     47     123
+             D         37     43     40      -     120
+    col total         127    120    110    143
+    first: MC exact p=5.36e-01   last: MC exact p=2.04e-01

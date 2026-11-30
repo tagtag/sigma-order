@@ -1,0 +1,421 @@
+--- GPU 1: Qwen/Qwen3-4B-Base on graphcorpus, 2b (rearrange=text, no leading space) ---
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.18it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.26it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.86it/s]
+# model=Qwen/Qwen3-4B-Base (causal)  corpus=fixed_text_graphcorpus.json  max_perms=24  shard=0/1  rearrange=text  prefix_space=False
+#   causal 10/338  (17s)
+#   causal 20/338  (28s)
+#   causal 30/338  (39s)
+#   causal 40/338  (49s)
+#   causal 50/338  (60s)
+#   causal 60/338  (71s)
+#   causal 70/338  (82s)
+#   causal 80/338  (92s)
+#   causal 90/338  (103s)
+#   causal 100/338  (114s)
+#   causal 110/338  (125s)
+#   causal 120/338  (135s)
+#   causal 130/338  (146s)
+#   causal 140/338  (157s)
+#   causal 150/338  (168s)
+#   causal 160/338  (178s)
+#   causal 170/338  (190s)
+#   causal 180/338  (201s)
+#   causal 190/338  (211s)
+#   causal 200/338  (222s)
+#   causal 210/338  (233s)
+#   causal 220/338  (243s)
+#   causal 230/338  (254s)
+#   causal 240/338  (265s)
+#   causal 250/338  (275s)
+#   causal 260/338  (286s)
+#   causal 270/338  (297s)
+#   causal 280/338  (307s)
+#   causal 290/338  (318s)
+#   causal 300/338  (329s)
+#   causal 310/338  (340s)
+#   causal 320/338  (350s)
+#   causal 330/338  (361s)
+# done causal: 338 texts
+#   noncausal 10/350  (380s)
+#   noncausal 20/350  (391s)
+#   noncausal 30/350  (402s)
+#   noncausal 40/350  (413s)
+#   noncausal 50/350  (424s)
+#   noncausal 60/350  (435s)
+#   noncausal 70/350  (446s)
+#   noncausal 80/350  (457s)
+#   noncausal 90/350  (468s)
+#   noncausal 100/350  (478s)
+#   noncausal 110/350  (489s)
+#   noncausal 120/350  (500s)
+#   noncausal 130/350  (510s)
+#   noncausal 140/350  (521s)
+#   noncausal 150/350  (532s)
+#   noncausal 160/350  (543s)
+#   noncausal 170/350  (554s)
+#   noncausal 180/350  (564s)
+#   noncausal 190/350  (575s)
+#   noncausal 200/350  (586s)
+#   noncausal 210/350  (597s)
+#   noncausal 220/350  (607s)
+#   noncausal 230/350  (618s)
+#   noncausal 240/350  (629s)
+#   noncausal 250/350  (640s)
+#   noncausal 260/350  (651s)
+#   noncausal 270/350  (661s)
+#   noncausal 280/350  (672s)
+#   noncausal 290/350  (683s)
+#   noncausal 300/350  (694s)
+#   noncausal 310/350  (704s)
+#   noncausal 320/350  (715s)
+#   noncausal 330/350  (726s)
+#   noncausal 340/350  (736s)
+#   noncausal 350/350  (747s)
+# done noncausal: 350 texts
+
+============================================================================================
+Written block order among all block orders: Qwen/Qwen3-4B-Base (causal), fixed_text_graphcorpus.json
+  688/688 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal       338    0.7708    0.6669    0.835       16.6%    0.08830   0.22655
+noncausal    350    0.4792    0.5036   -0.051        4.3%   -0.00507   0.24762
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.7708       0.4792   0.3228   2.186e-13
+z_written                  0.8353      -0.0506   0.3350   2.873e-14
+sigma_written              0.0883      -0.0051   0.3132   1.182e-12
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks HIGHER among arbitrary block
+  orders for causal texts than for non-causal ones.  Within
+  a text, with length and vocabulary held fixed, sigma
+  responds to causal order specifically.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json  (747s)
+--- GPU 1: gpt2-xl on graphcorpus_gpt, 2a (rearrange=blocks, no leading space) ---
+# model=gpt2-xl (causal)  corpus=fixed_text_graphcorpus_gpt.json  max_perms=24  shard=0/1  rearrange=blocks  prefix_space=False
+#   causal 10/79  (9s)
+#   causal 20/79  (15s)
+#   causal 30/79  (21s)
+#   causal 40/79  (28s)
+#   causal 50/79  (34s)
+#   causal 60/79  (41s)
+#   causal 70/79  (47s)
+# done causal: 79 texts
+#   noncausal 10/80  (59s)
+#   noncausal 20/80  (66s)
+#   noncausal 30/80  (72s)
+#   noncausal 40/80  (79s)
+#   noncausal 50/80  (85s)
+#   noncausal 60/80  (91s)
+#   noncausal 70/80  (98s)
+#   noncausal 80/80  (104s)
+# done noncausal: 80 texts
+
+============================================================================================
+Written block order among all block orders: gpt2-xl (causal), fixed_text_graphcorpus_gpt.json
+  159/159 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal        79    0.9375    0.9053    1.514       30.4%    0.35750   0.42039
+noncausal     80    0.8958    0.8651    1.313       17.5%    0.32203   0.39653
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.9375       0.8958   0.2778   2.089e-03
+z_written                  1.5137       1.3128   0.3434   1.870e-04
+sigma_written              0.3575       0.3220   0.1788   5.182e-02
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks HIGHER among arbitrary block
+  orders for causal texts than for non-causal ones.  Within
+  a text, with length and vocabulary held fixed, sigma
+  responds to causal order specifically.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2a/blkord_gpt2-xl__graphcorpus_gpt__0-1.json  (104s)
+--- GPU 1: gpt2-xl on graphcorpus_gpt, 2b (rearrange=text, no leading space) ---
+# model=gpt2-xl (causal)  corpus=fixed_text_graphcorpus_gpt.json  max_perms=24  shard=0/1  rearrange=text  prefix_space=False
+#   causal 10/79  (8s)
+#   causal 20/79  (15s)
+#   causal 30/79  (21s)
+#   causal 40/79  (28s)
+#   causal 50/79  (34s)
+#   causal 60/79  (41s)
+#   causal 70/79  (47s)
+# done causal: 79 texts
+#   noncausal 10/80  (60s)
+#   noncausal 20/80  (66s)
+#   noncausal 30/80  (73s)
+#   noncausal 40/80  (79s)
+#   noncausal 50/80  (86s)
+#   noncausal 60/80  (92s)
+#   noncausal 70/80  (98s)
+#   noncausal 80/80  (105s)
+# done noncausal: 80 texts
+
+============================================================================================
+Written block order among all block orders: gpt2-xl (causal), fixed_text_graphcorpus_gpt.json
+  159/159 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal        79    0.7708    0.6986    0.833       15.2%    0.09664   0.22622
+noncausal     80    0.5625    0.5417    0.293        6.2%    0.02321   0.17445
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.7708       0.5625   0.3256   3.861e-04
+z_written                  0.8328       0.2934   0.3411   2.058e-04
+sigma_written              0.0966       0.0232   0.3766   4.173e-05
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks HIGHER among arbitrary block
+  orders for causal texts than for non-causal ones.  Within
+  a text, with length and vocabulary held fixed, sigma
+  responds to causal order specifically.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2b/blkord_gpt2-xl__graphcorpus_gpt__0-1.json  (105s)
+--- GPU 1: gpt2-large on graphcorpus, 2b (rearrange=text, no leading space) ---
+# model=gpt2-large (causal)  corpus=fixed_text_graphcorpus.json  max_perms=24  shard=0/1  rearrange=text  prefix_space=False
+#   causal 10/338  (6s)
+#   causal 20/338  (11s)
+#   causal 30/338  (16s)
+#   causal 40/338  (21s)
+#   causal 50/338  (26s)
+#   causal 60/338  (31s)
+#   causal 70/338  (36s)
+#   causal 80/338  (41s)
+#   causal 90/338  (46s)
+#   causal 100/338  (51s)
+#   causal 110/338  (56s)
+#   causal 120/338  (61s)
+#   causal 130/338  (65s)
+#   causal 140/338  (70s)
+#   causal 150/338  (75s)
+#   causal 160/338  (80s)
+#   causal 170/338  (85s)
+#   causal 180/338  (90s)
+#   causal 190/338  (95s)
+#   causal 200/338  (100s)
+#   causal 210/338  (105s)
+#   causal 220/338  (109s)
+#   causal 230/338  (114s)
+#   causal 240/338  (119s)
+#   causal 250/338  (124s)
+#   causal 260/338  (129s)
+#   causal 270/338  (134s)
+#   causal 280/338  (139s)
+#   causal 290/338  (144s)
+#   causal 300/338  (149s)
+#   causal 310/338  (154s)
+#   causal 320/338  (159s)
+#   causal 330/338  (164s)
+# done causal: 338 texts
+#   noncausal 10/350  (173s)
+#   noncausal 20/350  (178s)
+#   noncausal 30/350  (183s)
+#   noncausal 40/350  (188s)
+#   noncausal 50/350  (192s)
+#   noncausal 60/350  (197s)
+#   noncausal 70/350  (203s)
+#   noncausal 80/350  (208s)
+#   noncausal 90/350  (213s)
+#   noncausal 100/350  (218s)
+#   noncausal 110/350  (222s)
+#   noncausal 120/350  (228s)
+#   noncausal 130/350  (232s)
+#   noncausal 140/350  (237s)
+#   noncausal 150/350  (242s)
+#   noncausal 160/350  (247s)
+#   noncausal 170/350  (252s)
+#   noncausal 180/350  (257s)
+#   noncausal 190/350  (262s)
+#   noncausal 200/350  (267s)
+#   noncausal 210/350  (272s)
+#   noncausal 220/350  (277s)
+#   noncausal 230/350  (282s)
+#   noncausal 240/350  (287s)
+#   noncausal 250/350  (292s)
+#   noncausal 260/350  (297s)
+#   noncausal 270/350  (302s)
+#   noncausal 280/350  (306s)
+#   noncausal 290/350  (311s)
+#   noncausal 300/350  (316s)
+#   noncausal 310/350  (321s)
+#   noncausal 320/350  (326s)
+#   noncausal 330/350  (331s)
+#   noncausal 340/350  (336s)
+#   noncausal 350/350  (341s)
+# done noncausal: 350 texts
+
+============================================================================================
+Written block order among all block orders: gpt2-large (causal), fixed_text_graphcorpus.json
+  688/688 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal       338    0.7292    0.6497    0.698       13.0%    0.05929   0.18829
+noncausal    350    0.5208    0.5244    0.082        3.7%    0.00661   0.17815
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.7292       0.5208   0.2624   2.476e-09
+z_written                  0.6983       0.0817   0.2715   7.201e-10
+sigma_written              0.0593       0.0066   0.2629   2.421e-09
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks HIGHER among arbitrary block
+  orders for causal texts than for non-causal ones.  Within
+  a text, with length and vocabulary held fixed, sigma
+  responds to causal order specifically.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2b/blkord_gpt2-large__graphcorpus__0-1.json  (341s)
+--- GPU 1: gpt2-medium on graphcorpus_gpt, 2b (rearrange=text, no leading space) ---
+# model=gpt2-medium (causal)  corpus=fixed_text_graphcorpus_gpt.json  max_perms=24  shard=0/1  rearrange=text  prefix_space=False
+#   causal 10/79  (4s)
+#   causal 20/79  (8s)
+#   causal 30/79  (11s)
+#   causal 40/79  (15s)
+#   causal 50/79  (18s)
+#   causal 60/79  (22s)
+#   causal 70/79  (25s)
+# done causal: 79 texts
+#   noncausal 10/80  (31s)
+#   noncausal 20/80  (34s)
+#   noncausal 30/80  (38s)
+#   noncausal 40/80  (41s)
+#   noncausal 50/80  (44s)
+#   noncausal 60/80  (48s)
+#   noncausal 70/80  (51s)
+#   noncausal 80/80  (54s)
+# done noncausal: 80 texts
+
+============================================================================================
+Written block order among all block orders: gpt2-medium (causal), fixed_text_graphcorpus_gpt.json
+  159/159 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal        79    0.8125    0.7276    1.010       13.9%    0.11132   0.23052
+noncausal     80    0.5417    0.5130    0.074        5.0%    0.00872   0.19849
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.8125       0.5417   0.4348   2.140e-06
+z_written                  1.0101       0.0742   0.4459   1.222e-06
+sigma_written              0.1113       0.0087   0.4959   6.800e-08
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks HIGHER among arbitrary block
+  orders for causal texts than for non-causal ones.  Within
+  a text, with length and vocabulary held fixed, sigma
+  responds to causal order specifically.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2b/blkord_gpt2-medium__graphcorpus_gpt__0-1.json  (54s)
+--- GPU 1: gpt2 on graphcorpus, 2b (rearrange=text, no leading space) ---
+# model=gpt2 (causal)  corpus=fixed_text_graphcorpus.json  max_perms=24  shard=0/1  rearrange=text  prefix_space=False
+#   causal 10/338  (3s)
+#   causal 20/338  (4s)
+#   causal 30/338  (6s)
+#   causal 40/338  (8s)
+#   causal 50/338  (10s)
+#   causal 60/338  (11s)
+#   causal 70/338  (13s)
+#   causal 80/338  (15s)
+#   causal 90/338  (17s)
+#   causal 100/338  (18s)
+#   causal 110/338  (20s)
+#   causal 120/338  (22s)
+#   causal 130/338  (24s)
+#   causal 140/338  (25s)
+#   causal 150/338  (27s)
+#   causal 160/338  (29s)
+#   causal 170/338  (31s)
+#   causal 180/338  (32s)
+#   causal 190/338  (34s)
+#   causal 200/338  (36s)
+#   causal 210/338  (37s)
+#   causal 220/338  (39s)
+#   causal 230/338  (41s)
+#   causal 240/338  (43s)
+#   causal 250/338  (44s)
+#   causal 260/338  (46s)
+#   causal 270/338  (48s)
+#   causal 280/338  (50s)
+#   causal 290/338  (51s)
+#   causal 300/338  (53s)
+#   causal 310/338  (55s)
+#   causal 320/338  (57s)
+#   causal 330/338  (59s)
+# done causal: 338 texts
+#   noncausal 10/350  (62s)
+#   noncausal 20/350  (64s)
+#   noncausal 30/350  (65s)
+#   noncausal 40/350  (67s)
+#   noncausal 50/350  (69s)
+#   noncausal 60/350  (70s)
+#   noncausal 70/350  (72s)
+#   noncausal 80/350  (74s)
+#   noncausal 90/350  (76s)
+#   noncausal 100/350  (77s)
+#   noncausal 110/350  (79s)
+#   noncausal 120/350  (81s)
+#   noncausal 130/350  (83s)
+#   noncausal 140/350  (84s)
+#   noncausal 150/350  (86s)
+#   noncausal 160/350  (88s)
+#   noncausal 170/350  (90s)
+#   noncausal 180/350  (91s)
+#   noncausal 190/350  (93s)
+#   noncausal 200/350  (95s)
+#   noncausal 210/350  (96s)
+#   noncausal 220/350  (98s)
+#   noncausal 230/350  (100s)
+#   noncausal 240/350  (102s)
+#   noncausal 250/350  (103s)
+#   noncausal 260/350  (105s)
+#   noncausal 270/350  (107s)
+#   noncausal 280/350  (108s)
+#   noncausal 290/350  (110s)
+#   noncausal 300/350  (112s)
+#   noncausal 310/350  (114s)
+#   noncausal 320/350  (115s)
+#   noncausal 330/350  (117s)
+#   noncausal 340/350  (119s)
+#   noncausal 350/350  (120s)
+# done noncausal: 350 texts
+
+============================================================================================
+Written block order among all block orders: gpt2 (causal), fixed_text_graphcorpus.json
+  688/688 texts enumerated exactly
+  percentile: 0.50 = indistinguishable from an arbitrary order, 1.00 = the most forward-costly of them all
+============================================================================================
+group          n   med pct  mean pct    med z  strict max  med sigma   med max
+causal       338    0.6458    0.5800    0.435        9.2%    0.03296   0.16000
+noncausal    350    0.5208    0.5090    0.057        6.9%    0.00493   0.16677
+
+measure                med causal  med noncaus        r           p
+percentile_written         0.6458       0.5208   0.1427   1.190e-03
+z_written                  0.4348       0.0573   0.1446   1.034e-03
+sigma_written              0.0330       0.0049   0.1466   8.747e-04
+
+============================================================================================
+Reading
+============================================================================================
+  The authored order ranks EQUALLY HIGH in both groups.
+  With every between-set confound removed, what sigma
+  responds to is the text being in its authored order, not
+  its causal structure.  The causal/non-causal effect size
+  is then not evidence that entropy production measures
+  causality.
+
+# wrote /workspace/ab_send/runpod_all/results_delta_2b/blkord_gpt2__graphcorpus__0-1.json  (121s)
+GPU 1 done

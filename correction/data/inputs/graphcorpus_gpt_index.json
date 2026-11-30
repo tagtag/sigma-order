@@ -1,0 +1,1115 @@
+[
+ {
+  "category": "causal",
+  "index": 0,
+  "id": "g01_chain_009",
+  "graph": "chain",
+  "text": "In a loft a rope supporting the hay chute unravelled at a knot. Beside a dangling length of unravelled rope, the hay chute dropped onto a feed sack. The metal lip of the hay chute split a feed sack along a seam. Barley streamed through a torn sack beneath the hay chute."
+ },
+ {
+  "category": "causal",
+  "index": 1,
+  "id": "g01_chain_012",
+  "graph": "chain",
+  "text": "A skier's mitten snagged on the emergency cord beside the ski tow. A taut emergency cord pulled a cutoff pin from the ski tow. Inside the ski tow a spring contact opened across an empty pin socket. The electric motor of the ski tow lost power across an open contact."
+ },
+ {
+  "category": "noncausal",
+  "index": 0,
+  "id": "g01_empty_004",
+  "graph": "empty",
+  "text": "A street musician plucked a mandolin beside the lily pond. A dog walker strolled along a gravel path around the lily pond. A beetle clambered over a pine cone near the lily pond. A cyclist unwrapped a sandwich on a bench overlooking the lily pond."
+ },
+ {
+  "category": "noncausal",
+  "index": 1,
+  "id": "g01_empty_019",
+  "graph": "empty",
+  "text": "A beetle crawled along a pebble beneath the riverside willow. A pigeon flew across the river opposite the riverside willow. Beside the riverside willow a street musician played a waltz on an accordion. A photographer took a close view of the riverside willow from the bank."
+ },
+ {
+  "category": "noncausal",
+  "index": 2,
+  "id": "g01_empty_014",
+  "graph": "empty",
+  "text": "A squirrel leapt over a stone at the foot of the pear tree. With a clinometer a surveyor measured the height of the pear tree. A beetle wandered across a loose apple crate beside the pear tree. A street musician practiced a fiddle tune in the shade of the pear tree."
+ },
+ {
+  "category": "causal",
+  "index": 2,
+  "id": "g01_chain_008",
+  "graph": "chain",
+  "text": "A drifting barge nudged the outer face of the dock gate. Under a barge bow the dock gate swung against a rubber buffer. A rubber buffer at the dock gate flattened against a hollow steel post. Air hissed through a pinhole in the flattened buffer at the dock gate."
+ },
+ {
+  "category": "noncausal",
+  "index": 3,
+  "id": "g01_empty_010",
+  "graph": "empty",
+  "text": "A bus driver pointed out the eroded bluff from a coastal turnout. A mail carrier crossed a meadow inland from the eroded bluff. A painter mixed ochre paint on a palette opposite the eroded bluff. On the beach below the eroded bluff a child counted striped shells."
+ },
+ {
+  "category": "noncausal",
+  "index": 4,
+  "id": "g01_empty_007",
+  "graph": "empty",
+  "text": "A bus driver ate a sandwich across from the ski lodge. A mail carrier walked past the ski lodge with a bundle of envelopes. A butterfly circled the alpine flowers below the ski lodge. Beneath the eaves of the ski lodge a cat stretched on a bench."
+ },
+ {
+  "category": "noncausal",
+  "index": 5,
+  "id": "g01_empty_005",
+  "graph": "empty",
+  "text": "A bus driver studied a road map outside the pump house. A crow crossed the sky above the pump house with a walnut. A delivery driver drank coffee in a van opposite the pump house. A cat stalked through tall grass alongside the pump house."
+ },
+ {
+  "category": "causal",
+  "index": 3,
+  "id": "g01_chain_019",
+  "graph": "chain",
+  "text": "A beekeeper set a full honey super on the hive scale. A loaded weighing platform on the hive scale compressed a coil spring. A coil spring under compression in the hive scale pushed a toothed rack sideways. A sliding rack inside the hive scale rotated a brass pointer across a dial."
+ },
+ {
+  "category": "causal",
+  "index": 4,
+  "id": "g01_chain_016",
+  "graph": "chain",
+  "text": "Frost split a narrow rock pedestal beneath the roadside boulder. On a mountain pass the roadside boulder toppled off a broken pedestal. At the foot of a rocky pedestal the roadside boulder struck a buried water main. A jet of water rose through the impact hole directly beneath the roadside boulder."
+ },
+ {
+  "category": "causal",
+  "index": 5,
+  "id": "g01_chain_013",
+  "graph": "chain",
+  "text": "On a fishing quay a gust caught the canvas cover of the landing crane. Windblown canvas on the landing crane snagged a loaded bait bucket by a wicker handle. A bait bucket hanging from windblown canvas on the landing crane tipped sideways. Silver sprats spilled from a tilted bucket beside the landing crane."
+ },
+ {
+  "category": "noncausal",
+  "index": 6,
+  "id": "g01_empty_016",
+  "graph": "empty",
+  "text": "A mail carrier counted the visible arches of the stone bridge. A photographer knelt on a gravel bar opposite the stone bridge. From a hillside path a tourist drew the stone bridge in pencil. A news reporter recorded a spoken description of the stone bridge."
+ },
+ {
+  "category": "causal",
+  "index": 6,
+  "id": "g01_chain_015",
+  "graph": "chain",
+  "text": "Surf washed the sand from beneath a paving slab on the cliff path. An unsupported paving slab on the cliff path pitched into a wooden fence. A plunging paving slab from the cliff path knocked a fence rail into the sea. A splash rose around a fallen fence rail below the cliff path."
+ },
+ {
+  "category": "causal",
+  "index": 7,
+  "id": "g01_chain_007",
+  "graph": "chain",
+  "text": "High on a ski slope a sliding snow slab struck the trail marker. Under a bank of moving snow the trail marker toppled across a narrow drainage channel. Meltwater pooled uphill of the trail marker in a blocked drainage channel. A floating pine cone beside the trail marker rose above the drainage channel rim."
+ },
+ {
+  "category": "causal",
+  "index": 8,
+  "id": "g01_chain_000",
+  "graph": "chain",
+  "text": "On a mountain road a wheel nut fell from the gravel truck. A wheel slipped off the last bare mounting stud of the gravel truck. The exposed brake drum of the gravel truck scraped along the asphalt. Orange sparks flew from the pavement beneath the dragging drum of the gravel truck."
+ },
+ {
+  "category": "causal",
+  "index": 9,
+  "id": "g01_chain_001",
+  "graph": "chain",
+  "text": "In a railway cabin a falling toolbox struck the signal lever. Under a heavy toolbox the signal lever pivoted toward the cabin floor. The descending handle of the signal lever depressed a brass bellows. A puff of air from a compressed bellows beneath the signal lever sounded a whistle."
+ },
+ {
+  "category": "noncausal",
+  "index": 7,
+  "id": "g01_empty_013",
+  "graph": "empty",
+  "text": "A retired engineer examined the masonry joints of the arched bridge through field glasses. A cyclist wheeled a bicycle through the lane below the arched bridge. A crow carried a twig across the sky above the arched bridge. From a grassy knoll a painter outlined the arched bridge in blue ink."
+ },
+ {
+  "category": "causal",
+  "index": 10,
+  "id": "g01_chain_017",
+  "graph": "chain",
+  "text": "On a freighter a crane hook tore the latch off the cargo hatch. On a freighter the cargo hatch sprang open against a broken latch. Rain poured through the cargo hatch into a hold full of paper bales. Paper bales beneath the cargo hatch swelled with rainwater inside the hold."
+ },
+ {
+  "category": "causal",
+  "index": 11,
+  "id": "g01_chain_005",
+  "graph": "chain",
+  "text": "In a service bay a mechanic unscrewed the drain plug from the oil pan. Warm oil streamed through the open drain hole of the oil pan. A catch basin under the oil pan pressed down a spring platform under the weight of warm oil. The sinking platform beneath the oil pan depressed a floor switch."
+ },
+ {
+  "category": "noncausal",
+  "index": 8,
+  "id": "g01_empty_002",
+  "graph": "empty",
+  "text": "A butterfly fluttered past the bakery window above a bed of lavender. In a planter outside the bakery window a beetle climbed a stalk. A news reporter watched a baker knead dough through the bakery window. A delivery driver parked a van across the lane from the bakery window."
+ },
+ {
+  "category": "noncausal",
+  "index": 9,
+  "id": "g01_empty_009",
+  "graph": "empty",
+  "text": "A photographer composed a winter portrait of the red barn across a field. A pigeon strutted along a fence rail behind the red barn. A surveyor sighted the roof ridge of the red barn through a telescope. A child balanced on a stepping stone beside the red barn."
+ },
+ {
+  "category": "noncausal",
+  "index": 10,
+  "id": "g01_empty_018",
+  "graph": "empty",
+  "text": "A butterfly visited a pot of thyme beside the bread oven. A painter captured the brickwork of the bread oven in watercolour. Near the bread oven a mail carrier sniffed the scent of sourdough. A cyclist leaned against a courtyard wall opposite the bread oven."
+ },
+ {
+  "category": "causal",
+  "index": 12,
+  "id": "g01_chain_006",
+  "graph": "chain",
+  "text": "In a warm kitchen dough rose above the rim of the bread tin. A bulge of dough overhanging the bread tin dropped onto a hot oven element. A scrap of bread dough charred on the glowing element beneath the bread tin. A wisp of smoke rose from charred dough underneath the bread tin."
+ },
+ {
+  "category": "noncausal",
+  "index": 11,
+  "id": "g01_empty_003",
+  "graph": "empty",
+  "text": "A dog walker paused on a footpath overlooking the packhorse bridge. A child drew the packhorse bridge with chalk on a slate. A tourist listened to running water under the packhorse bridge. A photographer fitted a wide lens beside the packhorse bridge."
+ },
+ {
+  "category": "noncausal",
+  "index": 12,
+  "id": "g01_empty_001",
+  "graph": "empty",
+  "text": "A dog walker followed the bridle path around the timber barn. A schoolteacher counted the shuttered windows along the timber barn. In front of the timber barn a mail carrier sorted envelopes by address. A jogger sprinted between the timber barn and a stand of poplars."
+ },
+ {
+  "category": "causal",
+  "index": 13,
+  "id": "g01_chain_002",
+  "graph": "chain",
+  "text": "Under a kitchen basin frost split the base of the sink trap. Wastewater dripped through a narrow split in the sink trap. A paper bag beneath the sink trap sagged under the weight of dripping wastewater. A tin of tea fell through the sagging paper beneath the sink trap."
+ },
+ {
+  "category": "causal",
+  "index": 14,
+  "id": "g01_chain_004",
+  "graph": "chain",
+  "text": "Above a harbour quay the hoist cable supporting the fish basket snapped. Between two moored trawlers the fish basket plunged into deep water. Seawater poured through the submerged wicker base of the fish basket. Inside the fish basket a cork tally marker floated off the flooded wicker base."
+ },
+ {
+  "category": "noncausal",
+  "index": 13,
+  "id": "g01_empty_000",
+  "graph": "empty",
+  "text": "A dog walker watched gulls from the beach opposite the sea stack. A butterfly skimmed a patch of sea thrift overlooking the sea stack. A cat crouched on a cottage sill facing the sea stack. A group of students estimated the height of the sea stack from shore."
+ },
+ {
+  "category": "noncausal",
+  "index": 14,
+  "id": "g01_empty_017",
+  "graph": "empty",
+  "text": "A child imitated the shape of the harbour bell with cupped hands. On a scrap of canvas a painter portrayed the harbour bell in silhouette. A jogger passed the harbour bell on the way around the fishing quay. A crow perched on a bollard directly below the harbour bell."
+ },
+ {
+  "category": "causal",
+  "index": 15,
+  "id": "g01_chain_010",
+  "graph": "chain",
+  "text": "Heavy snow accumulated in the centre of the orchard net. Under a mound of snow the orchard net sagged onto a pear branch. A pear branch pinned beneath the orchard net snapped at a narrow fork. Pears tumbled from a broken branch underneath the orchard net."
+ },
+ {
+  "category": "causal",
+  "index": 16,
+  "id": "g01_chain_018",
+  "graph": "chain",
+  "text": "In a repair bay a mechanic opened the release valve on the trolley jack. Hydraulic oil flowed out of the lifting cylinder inside the trolley jack. The ram of the trolley jack sank into a draining hydraulic cylinder. A chassis resting on the descending ram of the trolley jack settled onto axle stands."
+ },
+ {
+  "category": "causal",
+  "index": 17,
+  "id": "g01_chain_014",
+  "graph": "chain",
+  "text": "Waves scoured a deep hollow beneath one pillar of the chalk arch. An undercut pillar of the chalk arch buckled under the weight of chalk. The unsupported crown of the chalk arch crashed into a tidal pool. Water splashed over the rim of the impact pool beneath the chalk arch."
+ },
+ {
+  "category": "causal",
+  "index": 18,
+  "id": "g01_chain_003",
+  "graph": "chain",
+  "text": "Deep inside the burning pine a pocket of resinous wood burst apart. A glowing splinter of the burning pine landed in a dry fern bed. A fern frond smouldered around a glowing splinter of the burning pine. Grey smoke curled from a smouldering fern beside the burning pine."
+ },
+ {
+  "category": "noncausal",
+  "index": 15,
+  "id": "g01_empty_015",
+  "graph": "empty",
+  "text": "A tourist peered over the stone rim of the village well. A group of students traced the outline of the village well on sketchpads. A pigeon landed on a garden gate beyond the village well. A child waved a ribbon in the open space beside the village well."
+ },
+ {
+  "category": "causal",
+  "index": 19,
+  "id": "g01_chain_011",
+  "graph": "chain",
+  "text": "Water froze inside a narrow seam running across the granite slab. An ice wedge in the granite slab pried a thick flake from one face. A falling granite flake from the granite slab punched through a thin shelf of ice. Lake water welled through a flake-sized opening in the ice below the granite slab."
+ },
+ {
+  "category": "noncausal",
+  "index": 16,
+  "id": "g01_empty_011",
+  "graph": "empty",
+  "text": "A local historian transcribed the inscription above the entrance to the white lighthouse. A tourist posed for a portrait in front of the white lighthouse. A cyclist coasted down the lane past the white lighthouse. A mail carrier checked a wristwatch in the shade of the white lighthouse."
+ },
+ {
+  "category": "noncausal",
+  "index": 17,
+  "id": "g01_empty_012",
+  "graph": "empty",
+  "text": "A painter sketched the basalt column in charcoal on cream paper. From a marked trail a tourist admired the basalt column through binoculars. A photographer framed the basalt column between two distant volcanic peaks. A butterfly rested on a thistle beside the basalt column."
+ },
+ {
+  "category": "noncausal",
+  "index": 18,
+  "id": "g01_empty_006",
+  "graph": "empty",
+  "text": "On the sandy bank a beetle scurried past the river gauge. A group of students read the water level on the river gauge. A jogger tied a shoelace on a bench overlooking the river gauge. A pigeon pecked at grass seeds near the foot of the river gauge."
+ },
+ {
+  "category": "noncausal",
+  "index": 19,
+  "id": "g01_empty_008",
+  "graph": "empty",
+  "text": "A crow hopped over a fallen twig beside the village standpipe. A local historian sketched the brass lettering on the village standpipe. Above the village standpipe a pigeon glided toward a tiled roof. A cat dozed on a low wall opposite the village standpipe."
+ },
+ {
+  "category": "causal",
+  "index": 20,
+  "id": "g02_chain_016",
+  "graph": "chain",
+  "text": "Groundwater dissolved slender limestone pillars inside the limestone cavern. A roof slab fell from an unsupported span inside the limestone cavern. The impact of a falling roof slab shattered a calcite basin inside the limestone cavern. Water spilled through a jagged breach in a calcite basin inside the limestone cavern."
+ },
+ {
+  "category": "causal",
+  "index": 21,
+  "id": "g02_chain_017",
+  "graph": "chain",
+  "text": "A beekeeper placed a full honey super on the hive scale. The weighing platform of the hive scale sank under a full honey super. A descending platform drove a toothed rack downward inside the hive scale. A moving rack turned a brass indicator gear inside the hive scale."
+ },
+ {
+  "category": "causal",
+  "index": 22,
+  "id": "g02_chain_008",
+  "graph": "chain",
+  "text": "Wet snow accumulated in a deep ridge along a limb of the apple tree. A lower limb of the apple tree buckled under a heavy snow load. A buckling limb of the apple tree knocked a ladder off a fence hook. A falling ladder crushed a wicker picking basket beneath the apple tree."
+ },
+ {
+  "category": "noncausal",
+  "index": 20,
+  "id": "g02_empty_017",
+  "graph": "empty",
+  "text": "A cyclist glanced up at the station clock from the forecourt. A pigeon cooed from a gutter above the station clock. On a bench beneath the station clock a bus driver finished a crossword. An elderly couple posed for a photograph beneath the station clock."
+ },
+ {
+  "category": "noncausal",
+  "index": 21,
+  "id": "g02_empty_009",
+  "graph": "empty",
+  "text": "A tourist posed for a portrait beside the granite outcrop. A schoolteacher counted visible mineral bands across the granite outcrop. Through a telephoto lens a photographer framed the granite outcrop against snow. A dog walker paused in a patch of shade below the granite outcrop."
+ },
+ {
+  "category": "noncausal",
+  "index": 22,
+  "id": "g02_empty_001",
+  "graph": "empty",
+  "text": "A butterfly settled on a violet beside the lookout tower. A group of students drew the lookout tower from a trailhead. Below the lookout tower an elderly couple listened to a woodpecker. A local historian photographed the lookout tower through a gap in the pines."
+ },
+ {
+  "category": "causal",
+  "index": 23,
+  "id": "g02_chain_012",
+  "graph": "chain",
+  "text": "A mechanic opened a hydraulic release valve on the floor jack. Hydraulic fluid escaped from a loaded cylinder inside the floor jack. The lifting arm of the floor jack sank under a transmission cradle. A descending transmission cradle flattened a paper cup beside the floor jack."
+ },
+ {
+  "category": "noncausal",
+  "index": 23,
+  "id": "g02_empty_006",
+  "graph": "empty",
+  "text": "A squirrel bounded across a low wall outside the service garage. A news reporter interviewed a mechanic across the street from the service garage. A jogger tied a shoelace on the pavement beside the service garage. Above the service garage a crow circled with a twig in flight."
+ },
+ {
+  "category": "noncausal",
+  "index": 24,
+  "id": "g02_empty_004",
+  "graph": "empty",
+  "text": "A painter held a color swatch beside the outdoor faucet. A beetle crawled up a brick wall beneath the outdoor faucet. In a notebook a child drew the outdoor faucet in green pencil. A squirrel cracked a hazelnut on a step near the outdoor faucet."
+ },
+ {
+  "category": "causal",
+  "index": 24,
+  "id": "g02_chain_002",
+  "graph": "chain",
+  "text": "Floodwater scoured a deep hollow beneath the willow stump. The unsupported weight of the willow stump tore a final root anchor loose. Freed from a root anchor, the willow stump tumbled down a muddy bank. The impact of the willow stump punched a dent in a beached canoe."
+ },
+ {
+  "category": "noncausal",
+  "index": 25,
+  "id": "g02_empty_008",
+  "graph": "empty",
+  "text": "A mail carrier walked past the harbor lock with a canvas satchel. Near the harbor lock a street musician bowed a violin beside a warehouse. A surveyor sighted across the harbor lock from a stone bollard. A retired engineer watched a cormorant dive outside the harbor lock."
+ },
+ {
+  "category": "causal",
+  "index": 25,
+  "id": "g02_chain_019",
+  "graph": "chain",
+  "text": "Hail punched a hole in a clear panel on the greenhouse roof. Rain streamed through a perforated panel in the greenhouse roof into a suspended bucket. The weight of collected rainwater snapped a bucket cord beneath the greenhouse roof. A falling bucket smashed a ceramic seed tray beneath the greenhouse roof."
+ },
+ {
+  "category": "noncausal",
+  "index": 26,
+  "id": "g02_empty_015",
+  "graph": "empty",
+  "text": "A jogger counted dragonflies above the garden pond from a gravel path. A news reporter recorded birdsong beside the garden pond. From a bench overlooking the garden pond a schoolteacher sketched a water lily. A retired engineer ate a pear under a willow beside the garden pond."
+ },
+ {
+  "category": "causal",
+  "index": 26,
+  "id": "g02_chain_009",
+  "graph": "chain",
+  "text": "A mechanic unscrewed a drain plug from the oil pan. Warm oil streamed through an open drain hole beneath the oil pan. A shallow tray overflowed with draining oil directly beneath the oil pan. Overflow from a shallow tray soaked a cardboard mat beneath the oil pan."
+ },
+ {
+  "category": "causal",
+  "index": 27,
+  "id": "g02_chain_011",
+  "graph": "chain",
+  "text": "A shunter withdrew a wheel chock from beneath the freight wagon. On a siding without a wheel chock, the freight wagon rolled downhill into a spring buffer. An advancing buffer plate on the freight wagon compressed a trackside buffer spring. A compressed buffer spring pushed the freight wagon backward along a siding."
+ },
+ {
+  "category": "causal",
+  "index": 28,
+  "id": "g02_chain_013",
+  "graph": "chain",
+  "text": "A front tire on the gravel truck burst on a narrow mountain bend. A bare front rim on the gravel truck dug into a soft shoulder. Pivoting on a buried front rim, the gravel truck tipped onto one side. A load of shale spilled over a tilted sideboard on the gravel truck."
+ },
+ {
+  "category": "causal",
+  "index": 29,
+  "id": "g02_chain_000",
+  "graph": "chain",
+  "text": "A signal operator pulled a mechanical lever beneath the station signal. A lever arm drew a steel cable taut inside the station signal. Cable tension lifted a weighted semaphore blade on the station signal. A rising semaphore blade swung a green lens across the lamp on the station signal."
+ },
+ {
+  "category": "noncausal",
+  "index": 27,
+  "id": "g02_empty_005",
+  "graph": "empty",
+  "text": "A beetle climbed a grass stalk beside the stone bridge. A retired engineer counted masonry courses in the stone bridge from a footpath. A butterfly hovered above a patch of mint beneath the stone bridge. A jogger followed the towpath under the stone bridge at a steady pace."
+ },
+ {
+  "category": "causal",
+  "index": 30,
+  "id": "g02_chain_010",
+  "graph": "chain",
+  "text": "A seam split in a storage tank inside the water tower. Water gushed through a torn tank seam inside the water tower. A jet of escaping water spun a paddle alarm inside the water tower. A revolving alarm paddle struck a warning gong inside the water tower."
+ },
+ {
+  "category": "noncausal",
+  "index": 28,
+  "id": "g02_empty_012",
+  "graph": "empty",
+  "text": "A cat slept on a folded blanket beside the tire rack. A bus driver counted spare tires on the tire rack from a doorway. A street musician tucked a harmonica into a coat pocket near the tire rack. A child crouched beside the tire rack with a picture book."
+ },
+ {
+  "category": "noncausal",
+  "index": 29,
+  "id": "g02_empty_018",
+  "graph": "empty",
+  "text": "A surveyor measured the station canopy from a tripod across the tracks. A delivery driver rested on a bench beneath the station canopy. Beneath the station canopy a street musician tuned a mandolin by ear. A cat stalked a drifting leaf beside the station canopy."
+ },
+ {
+  "category": "noncausal",
+  "index": 30,
+  "id": "g02_empty_002",
+  "graph": "empty",
+  "text": "A surveyor measured the width of the firebreak with a rangefinder. A jogger crossed the firebreak along a marked forest trail. A group of students sketched the firebreak from a rocky overlook. A mail carrier spotted a hare near the firebreak from a parked van."
+ },
+ {
+  "category": "noncausal",
+  "index": 31,
+  "id": "g02_empty_010",
+  "graph": "empty",
+  "text": "A street musician played a waltz across the square from the harbor lighthouse. A schoolteacher traced the outline of the harbor lighthouse in a sketchbook. A group of students counted windows in the harbor lighthouse from shore. A local historian dictated a description of the harbor lighthouse into a recorder."
+ },
+ {
+  "category": "noncausal",
+  "index": 32,
+  "id": "g02_empty_013",
+  "graph": "empty",
+  "text": "A retired engineer photographed the village well from the market steps. A painter mixed ochre on a palette beside the village well. A beetle crawled across a dandelion near the village well. Beside the village well a squirrel balanced on a hazel branch."
+ },
+ {
+  "category": "noncausal",
+  "index": 33,
+  "id": "g02_empty_000",
+  "graph": "empty",
+  "text": "A schoolteacher drew the farm windmill in a spiral notebook. A squirrel buried an acorn in grass near the farm windmill. Beside the farm windmill a delivery driver zipped up a jacket. A cyclist coasted past the farm windmill along a gravel lane."
+ },
+ {
+  "category": "causal",
+  "index": 31,
+  "id": "g02_chain_007",
+  "graph": "chain",
+  "text": "A baker withdrew a slide gate from the outlet of the flour hopper. A stream of rye flour dropped into a weighing pan beneath the flour hopper. A flour burden tipped a counterbalanced weighing pan beneath the flour hopper. The rim of a tilting weighing pan depressed a cutoff switch beneath the flour hopper."
+ },
+ {
+  "category": "noncausal",
+  "index": 34,
+  "id": "g02_empty_011",
+  "graph": "empty",
+  "text": "An elderly couple shared a sandwich on a bench overlooking the chalk cliff. A photographer framed the chalk cliff between two distant sea stacks. From a grassy headland a surveyor measured the height of the chalk cliff. A jogger followed a marked footpath inland from the chalk cliff."
+ },
+ {
+  "category": "causal",
+  "index": 32,
+  "id": "g02_chain_006",
+  "graph": "chain",
+  "text": "A baker drew a sliding damper clear of a flue above the bread oven. An updraft pulled air through an ember bed inside the bread oven. A rush of air fanned buried embers into flames inside the bread oven. Flames from a rekindled ember bed ignited a dry beech billet inside the bread oven."
+ },
+ {
+  "category": "noncausal",
+  "index": 35,
+  "id": "g02_empty_007",
+  "graph": "empty",
+  "text": "A cat watched silver minnows from the edge of the ferry pier. A mail carrier read a timetable on the ferry pier. From a hilltop a surveyor sighted along the ferry pier through a telescope. A street musician hummed a tune under an awning beside the ferry pier."
+ },
+ {
+  "category": "causal",
+  "index": 33,
+  "id": "g02_chain_018",
+  "graph": "chain",
+  "text": "The basalt boulder toppled from a ledge above a frozen tarn. The basalt boulder punched a hole through the ice covering a frozen tarn. The basalt boulder plunged through icy water onto a bed of fine silt. The basalt boulder sent a cloud of bottom sediment billowing underwater."
+ },
+ {
+  "category": "causal",
+  "index": 34,
+  "id": "g02_chain_001",
+  "graph": "chain",
+  "text": "A taut mooring rope on the fishing boat parted under a heavy swell. Freed from a mooring rope, the fishing boat drifted sideways into a floating boom. The hull of the fishing boat shoved a floating boom against a brass bell. A brass bell rang beside the fishing boat under a blow from a floating boom."
+ },
+ {
+  "category": "causal",
+  "index": 35,
+  "id": "g02_chain_003",
+  "graph": "chain",
+  "text": "Yeast gas inflated tiny pockets throughout the bread dough inside a proving box. The expanding bulk of the bread dough lifted a wooden lid above a box rim. Sunlight entered a proving box above the bread dough through a gap beneath a raised lid. A narrow sunbeam warmed a small patch on the bread dough inside a proving box."
+ },
+ {
+  "category": "causal",
+  "index": 36,
+  "id": "g02_chain_015",
+  "graph": "chain",
+  "text": "A rusty hinge pin slipped out of a bottom hatch on the lobster pot. A bottom hatch detached from an empty hinge socket on the lobster pot. A dead mackerel slipped through an open bottom hatch in the lobster pot. A gull snatched a falling mackerel from midair beneath the lobster pot."
+ },
+ {
+  "category": "causal",
+  "index": 37,
+  "id": "g02_chain_004",
+  "graph": "chain",
+  "text": "An axle snapped inside the hoist drum of the cargo crane. The unsupported hoist drum slid off a mounting bracket on the cargo crane. A falling hoist drum struck a steel toolbox beneath the cargo crane. Spanners spilled across the quay from an overturned toolbox beneath the cargo crane."
+ },
+ {
+  "category": "noncausal",
+  "index": 36,
+  "id": "g02_empty_014",
+  "graph": "empty",
+  "text": "A jogger followed a ridge trail overlooking the lava dome. A tourist inspected the lava dome through a pair of binoculars. At the foot of the lava dome a beetle crawled across loose pumice. A crow soared above the lava dome on an updraft."
+ },
+ {
+  "category": "noncausal",
+  "index": 37,
+  "id": "g02_empty_016",
+  "graph": "empty",
+  "text": "A mail carrier read the scale on the rain gauge from a garden path. A pigeon strutted through a patch of clover beside the rain gauge. Across the field from the rain gauge a crow landed on a scarecrow. A child knelt beside the rain gauge with a magnifying glass."
+ },
+ {
+  "category": "causal",
+  "index": 38,
+  "id": "g02_chain_014",
+  "graph": "chain",
+  "text": "Persistent rain softened a clay arch above the riverbank burrow. A softened clay arch collapsed across the mouth of the riverbank burrow. Spring water backed up behind a clay blockage inside the riverbank burrow. Pressure from impounded spring water ruptured a thin sidewall of the riverbank burrow."
+ },
+ {
+  "category": "noncausal",
+  "index": 38,
+  "id": "g02_empty_019",
+  "graph": "empty",
+  "text": "An elderly couple watched sandpipers from a seat beside the harbor slipway. A painter studied reflections in a puddle beside the harbor slipway. A beetle crept under a dry leaf above the harbor slipway. A child held a seashell to one ear beside the harbor slipway."
+ },
+ {
+  "category": "causal",
+  "index": 39,
+  "id": "g02_chain_005",
+  "graph": "chain",
+  "text": "A mat of pine branches lodged across the inlet of the road culvert. Runoff pooled against a plug of branches outside the road culvert. Ponded water overtopped a gravel embankment above the road culvert. A sheet of overflowing water scoured a gully beside the road culvert."
+ },
+ {
+  "category": "noncausal",
+  "index": 39,
+  "id": "g02_empty_003",
+  "graph": "empty",
+  "text": "A delivery driver checked a parcel label beside the mountain road. A jogger stretched beneath a pine overlooking the mountain road. From a shoulder of the mountain road a news reporter photographed the valley. A mail carrier crossed the mountain road on foot near a hairpin bend."
+ },
+ {
+  "category": "causal",
+  "index": 40,
+  "id": "g03_chain_015",
+  "graph": "chain",
+  "text": "Freezing rain coated the mesh of the orchard net with heavy ice. An ice-laden panel of the orchard net sagged onto a slender pear branch. A pear branch bowed under the weight of the orchard net against a clay pot. The rim of a clay pot cracked under a bent branch beneath the orchard net."
+ },
+ {
+  "category": "causal",
+  "index": 41,
+  "id": "g03_chain_014",
+  "graph": "chain",
+  "text": "A branch caught the mooring line of the pond skimmer in the garden pond. The taut mooring line pulled the pond skimmer against a pointed edging stone. The plastic float on the pond skimmer tore open against a stone point. Pond water seeped inside the punctured float on the pond skimmer."
+ },
+ {
+  "category": "causal",
+  "index": 42,
+  "id": "g03_chain_012",
+  "graph": "chain",
+  "text": "The orchard cart slipped off a narrow ledge beside the apple shed. The orchard cart landed axle deep in mud beneath the ledge. The orchard cart plugged a drainage ditch with a mudbound rear wheel. The orchard cart flooded through low slats in the rising ditch water."
+ },
+ {
+  "category": "noncausal",
+  "index": 40,
+  "id": "g03_empty_014",
+  "graph": "empty",
+  "text": "A painter mixed a gray matching the uprights of the tire rack. A cat slept on a folded blanket beneath the tire rack. A jogger tied a loose shoelace on the pavement beside the tire rack. A tourist photographed a row of whitewall tires on the tire rack."
+ },
+ {
+  "category": "causal",
+  "index": 43,
+  "id": "g03_chain_011",
+  "graph": "chain",
+  "text": "A loose iron shackle fell from a crane onto the release pedal of the dockside hopper. The depressed pedal of the dockside hopper withdrew a steel latch from a sliding gate. The unlatched gate beneath the dockside hopper slid open under a counterweight. Coal from the dockside hopper poured through an open gate into a waiting barge."
+ },
+ {
+  "category": "causal",
+  "index": 44,
+  "id": "g03_chain_018",
+  "graph": "chain",
+  "text": "The bait barrel rolled down a sloping slipway at the fishing harbour. The bait barrel struck a pointed iron hook at the foot of the slipway. The bait barrel split along a stave around the point of an iron hook. The bait barrel spilled chopped herring through a jagged hole beside the harbour."
+ },
+ {
+  "category": "noncausal",
+  "index": 41,
+  "id": "g03_empty_007",
+  "graph": "empty",
+  "text": "A group of students sketched the brickwork around the bakery oven. A bus driver warmed cold hands near the mouth of the bakery oven. A tourist photographed the arched doorway of the bakery oven from the bakery counter. A street musician tuned a mandolin on a stool near the bakery oven."
+ },
+ {
+  "category": "noncausal",
+  "index": 42,
+  "id": "g03_empty_019",
+  "graph": "empty",
+  "text": "A crow landed on a pine branch above the roadside shrine. An elderly couple shared a thermos of tea beside the roadside shrine. A schoolteacher read the carved date on the roadside shrine from the mountain road. A squirrel crossed a mossy culvert a few yards uphill from the roadside shrine."
+ },
+ {
+  "category": "noncausal",
+  "index": 43,
+  "id": "g03_empty_017",
+  "graph": "empty",
+  "text": "A delivery driver read a trail map beside the fire lookout. A local historian photographed the dedication plaque on the fire lookout. A retired engineer sighted along a corner post of the fire lookout. A crow circled above the fire lookout with a walnut in an open beak."
+ },
+ {
+  "category": "causal",
+  "index": 45,
+  "id": "g03_chain_009",
+  "graph": "chain",
+  "text": "A pine cone lodged across the outlet of the village tank. Water under mains pressure climbed to the overflow lip inside the village tank. Overflow from the village tank filled a wooden trough on a weighing platform. The weight of a brimming trough beside the village tank depressed a platform spring."
+ },
+ {
+  "category": "causal",
+  "index": 46,
+  "id": "g03_chain_001",
+  "graph": "chain",
+  "text": "A porter bumped the brake lever of the baggage trolley into the release position. On unbraked wheels the baggage trolley rolled down the sloping railway platform. At the platform edge the baggage trolley knocked a wicker hamper onto the tracks. Apples tumbled from an overturned trackside hamper below the baggage trolley."
+ },
+ {
+  "category": "noncausal",
+  "index": 44,
+  "id": "g03_empty_003",
+  "graph": "empty",
+  "text": "A beetle clung to a window frame beside the lighthouse lantern. A butterfly fluttered past the lighthouse lantern outside the lantern room windows. A bus driver photographed the lighthouse lantern from the lighthouse gallery. A child shaded a drawing of the lighthouse lantern with a yellow pencil."
+ },
+ {
+  "category": "noncausal",
+  "index": 45,
+  "id": "g03_empty_009",
+  "graph": "empty",
+  "text": "A cat surveyed the hayloft from a rafter above the barn ladder. A bus driver ate a sandwich on a bench opposite the barn ladder. A retired engineer counted the wooden rungs of the barn ladder. A child drew the barn ladder in purple chalk on the barn floor."
+ },
+ {
+  "category": "noncausal",
+  "index": 46,
+  "id": "g03_empty_005",
+  "graph": "empty",
+  "text": "A painter traced the outline of the observation hive on sketch paper. A retired engineer inspected the brass hinges of the observation hive through a magnifier. A butterfly perched on lavender growing just outside the observation hive. A tourist filmed bees through the glass wall of the observation hive."
+ },
+ {
+  "category": "noncausal",
+  "index": 47,
+  "id": "g03_empty_015",
+  "graph": "empty",
+  "text": "A mail carrier rested in the patch of shade beside the mountain milestone. A local historian copied the date on the mountain milestone into a notebook. A painter compared the lettering on the mountain milestone with a color chart. A pigeon pecked at seeds on the verge uphill from the mountain milestone."
+ },
+ {
+  "category": "causal",
+  "index": 47,
+  "id": "g03_chain_003",
+  "graph": "chain",
+  "text": "A keeper released the iron striker above the lighthouse bell on the gallery. The falling striker hit the bronze rim of the lighthouse bell. The bronze shell of the lighthouse bell vibrated under a striker blow. A resonant note from the lighthouse bell carried across the foggy harbour."
+ },
+ {
+  "category": "noncausal",
+  "index": 48,
+  "id": "g03_empty_000",
+  "graph": "empty",
+  "text": "A child counted the bricks beneath the feet of the hive stand. A butterfly sipped nectar from a clover blossom beside the hive stand. A mail carrier whistled a tune on the lane overlooking the hive stand. A tourist examined the dovetail joints of the hive stand through binoculars."
+ },
+ {
+  "category": "noncausal",
+  "index": 49,
+  "id": "g03_empty_016",
+  "graph": "empty",
+  "text": "A butterfly folded bright orange wings on the backrest of the pond bench. A mail carrier watched a dragonfly from the path beside the pond bench. A cyclist stretched a calf muscle a few steps from the pond bench. A tourist sketched the reflection of the pond bench in the garden pond."
+ },
+ {
+  "category": "causal",
+  "index": 48,
+  "id": "g03_chain_007",
+  "graph": "chain",
+  "text": "Breaking waves hollowed out the foot of a pillar beneath the chalk arch. The undercut pillar beneath the chalk arch toppled into the surf. The unsupported crown of the chalk arch plunged into a tidal pool. A sheet of displaced pool water splashed over the rubble of the chalk arch."
+ },
+ {
+  "category": "noncausal",
+  "index": 50,
+  "id": "g03_empty_018",
+  "graph": "empty",
+  "text": "A local historian copied the high-water dates carved beside the ferry steps. A street musician played a reel on the bank above the ferry steps. A group of students estimated the width of the ferry steps in paces. A squirrel drank from a quiet eddy below the ferry steps."
+ },
+ {
+  "category": "causal",
+  "index": 49,
+  "id": "g03_chain_019",
+  "graph": "chain",
+  "text": "Heavy hail punched holes through a plastic panel in the greenhouse roof. Rain poured through perforations in the greenhouse roof into a suspended shade cloth. The rain-laden shade cloth beneath the greenhouse roof tore free of brass hooks. Young tomato stems beneath the greenhouse roof snapped under a collapsed shade cloth."
+ },
+ {
+  "category": "noncausal",
+  "index": 51,
+  "id": "g03_empty_013",
+  "graph": "empty",
+  "text": "A beetle explored a groove in the iron base of the village standpipe. A news reporter described the village standpipe into a handheld microphone. A butterfly hovered over damp gravel a yard from the village standpipe. A jogger checked a wristwatch in the square beside the village standpipe."
+ },
+ {
+  "category": "causal",
+  "index": 50,
+  "id": "g03_chain_005",
+  "graph": "chain",
+  "text": "A mechanic unscrewed the drain plug from the oil pan beneath a parked sedan. Used oil streamed from the oil pan into a pail on a spring balance. The oil-filled pail beneath the oil pan stretched the spring of a hanging balance. A pointer coupled to the balance spring beneath the oil pan slid down a scale."
+ },
+ {
+  "category": "noncausal",
+  "index": 52,
+  "id": "g03_empty_004",
+  "graph": "empty",
+  "text": "A news reporter stood beside the lighthouse door for a coastal broadcast. A beetle climbed the granite jamb alongside the lighthouse door. A schoolteacher counted the rows of rivets on the lighthouse door. A crow called from the gallery directly above the lighthouse door."
+ },
+ {
+  "category": "causal",
+  "index": 51,
+  "id": "g03_chain_006",
+  "graph": "chain",
+  "text": "A gust slammed the side door of the pump house against a shelf. A glass jar tumbled from a jolted shelf inside the pump house. The falling jar inside the pump house shattered on the tiled floor. Glass splinters from a smashed jar skidded under the pump inside the pump house."
+ },
+ {
+  "category": "noncausal",
+  "index": 53,
+  "id": "g03_empty_002",
+  "graph": "empty",
+  "text": "A news reporter recorded a traffic bulletin beside the inspection ramp at the garage. A pigeon strutted along the painted curb opposite the inspection ramp. A beetle crawled under a dandelion near the inspection ramp. A child counted the yellow stripes painted on the inspection ramp."
+ },
+ {
+  "category": "causal",
+  "index": 52,
+  "id": "g03_chain_000",
+  "graph": "chain",
+  "text": "Floodwater scoured a deep hollow under the roots of the bank willow. The exposed root plate of the bank willow tore loose from the bank. Without anchorage the bank willow toppled across a narrow river channel. Drifting reeds collected against the fallen trunk of the bank willow."
+ },
+ {
+  "category": "causal",
+  "index": 53,
+  "id": "g03_chain_013",
+  "graph": "chain",
+  "text": "A water lily leaf covered the intake screen of the pond fountain. The stream from the pond fountain fell short of a suspended tin cup. Water drained through a pinhole in the tin cup above the pond fountain. A counterweight lifted the empty tin cup above the pond fountain."
+ },
+ {
+  "category": "noncausal",
+  "index": 54,
+  "id": "g03_empty_008",
+  "graph": "empty",
+  "text": "A crow preened on a dead pine overlooking the firebreak sign. A cat sniffed a tuft of grass beside the firebreak sign. A street musician practiced a waltz beside the firebreak sign at the forest entrance. A squirrel leaped between two branches high above the firebreak sign."
+ },
+ {
+  "category": "causal",
+  "index": 54,
+  "id": "g03_chain_010",
+  "graph": "chain",
+  "text": "A mule snapped the wooden latch post of the towpath gate at ground level. With a broken latch post, the towpath gate swung across the sloping riverside path. The swinging bottom rail of the towpath gate struck a bucket of gravel. Loose gravel scattered from an overturned bucket beside the towpath gate."
+ },
+ {
+  "category": "noncausal",
+  "index": 55,
+  "id": "g03_empty_011",
+  "graph": "empty",
+  "text": "A beetle rested in a bolt recess on the harbour winch. A retired engineer sketched the gear housing of the harbour winch in pencil. A schoolteacher posed for a portrait several paces from the harbour winch. A local historian transcribed the maker's inscription on the harbour winch."
+ },
+ {
+  "category": "causal",
+  "index": 55,
+  "id": "g03_chain_004",
+  "graph": "chain",
+  "text": "A drifting tree trunk struck the central pier of the riverside footbridge. The central pier of the riverside footbridge tipped sideways into soft river mud. A deck beam of the riverside footbridge slipped off the tilting central pier. The unsupported middle span of the riverside footbridge fell into the river."
+ },
+ {
+  "category": "causal",
+  "index": 56,
+  "id": "g03_chain_017",
+  "graph": "chain",
+  "text": "A mechanic opened the hydraulic release valve on the garage jack. Oil escaped from the lifting cylinder of the garage jack into a reservoir. The depressurized piston of the garage jack sank under a car axle. A suspended car tire beside the garage jack settled onto the workshop floor."
+ },
+ {
+  "category": "noncausal",
+  "index": 56,
+  "id": "g03_empty_012",
+  "graph": "empty",
+  "text": "A delivery driver unfolded a street map beside the well house. A butterfly landed on wild mint growing behind the well house. A news reporter interviewed a villager on the lane opposite the well house. A cat balanced on a stone wall overlooking the well house."
+ },
+ {
+  "category": "noncausal",
+  "index": 57,
+  "id": "g03_empty_001",
+  "graph": "empty",
+  "text": "A squirrel buried an acorn in turf inland of the cliff marker. A cyclist checked a map beside the cliff marker on the coastal path. A beetle crept across a patch of lichen on the cliff marker. A photographer framed the cliff marker against the white face of the eroding headland."
+ },
+ {
+  "category": "causal",
+  "index": 57,
+  "id": "g03_chain_002",
+  "graph": "chain",
+  "text": "A bath brush caught the chain of the bath plug in a full tub. The snagged chain lifted the bath plug clear of the drain opening. Bathwater rushed past the bath plug into the open waste pipe. A dry creek bed outside filled with bathwater from the waste pipe below the bath plug."
+ },
+ {
+  "category": "noncausal",
+  "index": 58,
+  "id": "g03_empty_010",
+  "graph": "empty",
+  "text": "A squirrel scampered along the roadside wall behind the summit sign. A photographer crouched across the mountain road to frame the summit sign. A tourist read the elevation printed in red on the summit sign. A group of students ate packed lunches on the grass below the summit sign."
+ },
+ {
+  "category": "causal",
+  "index": 58,
+  "id": "g03_chain_016",
+  "graph": "chain",
+  "text": "A rubber ball rolled into the open drain of the kitchen sink. Water rose past the rim of the kitchen sink under a running tap. Overflow from the kitchen sink pooled in a shallow ceiling cavity downstairs. Waterlogged plaster beneath the kitchen sink dropped onto the downstairs carpet."
+ },
+ {
+  "category": "noncausal",
+  "index": 59,
+  "id": "g03_empty_006",
+  "graph": "empty",
+  "text": "A painter matched the blue of the harbour crane on a pocket palette. A jogger rounded the bollard opposite the harbour crane at an easy trot. A butterfly basked on a thistle beside the harbour crane. A mail carrier sorted postcards in the shade of the harbour crane."
+ },
+ {
+  "category": "causal",
+  "index": 59,
+  "id": "g04_chain_016",
+  "graph": "chain",
+  "text": "A hailstone punched a hole through the roof of the lighthouse lantern. Rainwater streamed through a hole in the roof of the lighthouse lantern onto a paper chart. The paper chart beneath the lighthouse lantern sagged under the weight of pooled rainwater. A pencil rolled into a waterlogged hollow in the chart beneath the lighthouse lantern."
+ },
+ {
+  "category": "causal",
+  "index": 60,
+  "id": "g04_chain_018",
+  "graph": "chain",
+  "text": "A rusty nail snagged the corner of the flour sack on a bakery conveyor. The moving flour sack ripped open along a seam caught on a nail. Flour streamed from an open seam in the flour sack onto a balance pan. The loaded balance pan beneath the flour sack tipped a brass pointer past zero."
+ },
+ {
+  "category": "causal",
+  "index": 61,
+  "id": "g04_chain_003",
+  "graph": "chain",
+  "text": "A coupling pin fractured between a locomotive and the railway wagon. The railway wagon rolled backward down a gradient away from a broken coupling. The railway wagon struck a buffer stop at the foot of the gradient. A cloud of rust flaked off a buffer stop at the impact point of the railway wagon."
+ },
+ {
+  "category": "noncausal",
+  "index": 60,
+  "id": "g04_empty_000",
+  "graph": "empty",
+  "text": "A jogger trotted uphill along the lane beside the village cistern. A bus driver unfolded a newspaper on a bench opposite the village cistern. A painter traced the silhouette of the village cistern on canvas. A butterfly drifted across a patch of sunlight above the village cistern."
+ },
+ {
+  "category": "noncausal",
+  "index": 61,
+  "id": "g04_empty_005",
+  "graph": "empty",
+  "text": "A schoolteacher shaded the outline of the apple tree in a sketchbook. A bus driver peeled an orange on the lane opposite the apple tree. A surveyor took a compass bearing on the apple tree from the orchard gate. A photographer focused a long lens on the blossoms of the apple tree."
+ },
+ {
+  "category": "noncausal",
+  "index": 62,
+  "id": "g04_empty_017",
+  "graph": "empty",
+  "text": "A retired engineer inspected the numerals on the station clock through binoculars. A child imitated the outline of the station clock with both arms. A beetle climbed a brick wall directly beneath the station clock. A crow sailed above the station clock carrying a twig from a poplar tree."
+ },
+ {
+  "category": "noncausal",
+  "index": 63,
+  "id": "g04_empty_008",
+  "graph": "empty",
+  "text": "A surveyor read a brass compass beside the wicker hive. A cat stalked a moth along the path past the wicker hive. A mail carrier ate a pear on a bench overlooking the wicker hive. A painter drew the wicker hive in charcoal on brown paper."
+ },
+ {
+  "category": "causal",
+  "index": 62,
+  "id": "g04_chain_004",
+  "graph": "chain",
+  "text": "A forklift tine punctured a water tank inside the shipping container. Water gushed from a fork hole into the enclosed sump of the shipping container. A cork float rose with the water inside the sump of the shipping container. The rising cork float in the shipping container lifted a red indicator rod above deck level."
+ },
+ {
+  "category": "causal",
+  "index": 63,
+  "id": "g04_chain_001",
+  "graph": "chain",
+  "text": "A cornice collapsed directly beneath the left runner of the ski patrol sled. The ski patrol sled tipped sideways into a gap in the cornice. A coil of rope tumbled from the tilted ski patrol sled onto a brittle ice shelf. The ice shelf beside the ski patrol sled fractured under a heavy coil of rope."
+ },
+ {
+  "category": "noncausal",
+  "index": 64,
+  "id": "g04_empty_012",
+  "graph": "empty",
+  "text": "A jogger stretched a calf on the lawn beside the lily pond. A beetle crawled along a blade of grass overlooking the lily pond. A group of students drew pencil maps of the lily pond. A crow crossed the lily pond in a low glide."
+ },
+ {
+  "category": "causal",
+  "index": 64,
+  "id": "g04_chain_005",
+  "graph": "chain",
+  "text": "A crane hook broke above the suspended cargo net on the quay. The cargo net dropped from a broken hook onto a stack of empty drums. The empty drums beneath the cargo net toppled against a wooden partition. The wooden partition beside the cargo net folded beneath a pile of overturned drums."
+ },
+ {
+  "category": "noncausal",
+  "index": 65,
+  "id": "g04_empty_006",
+  "graph": "empty",
+  "text": "A painter measured the riverside willow at arm's length with a pencil. A jogger bounded over a puddle near the riverside willow. A schoolteacher identified the riverside willow from a field guide. An elderly couple unfolded a picnic rug across the path from the riverside willow."
+ },
+ {
+  "category": "causal",
+  "index": 65,
+  "id": "g04_chain_009",
+  "graph": "chain",
+  "text": "A falling branch pierced the syrup reservoir of the hive feeder. Syrup dripped through a puncture in the hive feeder into a paper cup. The syrup-laden paper cup beneath the hive feeder tore free of a supporting paper tab. The detached cup beneath the hive feeder flattened a crocus against the soil."
+ },
+ {
+  "category": "causal",
+  "index": 66,
+  "id": "g04_chain_008",
+  "graph": "chain",
+  "text": "A mat of duckweed sealed the intake screen of the pond skimmer. The pond skimmer sucked a flexible intake screen inward against a spinning impeller. The impeller of the pond skimmer shredded a plastic intake screen into ribbons. Plastic screen ribbons streamed from the outlet of the pond skimmer."
+ },
+ {
+  "category": "causal",
+  "index": 67,
+  "id": "g04_chain_019",
+  "graph": "chain",
+  "text": "Waves scoured a deep notch across the foot of the sandstone arch. A notched pillar of the sandstone arch buckled under the stone span. The span of the sandstone arch crashed into a shallow tidal pool. Water splashed from the tidal pool over the highest remnants of the sandstone arch."
+ },
+ {
+  "category": "noncausal",
+  "index": 66,
+  "id": "g04_empty_010",
+  "graph": "empty",
+  "text": "A butterfly settled on a clover blossom beside the rain gauge. A squirrel buried an acorn across the field from the rain gauge. A painter matched a watercolour swatch to the copper rim of the rain gauge. A news reporter read the markings on the rain gauge from the footpath."
+ },
+ {
+  "category": "noncausal",
+  "index": 67,
+  "id": "g04_empty_013",
+  "graph": "empty",
+  "text": "A cat watched a sparrow from a ledge above the outdoor tap. A photographer crouched beside the outdoor tap for a close view of the brasswork. A jogger checked a wristwatch on the path near the outdoor tap. A delivery driver scanned a parcel at the doorstep opposite the outdoor tap."
+ },
+ {
+  "category": "noncausal",
+  "index": 68,
+  "id": "g04_empty_009",
+  "graph": "empty",
+  "text": "A tourist admired the valley from the path beside the granite parapet. A group of students examined the mineral grains in the granite parapet through hand lenses. A cat padded along the broad top of the granite parapet. A painter squeezed grey pigment onto a palette near the granite parapet."
+ },
+ {
+  "category": "causal",
+  "index": 68,
+  "id": "g04_chain_010",
+  "graph": "chain",
+  "text": "A solder joint split on the hollow copper float inside the bathroom cistern. Water seeped through a split joint into the float of the bathroom cistern. The waterlogged copper float sank to the bottom of the bathroom cistern. The submerged float of the bathroom cistern pulled a valve lever fully downward."
+ },
+ {
+  "category": "noncausal",
+  "index": 69,
+  "id": "g04_empty_004",
+  "graph": "empty",
+  "text": "A news reporter recorded a voice memo beside the hive stand. A group of students estimated the height of the hive stand by eye. A schoolteacher sketched the legs of the hive stand on squared paper. A street musician tuned a fiddle across the lane from the hive stand."
+ },
+ {
+  "category": "noncausal",
+  "index": 70,
+  "id": "g04_empty_018",
+  "graph": "empty",
+  "text": "A street musician played a waltz outside the ski lodge. A schoolteacher read a trail map across from the ski lodge. A cyclist carried a mountain bike past the ski lodge. A pigeon strutted along a stone kerb opposite the ski lodge."
+ },
+ {
+  "category": "noncausal",
+  "index": 71,
+  "id": "g04_empty_014",
+  "graph": "empty",
+  "text": "A mail carrier consulted a pocket calendar near the observation hive. An elderly couple admired the carved frame of the observation hive. A local historian transcribed the inscription beside the observation hive in pencil. A dog walker tied a shoelace across the lane from the observation hive."
+ },
+ {
+  "category": "noncausal",
+  "index": 72,
+  "id": "g04_empty_015",
+  "graph": "empty",
+  "text": "A bus driver read the switchback sign from the cab window. A tourist folded a road map in the layby beside the switchback sign. A crow hopped between two fence posts below the switchback sign. A local historian compared the lettering on the switchback sign with an archival photograph."
+ },
+ {
+  "category": "causal",
+  "index": 69,
+  "id": "g04_chain_017",
+  "graph": "chain",
+  "text": "Floodwater washed the gravel from beneath a pier of the stone bridge. A pier of the stone bridge sank into a freshly scoured hollow. An arch of the stone bridge split apart above a sunken pier. Wedge-shaped stones from a broken arch of the stone bridge splashed into the millstream."
+ },
+ {
+  "category": "noncausal",
+  "index": 73,
+  "id": "g04_empty_002",
+  "graph": "empty",
+  "text": "A local historian copied the date stamped on the garage lift into a notebook. A cyclist waved from the alley opposite the garage lift. A pigeon pecked a breadcrumb off the pavement near the garage lift. A schoolteacher photographed the yellow arms of the garage lift from the doorway."
+ },
+ {
+  "category": "causal",
+  "index": 70,
+  "id": "g04_chain_014",
+  "graph": "chain",
+  "text": "A slab of shale slid across the inlet of the mountain culvert. Meltwater backed up behind a shale plug at the mountain culvert. Pooled meltwater above the mountain culvert overtopped a roadside gravel berm. Overflow from a roadside berm cut a channel across the hairpin beside the mountain culvert."
+ },
+ {
+  "category": "causal",
+  "index": 71,
+  "id": "g04_chain_013",
+  "graph": "chain",
+  "text": "A drive belt slipped off a spinning pulley inside the honey extractor. The loose drive belt inside the honey extractor wound around a rotating spindle. The spindle of the honey extractor seized inside a tight coil of drive belt. A shear pin on the jammed spindle of the honey extractor snapped under motor torque."
+ },
+ {
+  "category": "noncausal",
+  "index": 74,
+  "id": "g04_empty_003",
+  "graph": "empty",
+  "text": "A pigeon waddled across the gravel apron surrounding the summit milepost. An elderly couple read the elevation carved on the summit milepost. A butterfly hovered over alpine thyme opposite the summit milepost. A street musician rested a guitar case on the grass near the summit milepost."
+ },
+ {
+  "category": "noncausal",
+  "index": 75,
+  "id": "g04_empty_001",
+  "graph": "empty",
+  "text": "A news reporter framed the signal box in a camera viewfinder. A mail carrier crossed the public footbridge overlooking the signal box. A painter mixed a shade of ochre beside the signal box. A group of students counted the chimney pots on the signal box."
+ },
+ {
+  "category": "causal",
+  "index": 72,
+  "id": "g04_chain_012",
+  "graph": "chain",
+  "text": "Gas bubbles expanded inside the soft dough of the bread loaf. The bread loaf swelled against a loose lid on a baking tin. The bread loaf pushed a loose tin lid over the lip of the pan. A tin lid from the pan holding the bread loaf struck the oven floor."
+ },
+ {
+  "category": "noncausal",
+  "index": 76,
+  "id": "g04_empty_007",
+  "graph": "empty",
+  "text": "A photographer knelt on the breakwater facing the harbour beacon. A surveyor measured the elevation angle of the harbour beacon from the beach. A child traced the harbour beacon on the sand with a stick. A butterfly fluttered past a patch of sea lavender below the harbour beacon."
+ },
+ {
+  "category": "causal",
+  "index": 73,
+  "id": "g04_chain_015",
+  "graph": "chain",
+  "text": "Frost split the cast iron elbow at the base of the village standpipe. Water jetted through a split elbow beneath the village standpipe into a gravel bed. The jet beneath the village standpipe scoured a hollow under a paving slab. A paving slab beside the village standpipe tilted into a waterworn hollow."
+ },
+ {
+  "category": "causal",
+  "index": 74,
+  "id": "g04_chain_011",
+  "graph": "chain",
+  "text": "Water froze inside a sealed cavity in the basalt block. Ice pressure burst the wall of a sealed cavity in the basalt block. A pocket of ochre sand drained through a burst cavity wall in the basalt block. A conical heap of ochre sand rose beneath the basalt block."
+ },
+ {
+  "category": "noncausal",
+  "index": 77,
+  "id": "g04_empty_011",
+  "graph": "empty",
+  "text": "A cyclist coasted past the striped lighthouse on the harbour road. A crow circled the gallery of the striped lighthouse on outstretched wings. A schoolteacher counted the windows visible on the striped lighthouse. A retired engineer photographed the maker's plate inside the striped lighthouse."
+ },
+ {
+  "category": "causal",
+  "index": 75,
+  "id": "g04_chain_002",
+  "graph": "chain",
+  "text": "A sling seam split beneath the fish crate high above a quay. The fish crate fell from a torn sling onto a pointed mooring bollard. The bollard punched through the wooden bottom of the fish crate. Silver herring spilled through a jagged hole in the fish crate."
+ },
+ {
+  "category": "causal",
+  "index": 76,
+  "id": "g04_chain_006",
+  "graph": "chain",
+  "text": "A tether snapped between the dough trolley and a bakery loading post. The dough trolley rolled down the sloping bakery floor toward a flour bin. The dough trolley punched a hole in the side of a flour bin. White flour poured through a trolley-shaped hole onto the footplate of the dough trolley."
+ },
+ {
+  "category": "causal",
+  "index": 77,
+  "id": "g04_chain_000",
+  "graph": "chain",
+  "text": "A frayed weight cable snapped inside the lighthouse clockwork above the stairwell. A brass weight from the lighthouse clockwork fell from a severed cable onto a floorboard. The falling brass weight of the lighthouse clockwork punched through a pine floorboard. Pine splinters from a perforated floorboard beneath the lighthouse clockwork peppered the cellar floor."
+ },
+ {
+  "category": "noncausal",
+  "index": 78,
+  "id": "g04_empty_019",
+  "graph": "empty",
+  "text": "A cat curled up on a garden wall below the lighthouse tower. A local historian noted the mason's initials above the entrance to the lighthouse tower. A pigeon glided past the upper windows of the lighthouse tower. An elderly couple posed for a portrait in front of the lighthouse tower."
+ },
+ {
+  "category": "causal",
+  "index": 78,
+  "id": "g04_chain_007",
+  "graph": "chain",
+  "text": "A skier's boot struck the spring hinge of the slalom gate. The slalom gate whipped downhill about a hinge struck by a ski boot. The swinging pole of the slalom gate knocked a cap from a course marshal's head. A marshal's dislodged cap skidded downslope past the slalom gate."
+ },
+ {
+  "category": "noncausal",
+  "index": 79,
+  "id": "g04_empty_016",
+  "graph": "empty",
+  "text": "A surveyor sighted the roof of the fire lookout through a telescope. A child counted the steps visible beneath the fire lookout. A crow perched on a pine branch level with the fire lookout. A retired engineer compared the fire lookout with a photograph in a guidebook."
+ }
+]

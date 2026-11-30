@@ -198,11 +198,31 @@ def aoar_logprob(seq_ids, order, provider, chunk=64, return_per_step=False):
 # ----------------------------------------------------------------------
 # One text -> entropy production under one order
 # ----------------------------------------------------------------------
+def text_block_reverse(token_ids, decode_one, encode, decode_seq):
+    """The text with its sentences in reverse order, tokenized afresh.
+
+    The sentences are the strings the token blocks spell (stripped), joined
+    by single spaces in reverse order and encoded again, so the result is a
+    sequence the tokenizer itself produces (unlike block_reverse, which keeps
+    each block's tokens and so the first block's space-less first token).
+    """
+    blocks = split_into_blocks(token_ids, decode_one)
+    sents = [decode_seq(list(b)).strip() for b in blocks]
+    return encode(" ".join(reversed(sents))), len(blocks)
+
+
 def sigma_for_text(token_ids, order_spec, provider, decode_one,
-                   order_follows_text=False, chunk=64):
+                   order_follows_text=False, chunk=64,
+                   encode=None, decode_seq=None):
     """Return sigma_token and sigma_block for one text under one order.
 
     sigma_* = log P_pi(forward) - log P_pi(reversed)
+
+    With encode and decode_seq given, the block reversal is built by
+    text_block_reverse (re-tokenized); otherwise by block_reverse. If the
+    re-tokenized reversal has a different length, its order is drawn afresh
+    for that length (mirrored if order_follows_text). Per-token values are
+    divided by the written text's length in either case.
     """
     L = len(token_ids)
     order = make_order(order_spec, L, provider, token_ids)
@@ -210,18 +230,30 @@ def sigma_for_text(token_ids, order_spec, provider, decode_one,
     ll_fwd = aoar_logprob(token_ids, order, provider, chunk)
 
     tok_rev = token_reverse(token_ids)
-    blk_rev, n_blocks = block_reverse(token_ids, decode_one)
+    if encode is not None and decode_seq is not None:
+        blk_rev, n_blocks = text_block_reverse(token_ids, decode_one, encode,
+                                               decode_seq)
+        rearrange = "text"
+    else:
+        blk_rev, n_blocks = block_reverse(token_ids, decode_one)
+        rearrange = "blocks"
 
-    def order_for(_seq):
+    def order_for(seq):
         # Protocol reversal: the order stays fixed in position space.
         # order_follows_text=True instead mirrors the order with the text.
-        return list(reversed(order)) if order_follows_text else order
+        if len(seq) == L:
+            o = order
+        else:
+            o = make_order(order_spec, len(seq), provider, seq)
+        return list(reversed(o)) if order_follows_text else o
 
     ll_tok_rev = aoar_logprob(tok_rev, order_for(tok_rev), provider, chunk)
     ll_blk_rev = aoar_logprob(blk_rev, order_for(blk_rev), provider, chunk)
 
     return {
         "T": L,
+        "T_block_rev": len(blk_rev),
+        "rearrange": rearrange,
         "n_blocks": n_blocks,
         "order_spec": order_spec,
         "order_follows_text": bool(order_follows_text),

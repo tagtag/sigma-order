@@ -1,0 +1,22 @@
+== graphcorpus
+gpt2 without leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 12384/12384 differ, mean 5.1 positions apart
+gpt2 with leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+Qwen/Qwen3-4B-Base without leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 12384/12384 differ, mean 4.6 positions apart
+Qwen/Qwen3-4B-Base with leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 12384/12384 differ, mean 4.4 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+GSAI-ML/iLLaDA-8B-Base without leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 12384/12384 differ, mean 4.6 positions apart
+GSAI-ML/iLLaDA-8B-Base with leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+bert-base-uncased without leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+bert-base-uncased with leading space: 688 texts | orders starting with A: 0/4128 differ | other orders: 0/12384 differ
+== graphcorpus_gpt
+gpt2 without leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 2862/2862 differ, mean 6.8 positions apart
+gpt2 with leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ
+Qwen/Qwen3-4B-Base without leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 2862/2862 differ, mean 5.6 positions apart
+Qwen/Qwen3-4B-Base with leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 2862/2862 differ, mean 5.6 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ
+GSAI-ML/iLLaDA-8B-Base without leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 2862/2862 differ, mean 5.7 positions apart
+GSAI-ML/iLLaDA-8B-Base with leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ
+bert-base-uncased without leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ
+bert-base-uncased with leading space: 159 texts | orders starting with A: 0/954 differ | other orders: 0/2862 differ

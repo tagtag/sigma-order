@@ -1,0 +1,35 @@
+== Opus46
+gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 7.8 positions apart
+gpt2 with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+Qwen/Qwen3-4B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 7.5 positions apart
+Qwen/Qwen3-4B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 6.4 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+== GPT54
+gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+gpt2 with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+Qwen/Qwen3-4B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+Qwen/Qwen3-4B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+== GPT56
+gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.5 positions apart
+gpt2 with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+Qwen/Qwen3-4B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.5 positions apart
+Qwen/Qwen3-4B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.3 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+== Gemini31
+gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+gpt2 with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+Qwen/Qwen3-4B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+Qwen/Qwen3-4B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 2.0 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+== Fable5
+gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 3.1 positions apart
+gpt2 with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+Qwen/Qwen3-4B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 3.2 positions apart
+Qwen/Qwen3-4B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ
+GSAI-ML/LLaDA-8B-Base without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 3.2 positions apart
+GSAI-ML/LLaDA-8B-Base with leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 0/3600 differ

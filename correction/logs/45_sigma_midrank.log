@@ -1,0 +1,13 @@
+# 45_sigma_midrank   2026-11-30 11:03:33   host fe1
+# step md5 6dde8d90240fd935ed8b38f98221c281
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+LLaDA-ours     midrank causal 0.479 non-causal 0.438  r +0.045 p 3.0e-01  authored -0.062 causal +0.042 share -200%  (n 338/350, corpora 1)
+LLaDA-gpt      midrank causal 0.438 non-causal 0.521  r -0.068 p 4.6e-01  authored +0.021 causal -0.083 share 133%  (n 79/80, corpora 1)
+LLaDA-sagawa   midrank causal 0.438 non-causal 0.521  r -0.103 p 4.8e-03  authored -0.021 causal -0.042 share 67%  (n 500/500, corpora 5)
+iLLaDA-ours    midrank causal 0.479 non-causal 0.479  r -0.054 p 2.2e-01  authored -0.021 causal +0.000 share -0%  (n 338/350, corpora 1)
+iLLaDA-gpt     midrank causal 0.396 non-causal 0.542  r -0.149 p 1.0e-01  authored +0.042 causal -0.146 share 140%  (n 79/80, corpora 1)
+iLLaDA-sagawa  midrank causal 0.438 non-causal 0.521  r -0.077 p 3.6e-02  authored +0.021 causal -0.042 share 200%  (n 500/500, corpora 5)
+bert-ours      midrank causal 0.583 non-causal 0.479  r +0.118 p 7.5e-03  authored -0.021 causal +0.104 share 125%  (n 338/350, corpora 1)
+bert-gpt       midrank causal 0.604 non-causal 0.521  r +0.119 p 1.9e-01  authored +0.021 causal +0.083 share 80%  (n 79/80, corpora 1)
+bert-sagawa    midrank causal 0.438 non-causal 0.521  r -0.134 p 2.4e-04  authored +0.021 causal -0.104 share 125%  (n 500/500, corpora 5)

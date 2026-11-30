@@ -150,6 +150,10 @@ class HFMaskedProvider:
 
     # -- tokenisation -------------------------------------------------
     def encode(self, text):
+        # Ref. [1]'s convention (see pll_sigma.scoring_text): a leading space,
+        # so that no sentence block starts with a space-less token.
+        if os.environ.get("SIGMA_PREFIX_SPACE", "0") == "1" and not text.startswith(" "):
+            text = " " + text
         return self.tok(text, add_special_tokens=False)["input_ids"]
 
     def decode_one(self, tid):
@@ -227,6 +231,9 @@ def main():
                          "keeping it fixed in position space")
     ap.add_argument("--limit", type=int, default=0,
                     help="debug: only this many texts per category")
+    ap.add_argument("--rearrange", choices=("text", "blocks"), default="text",
+                    help="sentence-reversed text: text (default) re-tokenizes it, "
+                         "blocks reverses the token blocks (first version)")
     args = ap.parse_args()
 
     orders = [o.strip() for o in args.order.split(",") if o.strip()]
@@ -274,10 +281,13 @@ def main():
                 for i, text, ids in items:
                     if len(ids) < 2:
                         continue
+                    text_mode = args.rearrange == "text"
                     rec = sigma_for_text(
                         ids, order_spec, prov, prov.decode_one,
                         order_follows_text=args.order_follows_text,
-                        chunk=args.max_batch)
+                        chunk=args.max_batch,
+                        encode=prov.encode if text_mode else None,
+                        decode_seq=prov.tok.decode if text_mode else None)
                     rec.update({"category": cat, "index": i, "text": text})
                     records.append(rec)
             meta = {
@@ -285,6 +295,8 @@ def main():
                 "texts": path, "corpus": corpus, "order": order_spec,
                 "order_follows_text": bool(args.order_follows_text),
                 "dtype": args.dtype, "n_records": len(records),
+                "rearrange": args.rearrange,
+                "prefix_space": os.environ.get("SIGMA_PREFIX_SPACE", "0") == "1",
                 "elapsed_sec": time.time() - t1,
             }
             if args.outdir:

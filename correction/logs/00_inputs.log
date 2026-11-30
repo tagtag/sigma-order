@@ -1,0 +1,139 @@
+# 00_inputs   2026-11-30 10:52:58   host fe1
+# step md5 92bd9eb73a4a1ce9118dcbbb12d44987
+== stored inputs (data/)
+b35f87bd5070b32f8132bcfc1be69b80  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__0-4.json
+e79d71cf803ab8bafd66a53b7b029077  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__1-4.json
+410ebe0392dc1a1c6be37be052eee1ce  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__2-4.json
+12444a99d007a5413e49b226367b8500  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__3-4.json
+3e07cef375f92ba9b5a5d69997759ae9  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__0-12.json
+a0ab6e72757e11ac98106f1fb4588681  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__10-12.json
+23ecb3491e098c4d541a8b2db3242e4a  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__11-12.json
+8529d976c1dfd97791cabaa4feeb278f  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__1-12.json
+54fbdaee4193b4c3605d8364110ba1cb  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__2-12.json
+5fd9769cba4a952e15e3dd1757ff6990  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__3-12.json
+42c1e1c6a24eb840ea566738db0f67c5  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__4-12.json
+8ed7c6ee86d4f71988c3ab2c210f7f38  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__5-12.json
+4a2564f210003344e27289e2432794a1  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__6-12.json
+dff60f48f318f1fc21401d00458ad636  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__7-12.json
+f0eeec7a8f269d90a412264b977e808f  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__8-12.json
+c832d01334d2e4d2a692f3ff16c62ddc  ./bert_sigfb/results_sigfb_graph/sigfb_bert-base-uncased__graphcorpus__9-12.json
+d0217ea07eabf2aba1e38edcc810aefc  ./bert_tables/corpus_accepted_gpt.jsonl
+a6db53c048e8dab186c02718b1b946c5  ./bert_tables/corpus_accepted.jsonl
+7becec810b1e64b0a0d5a904a7a31220  ./bert_tables/sigma_bert.csv
+a820014627461eff536a89113167f493  ./bert_tables/sigma_bert_gpt.csv
+d0217ea07eabf2aba1e38edcc810aefc  ./inputs/corpus_accepted_gpt.jsonl
+a6db53c048e8dab186c02718b1b946c5  ./inputs/corpus_accepted.jsonl
+abce437229189e5d1984f79f6afc8f33  ./inputs/fixed_text_graphcorpus_gpt.json
+58de0521a08563055ccd7c26b2c4b16b  ./inputs/fixed_text_graphcorpus.json
+98e76dfd21946360d8bcb31de11e9e83  ./inputs/graphcorpus_gpt_index.json
+5cf061857ca627a1aa86b0790e60a242  ./inputs/graphcorpus_index.json
+5fec60e91c740a32e44a11595dc1f1e5  ./runpod_ab/logs/gpu0.log
+1aeb57b2cc43120c0765bacb57654e84  ./runpod_ab/logs/gpu1.log
+23b394071c0f184d096be9184c74e20e  ./runpod_ab/logs/gpu2.log
+e3b371b151c602dfe0bf7c91a2c4eb92  ./runpod_ab/logs/gpu3.log
+1e5c36b65c6b5abf64ca39f3089abc5e  ./runpod_ab/logs/regression_ours.log
+89ea5ced79be299652ff4ef117ae0c76  ./runpod_ab/MD5SUMS_runpod_code.txt
+b41ff2d29ff8c6c7e98a4749c12eaf14  ./runpod_ab/results_delta_2a/blkord_gpt2__graphcorpus__0-1.json
+9d6b9547400e66f486b399b3c8e341b3  ./runpod_ab/results_delta_2a/blkord_gpt2__graphcorpus_gpt__0-1.json
+d0169a391c03ff3eebad6fc69b3bc8d3  ./runpod_ab/results_delta_2a/blkord_gpt2-large__graphcorpus__0-1.json
+b045a8e57b36acb5205aca0e743af633  ./runpod_ab/results_delta_2a/blkord_gpt2-large__graphcorpus_gpt__0-1.json
+913b4b6f28a21694570ec8ae21b9816a  ./runpod_ab/results_delta_2a/blkord_gpt2-medium__graphcorpus__0-1.json
+d450706a8aaf38d49a590bd191335757  ./runpod_ab/results_delta_2a/blkord_gpt2-medium__graphcorpus_gpt__0-1.json
+f8c920e6d08df5d40579df15ab287ffb  ./runpod_ab/results_delta_2a/blkord_gpt2-xl__graphcorpus__0-1.json
+aa7a5fa284795c2b5c565d68f619c98b  ./runpod_ab/results_delta_2a/blkord_gpt2-xl__graphcorpus_gpt__0-1.json
+ab1a0fac27250025d859a73ab949c987  ./runpod_ab/results_delta_2a/blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json
+7d1a629d70cc2e3182b9d536f3762419  ./runpod_ab/results_delta_2a/blkord_Qwen_Qwen3-4B-Base__graphcorpus_gpt__0-1.json
+61478ebc205a119606138296893396dd  ./runpod_ab/results_delta_2b/blkord_gpt2__graphcorpus__0-1.json
+4156548a5a97845a9d2d6f639dc99984  ./runpod_ab/results_delta_2b/blkord_gpt2__graphcorpus_gpt__0-1.json
+dc18a1c0bcb7ec7490c58494d6fd3a9f  ./runpod_ab/results_delta_2b/blkord_gpt2-large__graphcorpus__0-1.json
+e2e27ba2c78f310d2f203c610d516da0  ./runpod_ab/results_delta_2b/blkord_gpt2-large__graphcorpus_gpt__0-1.json
+1cc647f994b5c5ad63d978ce600cdf74  ./runpod_ab/results_delta_2b/blkord_gpt2-medium__graphcorpus__0-1.json
+38691d4e41e6a83368d137d6af13b451  ./runpod_ab/results_delta_2b/blkord_gpt2-medium__graphcorpus_gpt__0-1.json
+32c3b530d5657d27d06664b70051a8cb  ./runpod_ab/results_delta_2b/blkord_gpt2-xl__graphcorpus__0-1.json
+34b1039c7024c49fadc170bc040fefc2  ./runpod_ab/results_delta_2b/blkord_gpt2-xl__graphcorpus_gpt__0-1.json
+222e1b7d6dd5ba6b8917568d78179d74  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__Fable5__0-1.json
+15fe0cd781d3fbe753d9bde0adf20cdb  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__Gemini31__0-1.json
+cd468646d560c0eeb95a000188c50a5c  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__GPT54__0-1.json
+14b35e39df5566c06f176d1e7d8a8874  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__GPT56__0-1.json
+299dd1f30c50b66b0731011e492623bb  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json
+3230bce2cd9d9f55db6d42c209548106  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__graphcorpus_gpt__0-1.json
+cf02b91da11e80eb7942615416f58601  ./runpod_ab/results_delta_2b/blkord_Qwen_Qwen3-4B-Base__Opus46__0-1.json
+c4152c651a27fa31b70bd70f3c5da64b  ./runpod_illada/logs/B_gpu0.log
+3caa6a434131ec8495be0b9e3bacf50b  ./runpod_illada/logs/B_gpu1.log
+05e3d5362f4e17dceda54e95d767ea3c  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Fable5__0-2.json
+ddddc8744c064af37b24538fa61e65aa  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Fable5__1-2.json
+6831ac1ebad55fc11413124881d62d61  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Gemini31__0-2.json
+b0fdb8829af191a123fe614888024831  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Gemini31__1-2.json
+0f76a305d7c882055550e94caf78630b  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__GPT54__0-2.json
+c8948f4e2ed7a9ab34ec329e8e96e808  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__GPT54__1-2.json
+c0081cfbdf73541ad43bb6c8ba63b4be  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__GPT56__0-2.json
+f64e2d051993db1792431c0314351828  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__GPT56__1-2.json
+e27e8e17083c0e5ca74acac693c6431c  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus__0-2.json
+12308fd9a5ffa5a6ab9079425a49e88a  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus__1-2.json
+c2ecedc7bd2f885fcb520f080a30064d  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus_gpt__0-2.json
+aa168645219f620ffce46f7d5e8a5e0f  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__graphcorpus_gpt__1-2.json
+f3a5e00fd10eaabb7ab4f8e0b111b133  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Opus46__0-2.json
+b2a1f70793af7e63f316433b17a6a683  ./runpod_illada/results_sigma/sigfb_iLLaDA-8B-Base__Opus46__1-2.json
+b9811dde401cabfda3a99e63e7e42f98  ./runpod_prefix/logs/A_gpu0.log
+0e2f432d83a883923009048f0a318a6c  ./runpod_prefix/logs/A_gpu1.log
+ff768e01ef3fa27611f9ade066b3013c  ./runpod_prefix/logs/A_gpu2.log
+eac1ebe3cf3bebb18d9f9b71758b5097  ./runpod_prefix/logs/A_gpu3.log
+09471295d6286a2ed4632f0f233ced07  ./runpod_prefix/logs/B_gpu0.log
+ae4521ab4e4ab4140c926c1b3a361dfc  ./runpod_prefix/logs/B_gpu1.log
+df59120da134280e5bfbe58fd63cce9a  ./runpod_prefix/logs/B_gpu2.log
+1ef580a7ede2004dbffcf20edcb846c1  ./runpod_prefix/logs/B_gpu3.log
+f4d3b8dd8c1e32641723bef45f93cdbf  ./runpod_prefix/results_delta/blkord_gpt2__graphcorpus__0-1.json
+88e37eb168f70c2c6dc78004a6adceac  ./runpod_prefix/results_delta/blkord_gpt2__graphcorpus_gpt__0-1.json
+2c850b2d4039a7a4d09b842e495cef0c  ./runpod_prefix/results_delta/blkord_gpt2-large__graphcorpus__0-1.json
+1e55154017624b06a1c17c35dd27916b  ./runpod_prefix/results_delta/blkord_gpt2-large__graphcorpus_gpt__0-1.json
+cd155648d7540f02d085df7b8b2d7fd5  ./runpod_prefix/results_delta/blkord_gpt2-medium__graphcorpus__0-1.json
+e9e4b7a16a5b6f0ec23fcf0bcd197e6c  ./runpod_prefix/results_delta/blkord_gpt2-medium__graphcorpus_gpt__0-1.json
+88f2fbd8d8cb8e6c4d043c427ba867b4  ./runpod_prefix/results_delta/blkord_gpt2-xl__graphcorpus__0-1.json
+e3e6c3e40fc0bc51e4debb0bafef00fb  ./runpod_prefix/results_delta/blkord_gpt2-xl__graphcorpus_gpt__0-1.json
+17f7bb348648a2b1bdb013a8ece751de  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__Fable5__0-1.json
+3d53112b171fa3359bae1c81915a55c5  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__Gemini31__0-1.json
+d4b200357b1af04b80e27a8bf5a47b60  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__GPT54__0-1.json
+4a67d14773ff0b07e89ab810bd14243e  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__GPT56__0-1.json
+6581e40cb0b5d6f180e537108ee364be  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json
+e71b656ddc68bf802837962db9c10d1a  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__graphcorpus_gpt__0-1.json
+65c63b9ebfffd3e09f1dfcc123079e37  ./runpod_prefix/results_delta/blkord_Qwen_Qwen3-4B-Base__Opus46__0-1.json
+ba2ab01b987afb520cb039ab8db07c7a  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Fable5__0-4.json
+c52cef2bdf7b09e3b2d9b1b0f40d3006  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Fable5__1-4.json
+a0760d30e9f3078817f5b76f96877334  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Fable5__2-4.json
+9b36189daf0303b4642c1130b59af2a6  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Fable5__3-4.json
+1558812448c38c8ddfc818c869df461a  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Gemini31__0-4.json
+4b7d03c94799313a2423c179e884cb95  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Gemini31__1-4.json
+748ff35e15be6a3901b6443e7e97a7a0  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Gemini31__2-4.json
+2cedc16c6b813a7240d26939b3ceae57  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Gemini31__3-4.json
+9ea3da6ef6ee5d27c1dcb70fb5d23594  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT54__0-4.json
+95958fc70494fa50d06963d5655256ba  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT54__1-4.json
+b4b80a82171ed6d1028f0c05d4dc8b41  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT54__2-4.json
+8f2222a77f99e9d636b6318c2bd1a1bc  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT54__3-4.json
+7cffc810d4e6db7dd70e0eac935eb75d  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT56__0-4.json
+05b63ab806a57016784dad2f9048d75d  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT56__1-4.json
+9a2842f1c6c89afcd714574d034ed682  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT56__2-4.json
+53aeff645e1a1d774135f97ea769b0b4  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__GPT56__3-4.json
+370d2d6fad0575c49a45210016a4c2ef  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus__0-4.json
+f22d40b1aaab07fb9309a92730a1b2f9  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus__1-4.json
+0e95654d78f106653a5b4aa2fe19f230  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus__2-4.json
+603772fa1bbd92fd6244c3c5d7f0ec05  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus__3-4.json
+0b388d09163f5f0b5b3d3674704ef3ef  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus_gpt__0-4.json
+ba6fa3aa2e70330bfa5c35cc6fe198da  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus_gpt__1-4.json
+8ae7afb6d9aceefffff44156148c7cbb  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus_gpt__2-4.json
+70ed2a91390281242fd961b0054b9bdb  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__graphcorpus_gpt__3-4.json
+8a0421fe5c893419661b3c39e910a8d9  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Opus46__0-4.json
+daae4794b4ce0103e765eac1cbeb1355  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Opus46__1-4.json
+67e1704440aff1c51d01135e8235a6fc  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Opus46__2-4.json
+ef371bb6471d3a883c10cde7f511a10c  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-Base__Opus46__3-4.json
+== ICR folders used by later steps (file counts)
+  results_blkord: 40 files
+  results_blkord_gpu: 15 files
+  results_blkord_sagawa: 20 files
+  results_blkord_retok: 20 files
+  results_sigfb: 10 files
+  Paper2026: 164 files
+== interpreters
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+python 3.11.9 numpy 1.26.4 scipy 1.14.1
+R version 4.2.0 (2022-04-22)  jsonlite 2.0.0 

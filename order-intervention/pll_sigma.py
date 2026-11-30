@@ -89,6 +89,19 @@ import time
 import numpy as np
 import torch
 import transformers
+
+# Ref. [1]'s convention: score " " + text (GPT-2's add_prefix_space=True; its
+# Qwen3 script prepends the space by hand), so that every sentence, the first
+# included, starts with a spaced token and reordering or reversing sentence
+# blocks leaves no seam. Off by default; SIGMA_PREFIX_SPACE=1 turns it on.
+PREFIX_SPACE = os.environ.get("SIGMA_PREFIX_SPACE", "0") == "1"
+
+
+def scoring_text(text):
+    """The text as scored: with a leading space under Ref. [1]'s convention."""
+    if PREFIX_SPACE and not text.startswith(" "):
+        return " " + text
+    return text
 from scipy.stats import mannwhitneyu
 from transformers import AutoConfig, AutoModelForCausalLM, AutoModelForMaskedLM, AutoTokenizer
 
@@ -160,7 +173,7 @@ class MaskedScorer:
         self.suffix = probe[j + len(inner):]
 
     def encode(self, text):
-        return self.tok(text, add_special_tokens=False)["input_ids"]
+        return self.tok(scoring_text(text), add_special_tokens=False)["input_ids"]
 
     def decode_one(self, tid):
         return self.tok.decode([tid])
@@ -217,7 +230,7 @@ class CausalScorer:
         self.bos = int(bos)
 
     def encode(self, text):
-        return self.tok(text, add_special_tokens=False)["input_ids"]
+        return self.tok(scoring_text(text), add_special_tokens=False)["input_ids"]
 
     def decode_one(self, tid):
         return self.tok.decode([tid])
@@ -257,6 +270,9 @@ def main():
                          "category.  Lets a long run be split across several "
                          "12-hour SMALL-queue jobs; merge with merge_pll.py")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--rearrange", choices=("text", "blocks"), default="text",
+                    help="sentence-reversed text: text (default) re-tokenizes it, "
+                         "blocks reverses the token blocks (first version)")
     args = ap.parse_args()
 
     shard_i, shard_n = (int(v) for v in args.shard.split("/"))
@@ -287,7 +303,11 @@ def main():
                 continue
             blocks = split_into_blocks(ids, sc.decode_one)
             rev_t = token_reverse(ids)
-            rev_b, nblk = block_reverse(ids, sc.decode_one)
+            if args.rearrange == "text":
+                sents = [sc.tok.decode(list(b)).strip() for b in blocks]
+                rev_b, nblk = sc.encode(" ".join(reversed(sents))), len(blocks)
+            else:
+                rev_b, nblk = block_reverse(ids, sc.decode_one)
             L = float(len(ids))
             s_f = sc.score(ids)
             s_t = sc.score(rev_t)
@@ -295,6 +315,8 @@ def main():
             records.append({
                 "category": cat, "index": i, "T": int(len(ids)),
                 "n_blocks": int(nblk), "n_blocks_split": len(blocks),
+                "rearrange": args.rearrange, "T_block_rev": int(len(rev_b)),
+                "prefix_space": PREFIX_SPACE,
                 "score_forward": s_f,
                 "score_token_reversed": s_t,
                 "score_block_reversed": s_b,

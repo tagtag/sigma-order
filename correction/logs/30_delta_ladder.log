@@ -1,0 +1,271 @@
+# 30_delta_ladder   2026-11-30 10:59:01   host fe1
+# step md5 5366fa089b910ddf5f7e7f2de8d960e4
+################ old (25 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+============================================================================================================
+Position of the WRITTEN sentence order among all orders of the same text
+  0.50 = indistinguishable from an arbitrary order;  1.00 = the most forward-costly of them all
+  r compares that position between causal and non-causal texts
+============================================================================================================
+evaluator                dir    corpus     n  pct causal  pct noncaus  p vs 0.5 (C)        r          p
+gpt2-xl               causal    Fable5   200      0.9375       0.8542      2.27e-18   0.3156   8.87e-05
+gpt2-xl               causal     GPT54   200      0.9375       0.8958      2.10e-18   0.2871   3.47e-04
+gpt2-xl               causal     GPT56   200      0.9375       0.8958      2.13e-18   0.2942   2.53e-04
+gpt2-xl               causal  Gemini31   200      0.9375       0.8958      1.58e-18   0.3712   3.53e-06
+gpt2-xl               causal    Opus46   200      0.9375       0.8542      2.05e-18   0.3771   2.73e-06
+gpt2-medium           causal    Fable5   200      0.9375       0.8542      2.38e-18   0.2338   3.60e-03
+gpt2-medium           causal     GPT54   200      0.8958       0.8542      2.62e-18   0.2992   2.08e-04
+gpt2-medium           causal     GPT56   200      0.9375       0.8542      2.42e-18   0.2654   9.91e-04
+gpt2-medium           causal  Gemini31   200      0.9375       0.8750      2.29e-18   0.2529   1.66e-03
+gpt2-medium           causal    Opus46   200      0.9375       0.8542      1.81e-18   0.3672   4.67e-06
+gpt2-large            causal    Fable5   200      0.9375       0.8542      2.41e-18   0.2773   5.82e-04
+gpt2-large            causal     GPT54   200      0.8958       0.8542      2.58e-18   0.1313   1.02e-01
+gpt2-large            causal     GPT56   200      0.9375       0.8958      2.64e-18   0.2074   9.97e-03
+gpt2-large            causal  Gemini31   200      0.9375       0.8958      1.82e-18   0.4100   3.26e-07
+gpt2-large            causal    Opus46   200      0.9375       0.8542      1.94e-18   0.4995   5.53e-10
+gpt2                  causal    Fable5   200      0.9375       0.8542      2.36e-18   0.2777   5.62e-04
+gpt2                  causal     GPT54   200      0.8958       0.9167      3.37e-18  -0.0266   7.42e-01
+gpt2                  causal     GPT56   200      0.8958       0.8958      5.46e-18   0.0434   5.90e-01
+gpt2                  causal  Gemini31   200      0.9375       0.8542      2.86e-18   0.3113   1.14e-04
+gpt2                  causal    Opus46   200      0.8958       0.8542      2.85e-18   0.2441   2.55e-03
+Qwen/Qwen3-4B-Base    causal    Fable5   200      0.9375       0.8542      8.93e-18   0.3354   3.04e-05
+Qwen/Qwen3-4B-Base    causal     GPT54   200      0.9375       0.8958      1.81e-18   0.3815   1.95e-06
+Qwen/Qwen3-4B-Base    causal     GPT56   200      0.9375       0.9375      2.14e-18   0.0762   3.41e-01
+Qwen/Qwen3-4B-Base    causal  Gemini31   200      0.9375       0.8958      1.42e-18   0.3966   6.48e-07
+Qwen/Qwen3-4B-Base    causal    Opus46   200      0.9375       0.8125      1.32e-18   0.5766   7.52e-13
+
+============================================================================================================
+Reading
+============================================================================================================
+  gpt2-xl (causal), 5 corpora
+    authored order sits at 0.938 (causal) and 0.896 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.316)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-medium (causal), 5 corpora
+    authored order sits at 0.938 (causal) and 0.854 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.265)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-large (causal), 5 corpora
+    authored order sits at 0.938 (causal) and 0.854 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 4/5 corpora  (median r = +0.277)
+    -> mixed; report corpus by corpus.
+
+  gpt2 (causal), 5 corpora
+    authored order sits at 0.896 (causal) and 0.854 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 3/5 corpora  (median r = +0.244)
+    -> mixed; report corpus by corpus.
+
+  Qwen/Qwen3-4B-Base (causal), 5 corpora
+    authored order sits at 0.938 (causal) and 0.896 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 4/5 corpora  (median r = +0.381)
+    -> mixed; report corpus by corpus.
+
+
+============================================================================================================
+Decomposition: what the distance from the 0.50 null is made of
+  authored = median(non-causal) - 0.50   any authored order earns this
+  causal   = median(causal) - median(non-causal)   only causal order does
+============================================================================================================
+  A strong autoregressive evaluator SATURATES: its causal median can
+  sit in the top permutation bin in every corpus, and the percentile
+  grid is only 1/n! wide, so the percentile split understates the
+  causal part there.  The same split is therefore also reported on
+  z = sigma / sd(sigma over the permutations), which has no ceiling;
+  its null is z = 0, because the permutation set is symmetric about
+  zero by construction (see the antisymmetry of sigma).
+
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.396   +0.042    10%   +1.334   +0.199      13%      36%
+gpt2-medium             causal    +0.354   +0.083    19%   +1.342   +0.122       8%      32%
+gpt2-large              causal    +0.354   +0.042    11%   +1.330   +0.151      10%      33%
+gpt2                    causal    +0.354   +0.042    11%   +1.254   +0.228      15%      32%
+Qwen/Qwen3-4B-Base      causal    +0.396   +0.042    10%   +1.330   +0.208      14%      40%
+
+  Authored component against capacity:
+    gpt2                        117M   causal  authored +0.354  share  11%
+    Qwen3-4B-Base                 4B   causal  authored +0.396  share  10%
+
+# wrote /user1/scl9/tag/LLM/sigma-order/correction/work/delta_ladder_old/summary.json
+################ sagawa (25 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+============================================================================================================
+Position of the WRITTEN sentence order among all orders of the same text
+  0.50 = indistinguishable from an arbitrary order;  1.00 = the most forward-costly of them all
+  r compares that position between causal and non-causal texts
+============================================================================================================
+evaluator                dir    corpus     n  pct causal  pct noncaus  p vs 0.5 (C)        r          p
+gpt2-xl               causal    Fable5   200      0.8125       0.5625      1.53e-10   0.3960   1.26e-06
+gpt2-xl               causal     GPT54   200      0.7708       0.6042      1.08e-08   0.3333   4.55e-05
+gpt2-xl               causal     GPT56   200      0.8125       0.6042      4.26e-09   0.2762   7.21e-04
+gpt2-xl               causal  Gemini31   200      0.8125       0.5417      1.63e-13   0.3728   5.01e-06
+gpt2-xl               causal    Opus46   200      0.8958       0.6042      7.77e-16   0.5161   2.49e-10
+gpt2-large            causal    Fable5   200      0.7292       0.4792      8.09e-11   0.4080   5.96e-07
+gpt2-large            causal     GPT54   200      0.6875       0.6250      3.25e-06   0.1329   1.04e-01
+gpt2-large            causal     GPT56   200      0.7292       0.6875      4.72e-07   0.1543   5.91e-02
+gpt2-large            causal  Gemini31   200      0.8542       0.5208      8.56e-14   0.4945   1.41e-09
+gpt2-large            causal    Opus46   200      0.8958       0.5625      1.06e-15   0.6162   4.15e-14
+gpt2-medium           causal    Fable5   200      0.7708       0.5625      1.25e-09   0.3214   8.42e-05
+gpt2-medium           causal     GPT54   200      0.7292       0.5208      3.22e-07   0.3562   1.32e-05
+gpt2-medium           causal     GPT56   200      0.7708       0.6042      3.98e-08   0.2219   6.62e-03
+gpt2-medium           causal  Gemini31   200      0.7292       0.5208      1.25e-06   0.3083   1.63e-04
+gpt2-medium           causal    Opus46   200      0.8542       0.6042      5.97e-16   0.5333   6.44e-11
+gpt2                  causal    Fable5   200      0.7708       0.5625      1.61e-11   0.3139   1.23e-04
+gpt2                  causal     GPT54   200      0.6458       0.6250      7.10e-04   0.0856   2.96e-01
+gpt2                  causal     GPT56   200      0.7083       0.6250      1.13e-04   0.1064   1.93e-01
+gpt2                  causal  Gemini31   200      0.7292       0.5417      2.40e-07   0.2863   4.62e-04
+gpt2                  causal    Opus46   200      0.8125       0.5208      1.27e-12   0.4590   1.93e-08
+Qwen/Qwen3-4B-Base    causal    Fable5   200      0.8125       0.5208      1.68e-11   0.4554   2.52e-08
+Qwen/Qwen3-4B-Base    causal     GPT54   200      0.7708       0.5208      2.83e-10   0.3987   1.06e-06
+Qwen/Qwen3-4B-Base    causal     GPT56   200      0.7708       0.6042      1.59e-08   0.2412   3.15e-03
+Qwen/Qwen3-4B-Base    causal  Gemini31   200      0.8542       0.5625      1.32e-13   0.4482   4.04e-08
+Qwen/Qwen3-4B-Base    causal    Opus46   200      0.8958       0.4792      2.55e-14   0.5955   2.97e-13
+
+============================================================================================================
+Reading
+============================================================================================================
+  gpt2-xl (causal), 5 corpora
+    authored order sits at 0.812 (causal) and 0.604 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.373)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-large (causal), 5 corpora
+    authored order sits at 0.729 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 3/5 corpora  (median r = +0.408)
+    -> mixed; report corpus by corpus.
+
+  gpt2-medium (causal), 5 corpora
+    authored order sits at 0.771 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.321)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2 (causal), 5 corpora
+    authored order sits at 0.729 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 3/5 corpora  (median r = +0.286)
+    -> mixed; report corpus by corpus.
+
+  Qwen/Qwen3-4B-Base (causal), 5 corpora
+    authored order sits at 0.812 (causal) and 0.521 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.448)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+
+============================================================================================================
+Decomposition: what the distance from the 0.50 null is made of
+  authored = median(non-causal) - 0.50   any authored order earns this
+  causal   = median(causal) - median(non-causal)   only causal order does
+============================================================================================================
+  A strong autoregressive evaluator SATURATES: its causal median can
+  sit in the top permutation bin in every corpus, and the percentile
+  grid is only 1/n! wide, so the percentile split understates the
+  causal part there.  The same split is therefore also reported on
+  z = sigma / sd(sigma over the permutations), which has no ceiling;
+  its null is z = 0, because the permutation set is symmetric about
+  zero by construction (see the antisymmetry of sigma).
+
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.104   +0.250    71%   +0.284   +0.766      73%      19%
+gpt2-large              causal    +0.062   +0.250    80%   +0.220   +0.646      75%      15%
+gpt2-medium             causal    +0.062   +0.208    77%   +0.158   +0.747      83%      13%
+gpt2                    causal    +0.062   +0.187    75%   +0.136   +0.607      82%      14%
+Qwen/Qwen3-4B-Base      causal    +0.021   +0.292    93%   +0.074   +0.893      92%      21%
+
+  Authored component against capacity:
+    gpt2                        117M   causal  authored +0.062  share  75%
+    Qwen3-4B-Base                 4B   causal  authored +0.021  share  93%
+
+# wrote /user1/scl9/tag/LLM/sigma-order/correction/work/delta_ladder_sagawa/summary.json
+################ retok (20 files)
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+============================================================================================================
+Position of the WRITTEN sentence order among all orders of the same text
+  0.50 = indistinguishable from an arbitrary order;  1.00 = the most forward-costly of them all
+  r compares that position between causal and non-causal texts
+============================================================================================================
+evaluator                dir    corpus     n  pct causal  pct noncaus  p vs 0.5 (C)        r          p
+gpt2-xl               causal    Fable5   200      0.8125       0.5625      8.40e-12   0.4192   2.88e-07
+gpt2-xl               causal     GPT54   200      0.8125       0.5625      3.48e-08   0.3222   8.05e-05
+gpt2-xl               causal     GPT56   200      0.8542       0.6250      1.33e-09   0.2684   1.01e-03
+gpt2-xl               causal  Gemini31   200      0.8125       0.5625      2.71e-13   0.3602   1.03e-05
+gpt2-xl               causal    Opus46   200      0.8542       0.5833      8.34e-16   0.4855   2.68e-09
+gpt2-medium           causal    Fable5   200      0.7708       0.5625      3.05e-10   0.3202   8.96e-05
+gpt2-medium           causal     GPT54   200      0.7292       0.5208      5.01e-08   0.3386   3.45e-05
+gpt2-medium           causal     GPT56   200      0.7708       0.6042      1.08e-08   0.2471   2.50e-03
+gpt2-medium           causal  Gemini31   200      0.7708       0.5417      5.06e-07   0.3118   1.37e-04
+gpt2-medium           causal    Opus46   200      0.8542       0.6042      2.23e-16   0.5163   2.48e-10
+gpt2-large            causal    Fable5   200      0.7292       0.4792      3.53e-11   0.4574   2.19e-08
+gpt2-large            causal     GPT54   200      0.7292       0.6250      2.55e-06   0.1323   1.06e-01
+gpt2-large            causal     GPT56   200      0.7292       0.6458      1.11e-07   0.2074   1.12e-02
+gpt2-large            causal  Gemini31   200      0.8542       0.5625      3.65e-13   0.5038   6.93e-10
+gpt2-large            causal    Opus46   200      0.8958       0.5417      8.27e-17   0.5999   1.90e-13
+gpt2                  causal    Fable5   200      0.7708       0.6042      4.45e-11   0.3011   2.29e-04
+gpt2                  causal     GPT54   200      0.6875       0.6458      8.28e-04   0.0704   3.90e-01
+gpt2                  causal     GPT56   200      0.6875       0.6042      1.45e-04   0.1775   3.00e-02
+gpt2                  causal  Gemini31   200      0.7292       0.5208      1.28e-07   0.2803   6.06e-04
+gpt2                  causal    Opus46   200      0.7917       0.5625      9.20e-13   0.4253   1.92e-07
+
+============================================================================================================
+Reading
+============================================================================================================
+  gpt2-xl (causal), 5 corpora
+    authored order sits at 0.812 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.360)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-medium (causal), 5 corpora
+    authored order sits at 0.771 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 5/5 corpora  (median r = +0.320)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-large (causal), 5 corpora
+    authored order sits at 0.729 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 4/5 corpora  (median r = +0.457)
+    -> mixed; report corpus by corpus.
+
+  gpt2 (causal), 5 corpora
+    authored order sits at 0.729 (causal) and 0.604 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 3/5 corpora  (median r = +0.280)
+    -> mixed; report corpus by corpus.
+
+
+============================================================================================================
+Decomposition: what the distance from the 0.50 null is made of
+  authored = median(non-causal) - 0.50   any authored order earns this
+  causal   = median(causal) - median(non-causal)   only causal order does
+============================================================================================================
+  A strong autoregressive evaluator SATURATES: its causal median can
+  sit in the top permutation bin in every corpus, and the percentile
+  grid is only 1/n! wide, so the percentile split understates the
+  causal part there.  The same split is therefore also reported on
+  z = sigma / sd(sigma over the permutations), which has no ceiling;
+  its null is z = 0, because the permutation set is symmetric about
+  zero by construction (see the antisymmetry of sigma).
+
+evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
+gpt2-xl                 causal    +0.062   +0.250    80%   +0.231   +0.745      76%      21%
+gpt2-medium             causal    +0.062   +0.208    77%   +0.178   +0.706      80%      12%
+gpt2-large              causal    +0.062   +0.250    80%   +0.203   +0.700      77%      18%
+gpt2                    causal    +0.104   +0.167    62%   +0.213   +0.575      73%      15%
+
+  Authored component against capacity:
+    gpt2                        117M   causal  authored +0.104  share  62%
+
+# wrote /user1/scl9/tag/LLM/sigma-order/correction/work/delta_ladder_retok/summary.json

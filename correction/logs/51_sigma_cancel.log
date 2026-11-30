@@ -1,0 +1,40 @@
+# 51_sigma_cancel   2026-11-30 11:04:20   host fe1
+# step md5 6e0e2ff01ccd04ff3c99eb016172326b
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+== LLaDA-ours  (n 338/350)
+  Delta_block(w)                 median causal +0.0720 non-causal -0.0077  diff +0.0797  r +0.363  p 1.7e-16
+  D_r2l(w)                       median causal +0.0826 non-causal +0.0054  diff +0.0772  r +0.297  p 1.6e-11
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0035 non-causal -0.0202  diff +0.0167  r +0.041  p 3.6e-01
+  sigma(w)                       median causal +0.0561 non-causal +0.0357  diff +0.0204  r +0.047  p 2.8e-01
+  sigma(w)+sigma(w~)             median causal +0.1195 non-causal +0.0935  diff +0.0260  r +0.042  p 3.4e-01
+== LLaDA-gpt  (n 79/80)
+  Delta_block(w)                 median causal +0.1246 non-causal +0.0095  diff +0.1151  r +0.617  p 1.9e-11
+  D_r2l(w)                       median causal +0.1591 non-causal +0.0082  diff +0.1509  r +0.484  p 1.4e-07
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0087 non-causal -0.0012  diff -0.0075  r +0.012  p 9.0e-01
+  sigma(w)                       median causal -0.0132 non-causal +0.0020  diff -0.0152  r -0.063  p 4.9e-01
+  sigma(w)+sigma(w~)             median causal -0.0429 non-causal +0.0540  diff -0.0968  r -0.131  p 1.5e-01
+== LLaDA-sagawa  (n 500/500)
+  Delta_block(w)                 median causal +0.1359 non-causal +0.0185  diff +0.1174  r +0.457  p 6.0e-36
+  D_r2l(w)                       median causal +0.1810 non-causal +0.0206  diff +0.1604  r +0.475  p 1.1e-38
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0478 non-causal -0.0137  diff -0.0340  r -0.081  p 2.6e-02
+  sigma(w)                       median causal +0.0744 non-causal +0.1174  diff -0.0430  r -0.138  p 1.7e-04
+  sigma(w)+sigma(w~)             median causal +0.1823 non-causal +0.2200  diff -0.0377  r -0.119  p 1.1e-03
+== iLLaDA-ours  (n 338/350)
+  Delta_block(w)                 median causal +0.0595 non-causal +0.0011  diff +0.0584  r +0.351  p 1.8e-15
+  D_r2l(w)                       median causal +0.0788 non-causal -0.0010  diff +0.0798  r +0.380  p 6.1e-18
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0047 non-causal +0.0036  diff -0.0083  r -0.039  p 3.8e-01
+  sigma(w)                       median causal +0.0331 non-causal +0.0060  diff +0.0270  r +0.094  p 3.3e-02
+  sigma(w)+sigma(w~)             median causal +0.0729 non-causal +0.0143  diff +0.0586  r +0.131  p 2.9e-03
+== iLLaDA-gpt  (n 79/80)
+  Delta_block(w)                 median causal +0.0936 non-causal -0.0328  diff +0.1264  r +0.552  p 1.9e-09
+  D_r2l(w)                       median causal +0.1373 non-causal +0.0058  diff +0.1316  r +0.582  p 2.4e-10
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0137 non-causal -0.0115  diff -0.0022  r -0.067  p 4.7e-01
+  sigma(w)                       median causal +0.0097 non-causal -0.0168  diff +0.0265  r +0.131  p 1.6e-01
+  sigma(w)+sigma(w~)             median causal +0.0460 non-causal +0.0028  diff +0.0432  r +0.157  p 8.7e-02
+== iLLaDA-sagawa  (n 500/500)
+  Delta_block(w)                 median causal +0.1186 non-causal +0.0145  diff +0.1041  r +0.406  p 1.0e-28
+  D_r2l(w)                       median causal +0.1524 non-causal +0.0184  diff +0.1340  r +0.452  p 3.6e-35
+  Delta-D = sigma(w)-sigma(w~)   median causal -0.0257 non-causal -0.0040  diff -0.0217  r -0.057  p 1.2e-01
+  sigma(w)                       median causal +0.0315 non-causal +0.0432  diff -0.0117  r -0.037  p 3.2e-01
+  sigma(w)+sigma(w~)             median causal +0.1113 non-causal +0.0941  diff +0.0172  r -0.003  p 9.3e-01

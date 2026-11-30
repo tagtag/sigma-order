@@ -1,0 +1,13 @@
+# 44_sigma_drivers   2026-11-30 11:03:24   host fe1
+# step md5 0385323ccbf08d55d94e4e6b9befcdb1
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+graph: 688 texts | sd of sigma: within text 0.092, across texts (written) 0.175
+   within-text R2 (median): first sentence 0.43, last sentence 0.38, all positions 0.84  (chance for 3 / 3 / 12 predictors on 24 orders: 0.13 / 0.13 / 0.52)
+   corr(sigma, length-weighted position): median +0.02, mean +0.00, share positive 0.51
+gpt: 159 texts | sd of sigma: within text 0.099, across texts (written) 0.156
+   within-text R2 (median): first sentence 0.44, last sentence 0.38, all positions 0.84  (chance for 3 / 3 / 12 predictors on 24 orders: 0.13 / 0.13 / 0.52)
+   corr(sigma, length-weighted position): median -0.05, mean -0.02, share positive 0.49
+sagawa: 1000 texts | sd of sigma: within text 0.123, across texts (written) 0.188
+   within-text R2 (median): first sentence 0.36, last sentence 0.42, all positions 0.83  (chance for 3 / 3 / 12 predictors on 24 orders: 0.13 / 0.13 / 0.52)
+   corr(sigma, length-weighted position): median +0.03, mean +0.02, share positive 0.53

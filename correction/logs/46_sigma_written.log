@@ -1,0 +1,13 @@
+# 46_sigma_written   2026-11-30 11:03:43   host fe1
+# step md5 dd0b083fa32bf8f14a2ef8e50e6df9c4
+INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
+INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+LLaDA-ours     mean causal +0.0518 non-causal +0.0326  diff +0.0191  Welch p 1.5e-01  (n 338/350)
+LLaDA-gpt      mean causal -0.0081 non-causal +0.0087  diff -0.0168  Welch p 5.0e-01  (n 79/80)
+LLaDA-sagawa   mean causal +0.0691 non-causal +0.1144  diff -0.0453  Welch p 1.4e-04  (n 500/500)
+iLLaDA-ours    mean causal +0.0264 non-causal +0.0057  diff +0.0207  Welch p 5.0e-02  (n 338/350)
+iLLaDA-gpt     mean causal +0.0160 non-causal -0.0175  diff +0.0335  Welch p 1.4e-01  (n 79/80)
+iLLaDA-sagawa  mean causal +0.0327 non-causal +0.0457  diff -0.0130  Welch p 2.4e-01  (n 500/500)
+bert-ours      mean causal +0.0918 non-causal +0.1071  diff -0.0153  Welch p 5.1e-01  (n 338/350)
+bert-gpt       mean causal +0.0741 non-causal -0.0662  diff +0.1403  Welch p 1.3e-03  (n 79/80)
+bert-sagawa    mean causal -0.2051 non-causal +0.1169  diff -0.3219  Welch p 1.6e-44  (n 500/500)

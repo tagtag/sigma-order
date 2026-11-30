@@ -70,18 +70,36 @@ def rank_biserial(a, b):
     return 2.0 * st.statistic / (len(a) * len(b)) - 1.0, float(st.pvalue)
 
 
-def sigma_fb(token_ids, provider, chunk):
-    """[ log P_l2r(x) - log P_r2l(x) ] / L for one token sequence."""
-    L = len(token_ids)
-    ll_f = aoar_logprob(token_ids, make_order("l2r", L), provider, chunk)
-    ll_b = aoar_logprob(token_ids, make_order("r2l", L), provider, chunk)
-    return (ll_f - ll_b) / float(L), ll_f, ll_b
+def sigma_fb(token_ids, provider, chunk, L_norm=None):
+    """[ log P_l2r(x) - log P_r2l(x) ] / L for one token sequence.
+
+    L_norm, when given, is the divisor (the written text's token count, kept
+    fixed across arrangements of one text); otherwise the sequence's length.
+    """
+    n = len(token_ids)
+    ll_f = aoar_logprob(token_ids, make_order("l2r", n), provider, chunk)
+    ll_b = aoar_logprob(token_ids, make_order("r2l", n), provider, chunk)
+    L = float(L_norm if L_norm else n)
+    return (ll_f - ll_b) / L, ll_f, ll_b
 
 
-def run_one_text(text, provider, max_perms, rng, chunk, tie_tol=1e-12):
-    """All block arrangements of one text, and where the written one ranks."""
+def run_one_text(text, provider, max_perms, rng, chunk, tie_tol=1e-12,
+                 rearrange="auto"):
+    """All block arrangements of one text, and where the written one ranks.
+
+    rearrange="text": each arrangement is the reordered sentence strings joined
+    by single spaces and tokenized afresh, so every arrangement is a sequence
+    the tokenizer itself produces. "blocks": the token blocks of one
+    tokenization are reordered (the first version; with tokenizers that fold
+    the preceding space into a token this leaves seams no text has).
+    "auto": "text" when the provider has a tokenizer (.tok), else "blocks"
+    (the toy models of the self-tests). The divisor is the written text's
+    token count in either case.
+    """
     ids = provider.encode(text)
     blocks = split_into_blocks(ids, provider.decode_one)
+    if rearrange == "auto":
+        rearrange = "text" if getattr(provider, "tok", None) is not None else "blocks"
     n = len(blocks)
     if n < 3 or len(ids) < 4:
         return None, {"n_blocks": n, "T": len(ids), "reason": "too few blocks"}
@@ -91,10 +109,15 @@ def run_one_text(text, provider, max_perms, rng, chunk, tie_tol=1e-12):
     if ident not in perms:
         perms = sorted(set(perms) | {ident})
 
+    if rearrange == "text":
+        sents = [provider.tok.decode(list(b)).strip() for b in blocks]
     vals, detail = {}, {}
     for p in perms:
-        sids = [t for b in p for t in blocks[b]]
-        s, lf, lb = sigma_fb(sids, provider, chunk)
+        if rearrange == "text":
+            sids = provider.encode(" ".join(sents[k] for k in p))
+        else:
+            sids = [t for b in p for t in blocks[b]]
+        s, lf, lb = sigma_fb(sids, provider, chunk, L_norm=len(ids))
         vals[p] = s
         detail[",".join(map(str, p))] = {"sigma_fb": s, "ll_l2r": lf,
                                          "ll_r2l": lb}
@@ -122,7 +145,8 @@ def run_one_text(text, provider, max_perms, rng, chunk, tie_tol=1e-12):
         pct = (n_below + 0.5 * n_equal) / k
         z = float(s_id / sd) if sd > 0 else float("nan")
 
-    rec = {
+    rec = {"rearrange": rearrange,
+           "prefix_space": os.environ.get("SIGMA_PREFIX_SPACE", "0") == "1",
         "T": len(ids), "n_blocks": n, "n_perms": k, "exact": bool(exact),
         "sigma_fb_written": float(s_id),
         "sigma_fb_median": float(np.median(arr)),
@@ -155,6 +179,9 @@ def main():
     ap.add_argument("--shard", default=None,
                     help="i/n: run only this shard of the texts")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--rearrange", choices=("text", "blocks"), default="text",
+                    help="text (default): re-tokenize each reordered text; "
+                         "blocks: reorder token blocks (first version)")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
@@ -183,7 +210,7 @@ def main():
     records, skipped = [], []
     for j, (cat, idx, text) in enumerate(items):
         rec, skip = run_one_text(text, prov, args.max_perms, rng, args.chunk,
-                                 args.tie_tol)
+                                 args.tie_tol, rearrange=args.rearrange)
         if rec is None:
             skip.update({"category": cat, "index": idx})
             skipped.append(skip)
