@@ -38,6 +38,10 @@ The paper tests the reading of the quantity as an entropy production.
   with the leading space of Ref. [1] (setting 1).
 - Version 2 (26 November 2026) withdrew version 1.
 - Version 3 (2 December 2026) is the paper described here.
+  Version 3 is posted on arXiv under the earlier title *Separating causal
+  texts from non-causal texts is not evidence of entropy production in
+  language models*; the text and the numbers are the same, and the paper is
+  submitted to a journal under the title above.
 
 The README of version 1 is kept as `README_v1.md`, and the material of version
 1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of version
