@@ -48,7 +48,7 @@
 %% for the whole article with \linenumbers.
 %% \usepackage{lineno}
 
-\journal{Physica A}
+\journal{Machine Learning: Science and Technology}
 
 \begin{document}
 
@@ -79,8 +79,8 @@
 %%             country={}}
 %% \fntext[label3]{}
 
-\title{Separating causal texts from non-causal texts is not evidence of
-entropy production in language models} %% Article title
+\title{The block-level entropy production of language models: tokenization
+dependence and a comparison with masked diffusion models} %% Article title
 
 %% use optional labels to link authors explicitly to addresses:
 %% \author[label1,label2]{}
@@ -113,44 +113,25 @@ entropy production in language models} %% Article title
             country={Japan}}
 
 %% Abstract
-\begin{abstract}A recent study defines an entropy production for autoregressive language
-models.
-The block-level entropy production compares a written text with the same
-sentences in the reversed order.
-The study reports larger values of the block-level entropy production for
-causal texts than for non-causal texts.
-This paper evaluates the same quantity, divided by the number of tokens, over
-all 24 arrangements of the four sentences of each written text.
-The tokenization of the study adds a leading space and reproduces the
-published values.
-With the tokenization of the study, the causal order accounts for 71\% to 93\%
-of the rank of the written arrangement for five autoregressive models.
-The separation holds also on two new corpora in which causal graphs, fixed
-before generation and checked by judge models, define the causal texts.
-The leading space is a choice outside the definition of the quantity.
-Without the leading space, the share of the causal order drops to 0\% to 21\%,
-and an earlier version of this paper reached the opposite conclusion for the
-same reason.
+\begin{abstract}
+A recent study reads a quantity computed with autoregressive language models
+as an entropy production, and finds larger values for texts whose sentences
+follow a causal order. This paper tests that reading. The quantity, the block-
+level entropy production, compares a written text with the same sentences in
+the reversed order. This paper computes the quantity, divided by the number of
+tokens, for all 24 arrangements of the four sentences of each text, and
+reproduces all 1000 published values. Five autoregressive models separate
+causal texts from non-causal texts clearly, also on two new corpora whose
+causal texts are defined by causal graphs. The separation, however, depends on
+a choice outside the definition of the quantity: without the leading space
+that the study adds before tokenization, the separation largely disappears.
 Two masked diffusion language models give a second quantity, which compares
-left-to-right unmasking and right-to-left unmasking of the same token sequence
-and has a zero on each token sequence.
-The second quantity separates causal texts from non-causal texts only weakly,
-whereas the block-level quantity of the same models separates causal texts
-from non-causal texts clearly.
-The ability of a quantity to separate causal texts from non-causal texts is
-therefore not evidence that the quantity is an entropy production.
+left-to-right and right-to-left unmasking of the same token sequence and has a
+zero on each token sequence. The second quantity separates causal texts only
+weakly, whereas the block-level quantity of the same models separates causal
+texts clearly. The ability to separate causal texts is therefore not evidence
+that a quantity is an entropy production.
 \end{abstract}
-
-%%Graphical abstract
-\begin{graphicalabstract}
-%\includegraphics{grabs}
-\end{graphicalabstract}
-
-%%Research highlights
-\begin{highlights}
-\item Research highlight 1
-\item Research highlight 2
-\end{highlights}
 
 %% Keywords
 \begin{keyword}
@@ -1665,6 +1646,9 @@ therefore not evidence that the quantity is an entropy production.
 Computation time was provided by the SuperComputer System, Institute for
 Chemical Research, Kyoto University.
 
+\section*{Funding}
+No funding agency supported the research of this paper.
+
 \section*{Declaration of competing interest}
 The author declares no competing interests.
 
@@ -1675,22 +1659,18 @@ The repository becomes public when the preprint of this paper is announced on
 arXiv, and the version used for this paper will be archived on Zenodo with a
 DOI.
 
-\section*{Declaration of generative AI and AI-assisted technologies in the writing process}
-During the preparation of this work the author used Claude Opus 5.5
-(Anthropic) in order to draft the English text from claims, terms and
-results that the author fixed in Japanese, to revise the text, and to write
-and run the analysis and verification scripts.
-The author decided every claim and every term of the paper, and checked every
-sentence, every number and every script.
-After using this tool, the author reviewed and edited the content as needed
-and takes full responsibility for the content of the publication.
+\section*{AI disclosure statement}
+During the preparation of this manuscript, the author used Claude Opus 5.5
+(Anthropic) to support the drafting and revision of the English text.
+The author also used Claude Opus 5.5 to support the writing of the analysis and
+verification scripts.
+The author designed the study and fixed every claim and every term of the
+paper.
+The author reviewed, validated and critically assessed all AI-assisted outputs,
+including every sentence, every number and every script.
+The author takes full responsibility for the content of the manuscript.
 The use of large language models in the research itself, for the generation
 and the judging of the corpora, is described in Section~\ref{sec:corpus}.
-
-
-%% If you have bib database file and want bibtex to generate the
-%% bibitems, please use
-%%
 
 \bibliographystyle{elsarticle-num}
 \bibliography{refs}
