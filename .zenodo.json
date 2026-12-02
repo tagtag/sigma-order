@@ -1,0 +1,27 @@
+{
+  "title": "Code, corpora and computed values for \"The block-level entropy production of language models: tokenization dependence and a comparison with masked diffusion models\"",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Taguchi, Y-h.",
+      "affiliation": "Kyoto University",
+      "orcid": "0000-0003-0867-8986"
+    }
+  ],
+  "description": "Code, corpora generated for the paper, computed values and the verification set that reproduces every number of the paper (arXiv:2611.23049, version 3). The verification set is in correction/; run_all.sh runs every step and writes one log per step.",
+  "license": "MIT",
+  "keywords": [
+    "entropy production",
+    "language models",
+    "tokenization",
+    "masked diffusion language models",
+    "causal order"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2611.23049",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
