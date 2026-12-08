@@ -1,0 +1,27 @@
+# 60_power_sensitivity   2026-12-08 22:10:00   host cs01
+# step md5 ce205fc40e5d09db496e27c308d5a764
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+# R version 4.2.0 (2022-04-22); jsonlite 2.0.0
+# alpha = 0.05 (two-sided), power = 0.8, nsim = 10000, seed = 20261208
+# read blkord_Qwen_Qwen3-4B-Base__Fable5__0-1.json: 100 causal, 100 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__Gemini31__0-1.json: 100 causal, 100 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__GPT54__0-1.json: 100 causal, 100 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__GPT56__0-1.json: 100 causal, 100 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json: 338 causal, 350 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__graphcorpus_gpt__0-1.json: 79 causal, 80 non-causal
+# read blkord_Qwen_Qwen3-4B-Base__Opus46__0-1.json: 100 causal, 100 non-causal
+
+comparison	n_causal	n_noncausal	smallest_detectable_r	P(causal>noncausal)	simulated_power	mc_se
+Ref. [1] corpus Fable5	100	100	0.229	0.614	0.808	0.004
+Ref. [1] corpus GPT54	100	100	0.229	0.614	0.805	0.004
+Ref. [1] corpus GPT56	100	100	0.229	0.614	0.808	0.004
+Ref. [1] corpus Gemini31	100	100	0.229	0.614	0.808	0.004
+Ref. [1] corpus Opus46	100	100	0.229	0.614	0.815	0.004
+Ref. [1] five corpora pooled	500	500	0.102	0.551	0.799	0.004
+Claude-Gemini corpus	338	350	0.123	0.562	0.802	0.004
+ChatGPT corpus	79	80	0.257	0.628	0.810	0.004
+
+# smallest_detectable_r: smallest rank-biserial r detected with the stated power by the
+# two-sided Mann-Whitney U test at the stated alpha (Noether 1987).
+# simulated_power: share of simulated data sets with p < alpha at that r (normal location shift).

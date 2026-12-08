@@ -1,7 +1,6 @@
-# 43_illada_prereg   2026-11-30 11:03:15   host fe1
+# 43_illada_prereg   2026-12-08 22:09:31   host cs01
 # step md5 ee3e05f67887f207b0920a97622881df
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph-defined
   causal    D-last best in 316/1014 cases = 0.312 (chance 0.333); H1 one-sided (less) p = 7.54e-02 | per text mean 0.935 (n 338), t vs 1: two-sided p 2.39e-01, less p 1.19e-01
   noncausal D-last best in 358/1050 cases = 0.341 (chance 0.333); H2 two-sided p = 6.01e-01 | per text mean 1.023 (n 350), t vs 1: two-sided p 7.02e-01, less p 6.49e-01

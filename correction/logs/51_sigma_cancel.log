@@ -1,7 +1,6 @@
-# 51_sigma_cancel   2026-11-30 11:04:20   host fe1
+# 51_sigma_cancel   2026-12-08 22:09:53   host cs01
 # step md5 6e0e2ff01ccd04ff3c99eb016172326b
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == LLaDA-ours  (n 338/350)
   Delta_block(w)                 median causal +0.0720 non-causal -0.0077  diff +0.0797  r +0.363  p 1.7e-16
   D_r2l(w)                       median causal +0.0826 non-causal +0.0054  diff +0.0772  r +0.297  p 1.6e-11

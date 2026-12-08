@@ -1,7 +1,6 @@
-# 46_sigma_written   2026-11-30 11:03:43   host fe1
+# 46_sigma_written   2026-12-08 22:09:40   host cs01
 # step md5 dd0b083fa32bf8f14a2ef8e50e6df9c4
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 LLaDA-ours     mean causal +0.0518 non-causal +0.0326  diff +0.0191  Welch p 1.5e-01  (n 338/350)
 LLaDA-gpt      mean causal -0.0081 non-causal +0.0087  diff -0.0168  Welch p 5.0e-01  (n 79/80)
 LLaDA-sagawa   mean causal +0.0691 non-causal +0.1144  diff -0.0453  Welch p 1.4e-04  (n 500/500)

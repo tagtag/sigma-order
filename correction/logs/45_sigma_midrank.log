@@ -1,7 +1,6 @@
-# 45_sigma_midrank   2026-11-30 11:03:33   host fe1
+# 45_sigma_midrank   2026-12-08 22:09:37   host cs01
 # step md5 6dde8d90240fd935ed8b38f98221c281
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 LLaDA-ours     midrank causal 0.479 non-causal 0.438  r +0.045 p 3.0e-01  authored -0.062 causal +0.042 share -200%  (n 338/350, corpora 1)
 LLaDA-gpt      midrank causal 0.438 non-causal 0.521  r -0.068 p 4.6e-01  authored +0.021 causal -0.083 share 133%  (n 79/80, corpora 1)
 LLaDA-sagawa   midrank causal 0.438 non-causal 0.521  r -0.103 p 4.8e-03  authored -0.021 causal -0.042 share 67%  (n 500/500, corpora 5)

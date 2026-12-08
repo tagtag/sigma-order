@@ -1,4 +1,4 @@
-# 00_inputs   2026-11-30 10:52:58   host fe1
+# 00_inputs   2026-12-08 22:03:12   host cs01
 # step md5 92bd9eb73a4a1ce9118dcbbb12d44987
 == stored inputs (data/)
 b35f87bd5070b32f8132bcfc1be69b80  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__0-4.json
@@ -133,7 +133,6 @@ ef371bb6471d3a883c10cde7f511a10c  ./runpod_prefix/results_sigma/sigfb_LLaDA-8B-B
   results_sigfb: 10 files
   Paper2026: 164 files
 == interpreters
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 python 3.11.9 numpy 1.26.4 scipy 1.14.1
 R version 4.2.0 (2022-04-22)  jsonlite 2.0.0 

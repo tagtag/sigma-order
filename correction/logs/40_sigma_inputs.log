@@ -1,25 +1,18 @@
-# 40_sigma_inputs   2026-11-30 11:01:02   host fe1
+# 40_sigma_inputs   2026-12-08 22:08:32   host cs01
 # step md5 f843fbda869341fdba55aec506280c5f
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 688 texts ({'chain': 338, 'empty': 350}); evaluators ['LLaDA-8B-Base']; 16512 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 159 texts ({'chain': 79, 'empty': 80}); evaluators ['LLaDA-8B-Base']; 3816 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 1000 texts ({'chain': 500, 'empty': 500}); evaluators ['LLaDA-8B-Base']; 24000 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 688 texts ({'chain': 338, 'empty': 350}); evaluators ['iLLaDA-8B-Base']; 16512 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 159 texts ({'chain': 79, 'empty': 80}); evaluators ['iLLaDA-8B-Base']; 3816 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 1000 texts ({'chain': 500, 'empty': 500}); evaluators ['iLLaDA-8B-Base']; 24000 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 1000 texts ({'chain': 500, 'empty': 500}); evaluators ['bert-base-uncased']; 24000 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa
 /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa
 /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt

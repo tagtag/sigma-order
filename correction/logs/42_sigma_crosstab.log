@@ -1,8 +1,7 @@
-# 42_sigma_crosstab   2026-11-30 11:02:15   host fe1
+# 42_sigma_crosstab   2026-12-08 22:09:07   host cs01
 # step md5 783c3c2f22a6b8063601ec0311df6352
 ################ LLaDA
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph
   causal: n=338, chi2 vs 1/12 p=1.74e-03, Monte Carlo exact p=1.87e-03 (expected 28.2 per cell)
     first\last          A      B      C      D   row total
@@ -48,8 +47,7 @@ INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind 
              C         38     31      -     38     107
              D         46     47     38      -     131
     col total         136    128    115    121
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph causal: n texts = 338
     first\last          A      B      C      D    row exact p (vs 1/3)
              A          -    102    116    120    4.57e-01
@@ -93,8 +91,7 @@ INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291
              D        177    177    146      -    1.48e-01
     col total         523    526    451    500
 ################ iLLaDA
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph
   causal: n=338, chi2 vs 1/12 p=1.73e-02, Monte Carlo exact p=1.71e-02 (expected 28.2 per cell)
     first\last          A      B      C      D   row total
@@ -140,8 +137,7 @@ INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291)
              C         45     30      -     31     106
              D         37     44     43      -     124
     col total         117    136    118    129
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph causal: n texts = 338
     first\last          A      B      C      D    row exact p (vs 1/3)
              A          -    120    119     99    2.92e-01
@@ -185,8 +181,7 @@ INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
              D        158    178    164      -    5.31e-01
     col total         484    528    484    504
 ################ bert-base
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == graph bert-base-uncased chain: n=338, chi2 p=1.70e-03, MC exact p=1.83e-03 (expected 28.2 per cell)
     first\last          A      B      C      D   row total
              A          -     25     42     28      95

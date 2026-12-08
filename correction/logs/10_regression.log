@@ -1,4 +1,4 @@
-# 10_regression   2026-11-30 10:53:08   host fe1
+# 10_regression   2026-12-08 22:03:15   host cs01
 # step md5 aeeec847db3983ff20a8144b47355f50
 == Opus46
 gpt2 without leading space: 200 texts | orders starting with A: 0/1200 differ | other orders: 3600/3600 differ, mean 7.8 positions apart

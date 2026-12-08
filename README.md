@@ -3,7 +3,7 @@
 Code, corpora and computed values for the paper *The block-level entropy
 production of language models: tokenization dependence and a comparison with
 masked diffusion models*
-([arXiv:2611.23049](https://arxiv.org/abs/2611.23049), version 3).
+([arXiv:2611.23049](https://arxiv.org/abs/2611.23049), version 4).
 
 ## What the paper does
 
@@ -37,15 +37,17 @@ The paper tests the reading of the quantity as an entropy production.
   of Ref. [1], but the conclusion of version 1 on the causal share is reversed
   with the leading space of Ref. [1] (setting 1).
 - Version 2 (26 November 2026) withdrew version 1.
-- Version 3 (2 December 2026) is the paper described here.
-  Version 3 is posted on arXiv under the earlier title *Separating causal
-  texts from non-causal texts is not evidence of entropy production in
-  language models*; the text and the numbers are the same, and the paper is
-  submitted to a journal under the title above.
+- Version 3 (2 December 2026) is posted on arXiv under the earlier title
+  *Separating causal texts from non-causal texts is not evidence of entropy
+  production in language models*.
+- Version 4 carries the title above. Version 4 adds a paragraph on the sample
+  sizes, with a sensitivity power analysis (step `60_power_sensitivity` of
+  `correction/`), line numbers and the DOIs of the references. The other
+  numbers of version 4 are the numbers of version 3.
 
 The README of version 1 is kept as `README_v1.md`, and the material of version
-1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of version
-3 come only from `correction/`.
+1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of versions
+3 and 4 come only from `correction/`.
 
 ## Reproducing every number
 

@@ -1,30 +1,22 @@
-# 31_delta_graph   2026-11-30 10:59:35   host fe1
+# 31_delta_graph   2026-12-08 22:08:01   host cs01
 # step md5 f789b014856da3be8723f2657ba778c1
 ################ graphcorpus
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-control required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 ============================================================================================================
 Position of the WRITTEN sentence order among all orders of the same text
   0.50 = indistinguishable from an arbitrary order;  1.00 = the most forward-costly of them all
   r compares that position between causal and non-causal texts
 ============================================================================================================
 evaluator                dir    corpus     n  pct causal  pct noncaus  p vs 0.5 (C)        r          p
-gpt2-large            causalgraphcorpus   688      0.7292       0.5625      8.28e-19   0.2668   1.33e-09
 gpt2-xl               causalgraphcorpus   688      0.7292       0.5833      4.42e-20   0.2333   1.14e-07
 gpt2-medium           causalgraphcorpus   688      0.6875       0.5625      6.42e-15   0.1938   1.07e-05
+gpt2-large            causalgraphcorpus   688      0.7292       0.5625      8.28e-19   0.2668   1.33e-09
 gpt2                  causalgraphcorpus   688      0.6042       0.5000      7.95e-06   0.1400   1.47e-03
 Qwen/Qwen3-4B-Base    causalgraphcorpus   688      0.7292       0.5208      2.29e-15   0.2733   5.26e-10
 
 ============================================================================================================
 Reading
 ============================================================================================================
-  gpt2-large (causal), 1 corpora
-    authored order sits at 0.729 (causal) and 0.562 (non-causal) of the permutation range
-    causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.267)
-    -> the authored order is more extreme for causal texts,
-       within text, with length and vocabulary fixed.
-       sigma does respond to causal order specifically.
-
   gpt2-xl (causal), 1 corpora
     authored order sits at 0.729 (causal) and 0.583 (non-causal) of the permutation range
     causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.233)
@@ -36,6 +28,13 @@ Reading
     authored order sits at 0.688 (causal) and 0.562 (non-causal) of the permutation range
     causal vs non-causal |r| > 0.2 in 0/1 corpora  (median r = +0.194)
     -> mixed; report corpus by corpus.
+
+  gpt2-large (causal), 1 corpora
+    authored order sits at 0.729 (causal) and 0.562 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.267)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
 
   gpt2 (causal), 1 corpora
     authored order sits at 0.604 (causal) and 0.500 (non-causal) of the permutation range
@@ -64,9 +63,9 @@ Decomposition: what the distance from the 0.50 null is made of
   zero by construction (see the antisymmetry of sigma).
 
 evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
-gpt2-large              causal    +0.062   +0.167    73%   +0.104   +0.579      85%      13%
 gpt2-xl                 causal    +0.083   +0.146    64%   +0.209   +0.543      72%      14%
 gpt2-medium             causal    +0.062   +0.125    67%   +0.191   +0.394      67%       7%
+gpt2-large              causal    +0.062   +0.167    73%   +0.104   +0.579      85%      13%
 gpt2                    causal    +0.000   +0.104   100%   -0.002   +0.375     101%       9%
 Qwen/Qwen3-4B-Base      causal    +0.021   +0.208    91%   +0.017   +0.666      98%      14%
 
@@ -76,38 +75,29 @@ Qwen/Qwen3-4B-Base      causal    +0.021   +0.208    91%   +0.017   +0.666      
 
 # wrote /user1/scl9/tag/LLM/sigma-order/correction/work/delta_graphcorpus/summary.json
 -- raw sigma_block of the written order, chain vs empty
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Qwen/Qwen3-4B-Base       graphcorpus        median causal +0.0750  non-causal +0.0020  r +0.242  p 4.03e-08  (rearrange=text, prefix_space=True)
 gpt2-large               graphcorpus        median causal +0.0623  non-causal +0.0092  r +0.275  p 4.67e-10  (rearrange=text, prefix_space=True)
 gpt2-medium              graphcorpus        median causal +0.0495  non-causal +0.0153  r +0.211  p 1.74e-06  (rearrange=text, prefix_space=True)
 gpt2-xl                  graphcorpus        median causal +0.0747  non-causal +0.0182  r +0.255  p 6.98e-09  (rearrange=text, prefix_space=True)
 gpt2                     graphcorpus        median causal +0.0293  non-causal -0.0000  r +0.133  p 2.55e-03  (rearrange=text, prefix_space=True)
 ################ graphcorpus_gpt
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 ============================================================================================================
 Position of the WRITTEN sentence order among all orders of the same text
   0.50 = indistinguishable from an arbitrary order;  1.00 = the most forward-costly of them all
   r compares that position between causal and non-causal texts
 ============================================================================================================
 evaluator                dir    corpus     n  pct causal  pct noncaus  p vs 0.5 (C)        r          p
-gpt2-large            causalgraphcorpus_gpt   159      0.8125       0.5208      5.10e-09   0.4073   8.97e-06
 gpt2-xl               causalgraphcorpus_gpt   159      0.7708       0.6042      1.95e-07   0.3269   3.67e-04
 gpt2-medium           causalgraphcorpus_gpt   159      0.8125       0.5208      2.01e-10   0.4601   5.27e-07
+gpt2-large            causalgraphcorpus_gpt   159      0.8125       0.5208      5.10e-09   0.4073   8.97e-06
 gpt2                  causalgraphcorpus_gpt   159      0.7292       0.4375      1.94e-04   0.3263   3.79e-04
 Qwen/Qwen3-4B-Base    causalgraphcorpus_gpt   159      0.7708       0.4792      3.92e-08   0.4476   1.06e-06
 
 ============================================================================================================
 Reading
 ============================================================================================================
-  gpt2-large (causal), 1 corpora
-    authored order sits at 0.812 (causal) and 0.521 (non-causal) of the permutation range
-    causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.407)
-    -> the authored order is more extreme for causal texts,
-       within text, with length and vocabulary fixed.
-       sigma does respond to causal order specifically.
-
   gpt2-xl (causal), 1 corpora
     authored order sits at 0.771 (causal) and 0.604 (non-causal) of the permutation range
     causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.327)
@@ -118,6 +108,13 @@ Reading
   gpt2-medium (causal), 1 corpora
     authored order sits at 0.812 (causal) and 0.521 (non-causal) of the permutation range
     causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.460)
+    -> the authored order is more extreme for causal texts,
+       within text, with length and vocabulary fixed.
+       sigma does respond to causal order specifically.
+
+  gpt2-large (causal), 1 corpora
+    authored order sits at 0.812 (causal) and 0.521 (non-causal) of the permutation range
+    causal vs non-causal |r| > 0.2 in 1/1 corpora  (median r = +0.407)
     -> the authored order is more extreme for causal texts,
        within text, with length and vocabulary fixed.
        sigma does respond to causal order specifically.
@@ -151,9 +148,9 @@ Decomposition: what the distance from the 0.50 null is made of
   zero by construction (see the antisymmetry of sigma).
 
 evaluator                  dir  authored   causal  share   auth z   caus z  share z  at ceil
-gpt2-large              causal    +0.021   +0.292    93%   +0.074   +0.826      92%      19%
 gpt2-xl                 causal    +0.104   +0.167    62%   +0.330   +0.485      60%      13%
 gpt2-medium             causal    +0.021   +0.292    93%   +0.047   +0.863      95%      14%
+gpt2-large              causal    +0.021   +0.292    93%   +0.074   +0.826      92%      19%
 gpt2                    causal    -0.062   +0.292   127%   -0.113   +0.844     115%       9%
 Qwen/Qwen3-4B-Base      causal    -0.021   +0.292   108%   -0.061   +0.927     107%      22%
 
@@ -163,8 +160,7 @@ Qwen/Qwen3-4B-Base      causal    -0.021   +0.292   108%   -0.061   +0.927     1
 
 # wrote /user1/scl9/tag/LLM/sigma-order/correction/work/delta_graphcorpus_gpt/summary.json
 -- raw sigma_block of the written order, chain vs empty
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Qwen/Qwen3-4B-Base       graphcorpus_gpt    median causal +0.1115  non-causal -0.0118  r +0.379  p 3.70e-05  (rearrange=text, prefix_space=True)
 gpt2-large               graphcorpus_gpt    median causal +0.0969  non-causal +0.0067  r +0.433  p 2.47e-06  (rearrange=text, prefix_space=True)
 gpt2-medium              graphcorpus_gpt    median causal +0.1225  non-causal +0.0060  r +0.521  p 1.44e-08  (rearrange=text, prefix_space=True)

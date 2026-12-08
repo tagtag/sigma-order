@@ -1,7 +1,6 @@
-# 50_delta_mlm   2026-11-30 11:03:52   host fe1
+# 50_delta_mlm   2026-12-08 22:09:44   host cs01
 # step md5 370973fe1239db69aef07593fddab411
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == LLaDA-graph
   log P from l2r : written-order midrank causal 0.729 non-causal 0.479  r +0.368 p 6.0e-17 | raw Delta(written) median causal +0.0720 non-causal -0.0077, Welch p 5.9e-17  (n 338/350)
   log P from r2l : written-order midrank causal 0.729 non-causal 0.521  r +0.274 p 4.6e-10 | raw Delta(written) median causal +0.0826 non-causal +0.0054, Welch p 1.5e-09  (n 338/350)
@@ -14,8 +13,7 @@ INFO:    underlay of /usr/bin/nvidia-cuda-mps-server required more than 50 (291)
   log P from l2r : written-order midrank causal 0.854 non-causal 0.562  r +0.450 p 5.2e-35 | raw Delta(written) median causal +0.1359 non-causal +0.0185, Welch p 2.7e-37  (n 500/500)
   log P from r2l : written-order midrank causal 0.854 non-causal 0.562  r +0.464 p 4.0e-37 | raw Delta(written) median causal +0.1810 non-causal +0.0206, Welch p 1.4e-41  (n 500/500)
   log P from mean: written-order midrank causal 0.896 non-causal 0.604  r +0.565 p 1.6e-54 | raw Delta(written) median causal +0.1594 non-causal +0.0240, Welch p 3.9e-69  (n 500/500)
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == iLLaDA-graph
   log P from l2r : written-order midrank causal 0.729 non-causal 0.521  r +0.354 p 8.6e-16 | raw Delta(written) median causal +0.0595 non-causal +0.0011, Welch p 6.8e-16  (n 338/350)
   log P from r2l : written-order midrank causal 0.771 non-causal 0.479  r +0.380 p 5.8e-18 | raw Delta(written) median causal +0.0788 non-causal -0.0010, Welch p 1.1e-18  (n 338/350)
@@ -28,8 +26,7 @@ INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
   log P from l2r : written-order midrank causal 0.812 non-causal 0.521  r +0.409 p 3.0e-29 | raw Delta(written) median causal +0.1186 non-causal +0.0145, Welch p 3.8e-29  (n 500/500)
   log P from r2l : written-order midrank causal 0.854 non-causal 0.562  r +0.444 p 4.4e-34 | raw Delta(written) median causal +0.1524 non-causal +0.0184, Welch p 1.6e-37  (n 500/500)
   log P from mean: written-order midrank causal 0.896 non-causal 0.562  r +0.570 p 2.6e-55 | raw Delta(written) median causal +0.1337 non-causal +0.0196, Welch p 3.7e-64  (n 500/500)
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-debugdump required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 == bert-graph
   log P from l2r : written-order midrank causal 0.562 non-causal 0.479  r +0.143 p 1.1e-03 | raw Delta(written) median causal +0.0416 non-causal -0.0105, Welch p 3.2e-04  (n 338/350)
   log P from r2l : written-order midrank causal 0.438 non-causal 0.521  r -0.116 p 8.3e-03 | raw Delta(written) median causal -0.0499 non-causal +0.0160, Welch p 7.8e-03  (n 338/350)

@@ -61,6 +61,7 @@ Results that stay where they were made are read in place from
 | 46_sigma_written | value of sigma for the written arrangement only (Section 3.3, second analysis) |
 | 51_sigma_cancel | not used in the paper (kept as a record) |
 | 52_mlm_delta_l2r | Delta_block of the three MLMs with left-to-right unmasking (Section 3.4) |
+| 60_power_sensitivity | smallest r detectable with 80% power by the two-sided Mann-Whitney U test at the 5% level, for each comparison between causal and non-causal texts (Methods, Sample sizes) |
 
 The step 20 log also holds the per-text check of Qwen3-4B (setting 1) against
 Ref. [1]'s published Qwen3 values; the differences (median about 1e-3) are
@@ -68,11 +69,17 @@ consistent with Ref. [1]'s 16-bit computation on V100 GPUs.
 
 ## Running on ICR
 
+Run the steps as a batch job on a compute node, not on the login node:
+
     cd ~/LLM/sigma-order/correction
-    source /etc/profile.d/modules.sh && module load pytorch/2.4.1     # python3 + numpy/scipy
-    export RSCRIPT=$HOME/miniconda3/envs/r_env/bin/Rscript           # R with jsonlite
-    export HF_HOME=/aptmp/$USER/hf                                   # tokenizers for step 10
-    bash run_all.sh                    # or: bash run_all.sh 30 31
+    qsub run_all_pbs.sh                       # every step
+    qsub -v STEPS="30 31" run_all_pbs.sh      # only steps 30 and 31
+
+`run_all_pbs.sh` loads module pytorch/2.4.1 (python3 with numpy/scipy) and
+uses Rscript of the conda environment r_env (with jsonlite). Steps 10 and 11
+read the tokenizers from the cache in /aptmp/$USER/hf without network access.
+The output of the job itself goes to `run_all_pbs.out`; each step writes
+`logs/<step>.log` as before.
 
 A step whose inputs are missing is recorded as SKIPPED, not FAILED.
 

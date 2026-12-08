@@ -1,8 +1,7 @@
-# 20_sagawa_pertext   2026-11-30 10:57:40   host fe1
+# 20_sagawa_pertext   2026-12-08 22:07:44   host cs01
 # step md5 db0ab84152555d71baeb29c1717bdeb5
 == Ref. [1]'s convention (leading space)
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Fable5: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 1.92e-05, median 4.92e-06  (rearrange=text, prefix_space=True)
 GPT54: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.16e-05, median 5.07e-06  (rearrange=text, prefix_space=True)
 GPT56: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.40e-05, median 4.66e-06  (rearrange=text, prefix_space=True)
@@ -10,8 +9,7 @@ Gemini31: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 2.
 Opus46: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 1.85e-05, median 4.90e-06  (rearrange=text, prefix_space=True)
 largest difference over all corpora: 2.43e-05 (tolerance 0.0001)
 == re-tokenized (2-S), no leading space
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-persistenced required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Fable5: 200 texts matched, T agrees in 189; |Delta(id) - sigma_block/T| max 1.24e-01, median 1.44e-02  (rearrange=text, prefix_space=False)
 GPT54: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 7.10e-02, median 1.56e-02  (rearrange=text, prefix_space=False)
 GPT56: 200 texts matched, T agrees in 194; |Delta(id) - sigma_block/T| max 1.78e-01, median 1.60e-02  (rearrange=text, prefix_space=False)
@@ -19,8 +17,7 @@ Gemini31: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 6.
 Opus46: 200 texts matched, T agrees in 146; |Delta(id) - sigma_block/T| max 1.51e-01, median 1.58e-02  (rearrange=text, prefix_space=False)
 largest difference over all corpora: 1.78e-01 (tolerance 0.0001)
 == first version (token blocks, no leading space)
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Fable5: 200 texts matched, T agrees in 189; |Delta(id) - sigma_block/T| max 4.27e-01, median 2.88e-01  (rearrange=blocks, prefix_space=False)
 GPT54: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 5.03e-01, median 3.71e-01  (rearrange=blocks, prefix_space=False)
 GPT56: 200 texts matched, T agrees in 194; |Delta(id) - sigma_block/T| max 5.14e-01, median 3.02e-01  (rearrange=blocks, prefix_space=False)
@@ -28,8 +25,7 @@ Gemini31: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 4.
 Opus46: 200 texts matched, T agrees in 146; |Delta(id) - sigma_block/T| max 4.26e-01, median 2.50e-01  (rearrange=blocks, prefix_space=False)
 largest difference over all corpora: 5.14e-01 (tolerance 0.0001)
 == Qwen3-4B-Base, Ref. [1]'s convention (RunPod results)
-INFO:    underlay of /etc/localtime required more than 50 (79) bind mounts
-INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (291) bind mounts
+WARNING: Could not find any nv files on this host!
 Fable5: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 3.62e-03, median 9.17e-04  (rearrange=text, prefix_space=True)
 GPT54: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 5.64e-03, median 1.15e-03  (rearrange=text, prefix_space=True)
 GPT56: 200 texts matched, T agrees in 200; |Delta(id) - sigma_block/T| max 6.38e-03, median 8.98e-04  (rearrange=text, prefix_space=True)

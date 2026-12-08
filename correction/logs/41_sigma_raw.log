@@ -1,9 +1,9 @@
-# 41_sigma_raw   2026-11-30 11:01:54   host fe1
+# 41_sigma_raw   2026-12-08 22:08:42   host cs01
 # step md5 5979290e506e364a714bd6a59c31bb37
 ################ llada_graph
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:01:54  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:42  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/sigma.csv fd6ca16ed8794bc8757eab8f8e13e17c 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
@@ -17,7 +17,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
          0.0326        0.000176 0.0191 -0.00719 0.0455   0.154
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:01:55
+raw_sigma_within.R 2026-12-08 22:08:43
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/sigma.csv fd6ca16ed8794bc8757eab8f8e13e17c 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
@@ -36,7 +36,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ llada_gpt
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:01:57  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:45  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/sigma.csv 0af0d663886fcf9dee77d825be52d922 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
@@ -50,7 +50,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
          0.0087           0.635 -0.0168 -0.066 0.0325   0.502
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:01:57
+raw_sigma_within.R 2026-12-08 22:08:45
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/sigma.csv 0af0d663886fcf9dee77d825be52d922 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
@@ -69,7 +69,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ llada_sagawa
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:01:58  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:46  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/sigma.csv d507e2c4e942c9c532b4c48dc0fb45cc 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -91,7 +91,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
          0.0767        2.97e-05  0.0037 -0.0448  0.0522 0.880551
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:01:58
+raw_sigma_within.R 2026-12-08 22:08:48
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/sigma.csv d507e2c4e942c9c532b4c48dc0fb45cc 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -110,7 +110,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ illada_graph
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:01  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:51  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/sigma.csv a800961595c115b3fc20c3f43278c882 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
@@ -124,7 +124,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
         0.00568           0.402 0.0207 4.85e-07 0.0415    0.05
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:02
+raw_sigma_within.R 2026-12-08 22:08:52
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/sigma.csv a800961595c115b3fc20c3f43278c882 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_graph/corpus.jsonl 6a3e4eadf083105d5a4adf0b163c1261 
@@ -143,7 +143,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ illada_gpt
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:04  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:54  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/sigma.csv aa2a2dff2c817cbd797ad88ae76feaeb 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
@@ -157,7 +157,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
         -0.0175           0.304 0.0335 -0.0112 0.0781   0.141
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:05
+raw_sigma_within.R 2026-12-08 22:08:54
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/sigma.csv aa2a2dff2c817cbd797ad88ae76feaeb 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_gpt/corpus.jsonl d2723f6506d953fbfa59416b5da9a238 
@@ -176,7 +176,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ illada_sagawa
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:05  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:55  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/sigma.csv b09128346be2b40b7cd8094cc9c41837 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -198,7 +198,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
          0.0436        7.98e-03  0.0221 -0.02361  0.06787  0.3412
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:06
+raw_sigma_within.R 2026-12-08 22:08:56
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/sigma.csv b09128346be2b40b7cd8094cc9c41837 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_illada_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -217,7 +217,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ bert_sagawa
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:09  by = prefix
+raw_sigma_bygroup.R 2026-12-08 22:08:59  by = prefix
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/sigma.csv 1ad41f15b369e102b02f000770ae5747 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -239,7 +239,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
         -0.0289        2.95e-01 -0.251 -0.334 -0.167 1.48e-08
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:09
+raw_sigma_within.R 2026-12-08 22:09:00
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/sigma.csv 1ad41f15b369e102b02f000770ae5747 
 input: /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_bert_sagawa/corpus.jsonl 75bb92a2aa5c48b8a241cc153794faa9 
@@ -258,7 +258,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ bert_graph
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:12  by = generator
+raw_sigma_bygroup.R 2026-12-08 22:09:03  by = generator
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert.csv 7becec810b1e64b0a0d5a904a7a31220 
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted.jsonl a6db53c048e8dab186c02718b1b946c5 
@@ -274,7 +274,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
          0.1675        1.33e-12 -0.0808 -0.1447 -0.0169  0.0134
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:13
+raw_sigma_within.R 2026-12-08 22:09:04
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert.csv 7becec810b1e64b0a0d5a904a7a31220 
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted.jsonl a6db53c048e8dab186c02718b1b946c5 
@@ -293,7 +293,7 @@ sigma per token; diff = chain - empty; t-tests (one-sample against 0, Welch betw
 ################ bert_gpt
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_bygroup.R 2026-11-30 11:02:14  by = generator
+raw_sigma_bygroup.R 2026-12-08 22:09:06  by = generator
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert_gpt.csv a820014627461eff536a89113167f493 
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted_gpt.jsonl d0217ea07eabf2aba1e38edcc810aefc 
@@ -307,7 +307,7 @@ written text only (no rearrangement); sigma per token; diff = causal - non-causa
         -0.0662          0.0278 0.14 0.0558 0.225 0.00128
 Warning message:
 package ‘jsonlite’ was built under R version 4.6.1 
-raw_sigma_within.R 2026-11-30 11:02:15
+raw_sigma_within.R 2026-12-08 22:09:07
 R version 4.2.0 (2022-04-22)
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/sigma_bert_gpt.csv a820014627461eff536a89113167f493 
 input: /user1/scl9/tag/LLM/sigma-order/correction/data/bert_tables/corpus_accepted_gpt.jsonl d0217ea07eabf2aba1e38edcc810aefc 
