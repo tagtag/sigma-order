@@ -42,8 +42,10 @@ The paper tests the reading of the quantity as an entropy production.
   production in language models*.
 - Version 4 carries the title above. Version 4 adds a paragraph on the sample
   sizes, with a sensitivity power analysis (step `60_power_sensitivity` of
-  `correction/`), line numbers and the DOIs of the references. The other
-  numbers of version 4 are the numbers of version 3.
+  `correction/`), and the DOIs of the references. The other numbers of
+  version 4 are the numbers of version 3. The source of version 4
+  is in `paper_v4/`, with a PDF that has line numbers; the version on arXiv has
+  no line numbers, because arXiv does not allow line numbers.
 
 The README of version 1 is kept as `README_v1.md`, and the material of version
 1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of versions
@@ -84,6 +86,10 @@ correction/
 paper_v2/
   elsarticle-template-num-names.tex   source of the paper (version 3)
   refs.bib                            bibliography
+paper_v4/
+  elsarticle-template-num-names.tex   source of the paper (version 4)
+  refs.bib                            bibliography
+  LLM_paper_v4_line_numbers.pdf       version 4 with line numbers
 order-intervention/
   block_order_pll.py     block-level quantity over all arrangements
   block_sigma_fb.py      sigma of a masked language model
