@@ -1,4 +1,4 @@
-# 40_sigma_inputs   2026-12-08 22:08:32   host cs01
+# 40_sigma_inputs   2026-12-17 21:39:52   host cs01
 # step md5 f843fbda869341fdba55aec506280c5f
 WARNING: Could not find any nv files on this host!
 688 texts ({'chain': 338, 'empty': 350}); evaluators ['LLaDA-8B-Base']; 16512 rows -> /user1/scl9/tag/LLM/sigma-order/correction/work/inputs_llada_graph

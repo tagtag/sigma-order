@@ -1,0 +1,143 @@
+# 70_fig_r   2026-12-17 21:42:13   host cs01
+# step md5 ed4152c9bef0f32742a05b7084a6a525
+Warning message:
+package ‘jsonlite’ was built under R version 4.6.1 
+# R version 4.2.0 (2022-04-22); jsonlite 2.0.0
+# B = 2000 bootstrap replicates, seed = 20261217
+# read blkord_gpt2__Fable5__0-1.json (Fable5): 200 records
+# read blkord_gpt2__GPT54__0-1.json (GPT54): 200 records
+# read blkord_gpt2__GPT56__0-1.json (GPT56): 200 records
+# read blkord_gpt2__Gemini31__0-1.json (Gemini31): 200 records
+# read blkord_gpt2__Opus46__0-1.json (Opus46): 200 records
+# read blkord_gpt2__graphcorpus__0-1.json (graphcorpus): 688 records
+# read blkord_gpt2__graphcorpus_gpt__0-1.json (graphcorpus_gpt): 159 records
+# read blkord_gpt2-medium__Fable5__0-1.json (Fable5): 200 records
+# read blkord_gpt2-medium__GPT54__0-1.json (GPT54): 200 records
+# read blkord_gpt2-medium__GPT56__0-1.json (GPT56): 200 records
+# read blkord_gpt2-medium__Gemini31__0-1.json (Gemini31): 200 records
+# read blkord_gpt2-medium__Opus46__0-1.json (Opus46): 200 records
+# read blkord_gpt2-medium__graphcorpus__0-1.json (graphcorpus): 688 records
+# read blkord_gpt2-medium__graphcorpus_gpt__0-1.json (graphcorpus_gpt): 159 records
+# read blkord_gpt2-large__Fable5__0-1.json (Fable5): 200 records
+# read blkord_gpt2-large__GPT54__0-1.json (GPT54): 200 records
+# read blkord_gpt2-large__GPT56__0-1.json (GPT56): 200 records
+# read blkord_gpt2-large__Gemini31__0-1.json (Gemini31): 200 records
+# read blkord_gpt2-large__Opus46__0-1.json (Opus46): 200 records
+# read blkord_gpt2-large__graphcorpus__0-1.json (graphcorpus): 688 records
+# read blkord_gpt2-large__graphcorpus_gpt__0-1.json (graphcorpus_gpt): 159 records
+# read blkord_gpt2-xl__Fable5__0-1.json (Fable5): 200 records
+# read blkord_gpt2-xl__GPT54__0-1.json (GPT54): 200 records
+# read blkord_gpt2-xl__GPT56__0-1.json (GPT56): 200 records
+# read blkord_gpt2-xl__Gemini31__0-1.json (Gemini31): 200 records
+# read blkord_gpt2-xl__Opus46__0-1.json (Opus46): 200 records
+# read blkord_gpt2-xl__graphcorpus__0-1.json (graphcorpus): 688 records
+# read blkord_gpt2-xl__graphcorpus_gpt__0-1.json (graphcorpus_gpt): 159 records
+# read blkord_Qwen_Qwen3-4B-Base__Fable5__0-1.json (Fable5): 200 records
+# read blkord_Qwen_Qwen3-4B-Base__Gemini31__0-1.json (Gemini31): 200 records
+# read blkord_Qwen_Qwen3-4B-Base__GPT54__0-1.json (GPT54): 200 records
+# read blkord_Qwen_Qwen3-4B-Base__GPT56__0-1.json (GPT56): 200 records
+# read blkord_Qwen_Qwen3-4B-Base__graphcorpus__0-1.json (graphcorpus): 688 records
+# read blkord_Qwen_Qwen3-4B-Base__graphcorpus_gpt__0-1.json (graphcorpus_gpt): 159 records
+# read blkord_Qwen_Qwen3-4B-Base__Opus46__0-1.json (Opus46): 200 records
+# read sigfb_LLaDA-8B-Base__Fable5__0-4.json (Fable5): 50 records
+# read sigfb_LLaDA-8B-Base__Fable5__1-4.json (Fable5): 50 records
+# read sigfb_LLaDA-8B-Base__Fable5__2-4.json (Fable5): 50 records
+# read sigfb_LLaDA-8B-Base__Fable5__3-4.json (Fable5): 50 records
+# read sigfb_LLaDA-8B-Base__Gemini31__0-4.json (Gemini31): 50 records
+# read sigfb_LLaDA-8B-Base__Gemini31__1-4.json (Gemini31): 50 records
+# read sigfb_LLaDA-8B-Base__Gemini31__2-4.json (Gemini31): 50 records
+# read sigfb_LLaDA-8B-Base__Gemini31__3-4.json (Gemini31): 50 records
+# read sigfb_LLaDA-8B-Base__GPT54__0-4.json (GPT54): 50 records
+# read sigfb_LLaDA-8B-Base__GPT54__1-4.json (GPT54): 50 records
+# read sigfb_LLaDA-8B-Base__GPT54__2-4.json (GPT54): 50 records
+# read sigfb_LLaDA-8B-Base__GPT54__3-4.json (GPT54): 50 records
+# read sigfb_LLaDA-8B-Base__GPT56__0-4.json (GPT56): 50 records
+# read sigfb_LLaDA-8B-Base__GPT56__1-4.json (GPT56): 50 records
+# read sigfb_LLaDA-8B-Base__GPT56__2-4.json (GPT56): 50 records
+# read sigfb_LLaDA-8B-Base__GPT56__3-4.json (GPT56): 50 records
+# read sigfb_LLaDA-8B-Base__graphcorpus__0-4.json (graphcorpus): 172 records
+# read sigfb_LLaDA-8B-Base__graphcorpus__1-4.json (graphcorpus): 172 records
+# read sigfb_LLaDA-8B-Base__graphcorpus__2-4.json (graphcorpus): 172 records
+# read sigfb_LLaDA-8B-Base__graphcorpus__3-4.json (graphcorpus): 172 records
+# read sigfb_LLaDA-8B-Base__graphcorpus_gpt__0-4.json (graphcorpus_gpt): 40 records
+# read sigfb_LLaDA-8B-Base__graphcorpus_gpt__1-4.json (graphcorpus_gpt): 40 records
+# read sigfb_LLaDA-8B-Base__graphcorpus_gpt__2-4.json (graphcorpus_gpt): 40 records
+# read sigfb_LLaDA-8B-Base__graphcorpus_gpt__3-4.json (graphcorpus_gpt): 39 records
+# read sigfb_LLaDA-8B-Base__Opus46__0-4.json (Opus46): 50 records
+# read sigfb_LLaDA-8B-Base__Opus46__1-4.json (Opus46): 50 records
+# read sigfb_LLaDA-8B-Base__Opus46__2-4.json (Opus46): 50 records
+# read sigfb_LLaDA-8B-Base__Opus46__3-4.json (Opus46): 50 records
+# read sigfb_iLLaDA-8B-Base__Fable5__0-2.json (Fable5): 100 records
+# read sigfb_iLLaDA-8B-Base__Fable5__1-2.json (Fable5): 100 records
+# read sigfb_iLLaDA-8B-Base__Gemini31__0-2.json (Gemini31): 100 records
+# read sigfb_iLLaDA-8B-Base__Gemini31__1-2.json (Gemini31): 100 records
+# read sigfb_iLLaDA-8B-Base__GPT54__0-2.json (GPT54): 100 records
+# read sigfb_iLLaDA-8B-Base__GPT54__1-2.json (GPT54): 100 records
+# read sigfb_iLLaDA-8B-Base__GPT56__0-2.json (GPT56): 100 records
+# read sigfb_iLLaDA-8B-Base__GPT56__1-2.json (GPT56): 100 records
+# read sigfb_iLLaDA-8B-Base__graphcorpus__0-2.json (graphcorpus): 344 records
+# read sigfb_iLLaDA-8B-Base__graphcorpus__1-2.json (graphcorpus): 344 records
+# read sigfb_iLLaDA-8B-Base__graphcorpus_gpt__0-2.json (graphcorpus_gpt): 80 records
+# read sigfb_iLLaDA-8B-Base__graphcorpus_gpt__1-2.json (graphcorpus_gpt): 79 records
+# read sigfb_iLLaDA-8B-Base__Opus46__0-2.json (Opus46): 100 records
+# read sigfb_iLLaDA-8B-Base__Opus46__1-2.json (Opus46): 100 records
+
+# r of the midrank of the written arrangement, causal vs non-causal
+         group          model    quantity n_causal n_noncausal      r       p
+ Claude-Gemini           gpt2 Delta_block      338         350  0.140 1.5e-03
+ Claude-Gemini    gpt2-medium Delta_block      338         350  0.194 1.1e-05
+ Claude-Gemini     gpt2-large Delta_block      338         350  0.267 1.3e-09
+ Claude-Gemini        gpt2-xl Delta_block      338         350  0.233 1.1e-07
+ Claude-Gemini  Qwen3-4B-Base Delta_block      338         350  0.273 5.3e-10
+ Claude-Gemini  LLaDA-8B-Base Delta_block      338         350  0.368 6.0e-17
+ Claude-Gemini  LLaDA-8B-Base       sigma      338         350  0.045 3.0e-01
+ Claude-Gemini iLLaDA-8B-Base Delta_block      338         350  0.354 8.6e-16
+ Claude-Gemini iLLaDA-8B-Base       sigma      338         350 -0.054 2.2e-01
+       ChatGPT           gpt2 Delta_block       79          80  0.326 3.8e-04
+       ChatGPT    gpt2-medium Delta_block       79          80  0.460 5.3e-07
+       ChatGPT     gpt2-large Delta_block       79          80  0.407 9.0e-06
+       ChatGPT        gpt2-xl Delta_block       79          80  0.327 3.7e-04
+       ChatGPT  Qwen3-4B-Base Delta_block       79          80  0.448 1.1e-06
+       ChatGPT  LLaDA-8B-Base Delta_block       79          80  0.565 6.8e-10
+       ChatGPT  LLaDA-8B-Base       sigma       79          80 -0.068 4.6e-01
+       ChatGPT iLLaDA-8B-Base Delta_block       79          80  0.511 2.5e-08
+       ChatGPT iLLaDA-8B-Base       sigma       79          80 -0.149 1.0e-01
+          Ref1           gpt2 Delta_block      500         500  0.245 1.8e-11
+          Ref1    gpt2-medium Delta_block      500         500  0.343 6.0e-21
+          Ref1     gpt2-large Delta_block      500         500  0.361 3.9e-23
+          Ref1        gpt2-xl Delta_block      500         500  0.381 1.6e-25
+          Ref1  Qwen3-4B-Base Delta_block      500         500  0.428 7.3e-32
+          Ref1  LLaDA-8B-Base Delta_block      500         500  0.450 5.2e-35
+          Ref1  LLaDA-8B-Base       sigma      500         500 -0.103 4.8e-03
+          Ref1 iLLaDA-8B-Base Delta_block      500         500  0.409 3.0e-29
+          Ref1 iLLaDA-8B-Base       sigma      500         500 -0.077 3.6e-02
+  ci_lo  ci_hi
+  0.054  0.230
+  0.106  0.278
+  0.184  0.346
+  0.150  0.318
+  0.183  0.355
+  0.293  0.447
+ -0.038  0.130
+  0.273  0.432
+ -0.141  0.029
+  0.149  0.482
+  0.299  0.612
+  0.249  0.567
+  0.165  0.498
+  0.282  0.597
+  0.428  0.703
+ -0.251  0.111
+  0.357  0.655
+ -0.326  0.026
+  0.178  0.314
+  0.278  0.410
+  0.296  0.424
+  0.316  0.444
+  0.366  0.490
+  0.386  0.510
+ -0.175 -0.030
+  0.346  0.469
+ -0.146 -0.008
+
+# wrote /user1/scl9/tag/LLM/sigma-order/correction/figures/r_compare.tsv and /user1/scl9/tag/LLM/sigma-order/correction/figures/fig2_r.pdf

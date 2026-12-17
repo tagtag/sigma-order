@@ -1,4 +1,4 @@
-# 00_inputs   2026-12-08 22:03:12   host cs01
+# 00_inputs   2026-12-17 21:34:16   host cs01
 # step md5 92bd9eb73a4a1ce9118dcbbb12d44987
 == stored inputs (data/)
 b35f87bd5070b32f8132bcfc1be69b80  ./bert_sigfb/results_sigfb_gpt/sigfb_bert-base-uncased__graphcorpus_gpt__0-4.json

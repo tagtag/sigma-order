@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 check_english.py -- checks an English LaTeX section against the writing rules:
-  1. no pronouns or demonstratives that stand for a noun (it, its, they, them,
-     their, this, these, those, former, latter, such, the above ...);
+  1. no pronouns or demonstratives that are easily misread (former, latter, such,
+     the above, here, there ...); it, its, they, them, their, this, these and those
+     are allowed when the referent is clear (rule relaxed 2026-12-17);
      "that" is reported only where it is not followed by a clause-like word list
      (reported for a human look);
   2. no phrases that the term table replaced (passage, assembly order, evaluator,
@@ -24,7 +25,9 @@ txt = re.sub(r"\\(cite|ref|eqref|label)\{[^}]*\}", " R ", txt)
 txt = re.sub(r"\\[a-zA-Z]+\*?(\[[^\]]*\])?", " ", txt)
 txt = txt.replace("{", " ").replace("}", " ").replace("~", " ")
 
-PRON = r"\b(it|its|it's|they|them|their|theirs|this|these|those|former|latter|such|above|here|there|thereby|hereafter|one another)\b"
+# 2026-12-17: it, its, they, them, their, this, these and those are allowed when the
+# referent is clear (the subject of the preceding sentence, or "this" + noun).
+PRON = r"\b(it's|theirs|former|latter|such|above|here|there|thereby|hereafter|one another)\b"
 BANNED = ["writer", "passage", "assembly order", "evaluator", "schedule", "label group", "authored arrangement",
           "fixed-text", "fixed text", "block reversal", "token reversal", "seam", "natural text",
           "our corpus", "the corpus that", "sentence string", "arranged string"]

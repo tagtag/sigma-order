@@ -1,4 +1,4 @@
-# 52_mlm_delta_l2r   2026-12-08 22:09:56   host cs01
+# 52_mlm_delta_l2r   2026-12-17 21:41:06   host cs01
 # step md5 2246506a168ea1a326583bda2a3ff48b
 WARNING: Could not find any nv files on this host!
 LLaDA-ours     midrank causal 0.729 non-causal 0.479  r +0.368 p 6.0e-17  authored -0.021 causal +0.250 share 109%  written median causal +0.0720 non-causal -0.0077  (n 338/350, corpora 1)

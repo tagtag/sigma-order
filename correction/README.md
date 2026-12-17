@@ -62,6 +62,7 @@ Results that stay where they were made are read in place from
 | 51_sigma_cancel | not used in the paper (kept as a record) |
 | 52_mlm_delta_l2r | Delta_block of the three MLMs with left-to-right unmasking (Section 3.4) |
 | 60_power_sensitivity | smallest r detectable with 80% power by the two-sided Mann-Whitney U test at the 5% level, for each comparison between causal and non-causal texts (Methods, Sample sizes) |
+| 70_fig_r | Figure 2 of version 5 (Section 3.4): r with 95% bootstrap confidence intervals for Delta_block of the seven models and sigma of the two MLMs, three corpus groups; writes figures/fig2_r.pdf and figures/r_compare.tsv |
 
 The step 20 log also holds the per-text check of Qwen3-4B (setting 1) against
 Ref. [1]'s published Qwen3 values; the differences (median about 1e-3) are

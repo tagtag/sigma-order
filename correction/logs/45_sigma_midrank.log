@@ -1,4 +1,4 @@
-# 45_sigma_midrank   2026-12-08 22:09:37   host cs01
+# 45_sigma_midrank   2026-12-17 21:40:52   host cs01
 # step md5 6dde8d90240fd935ed8b38f98221c281
 WARNING: Could not find any nv files on this host!
 LLaDA-ours     midrank causal 0.479 non-causal 0.438  r +0.045 p 3.0e-01  authored -0.062 causal +0.042 share -200%  (n 338/350, corpora 1)
