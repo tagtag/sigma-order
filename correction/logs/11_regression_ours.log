@@ -1,4 +1,4 @@
-# 11_regression_ours   2026-12-17 21:37:30   host cs01
+# 11_regression_ours   2026-12-17 22:41:55   host cs34
 # step md5 d1f305d60361862a1d9f7366ad21a25b
 == md5 of the inputs (paper: 58de0521..., abce4372...)
 58de0521a08563055ccd7c26b2c4b16b  /user1/scl9/tag/LLM/sigma-order/correction/data/inputs/fixed_text_graphcorpus.json

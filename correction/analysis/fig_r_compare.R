@@ -154,20 +154,20 @@ col_ar <- "#3D3D3D"; col_mlm <- "#1F5FA8"; col_sig <- "#C0560B"
 # 3. r = rank-biserial correlation, causal vs non-causal texts (two-sided Mann-Whitney U).
 # 4. Bars: 2.5% and 97.5% percentiles of r over B bootstrap replicates, texts resampled within corpus x category.
 # 5. Filled circles: Delta_block; open triangles: sigma; dashed line: r = 0.
-# Width 6.9 in: printed at natural size within the text width of the SciPost
-# class (A4, 16 mm margins, 178 mm); smallest text 7 pt.  cairo_pdf embeds the
+# Width 6.25 in: printed at natural size within the text width of the paper
+# (A4, 25 mm margins, 160 mm = 6.30 in); smallest text 7 pt.  cairo_pdf embeds the
 # fonts; where R has no cairo, pdf() is used and the fonts are not embedded.
 f2 <- file.path(out, "fig2_r.pdf")
 if (isTRUE(capabilities("cairo"))) {
-    cairo_pdf(f2, width = 6.9, height = 2.9, pointsize = 8, family = "Helvetica")
+    cairo_pdf(f2, width = 6.25, height = 2.9, pointsize = 8, family = "Helvetica")
 } else {
     cat("# no cairo in this R: pdf() without embedded fonts\n")
-    pdf(f2, width = 6.9, height = 2.9, pointsize = 8, family = "Helvetica", encoding = "WinAnsi.enc")
+    pdf(f2, width = 6.25, height = 2.9, pointsize = 8, family = "Helvetica", encoding = "WinAnsi.enc")
 }
 op <- par(mfrow = c(1, 3), oma = c(2.6, 10.4, 0.3, 0.3), mar = c(0.4, 0.6, 1.6, 0.6),
           mgp = c(1.6, 0.4, 0), tcl = -0.25, las = 1, cex = 1)
 titles <- c("Claude-Gemini" = "Claude\u2013Gemini corpus", "ChatGPT" = "ChatGPT corpus",
-            "Ref1" = "Corpora of Ref. [1] (pooled)")
+            "Ref1" = "Ref. [1], pooled")
 if (!isTRUE(capabilities("cairo"))) titles[1] <- "Claude-Gemini corpus"
 for (k in seq_along(titles)) {
     g <- names(titles)[k]

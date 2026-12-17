@@ -1,9 +1,9 @@
-# The block-level entropy production of language models
+# Two reversals in the block-level entropy production of language models
 
-Code, corpora and computed values for the paper *The block-level entropy
-production of language models: tokenization dependence and a comparison with
-masked diffusion models*
-([arXiv:2611.23049](https://arxiv.org/abs/2611.23049), version 4).
+Code, corpora and computed values for the paper *Two reversals in the
+block-level entropy production of language models: sentence order and
+generation order*
+([arXiv:2611.23049](https://arxiv.org/abs/2611.23049), version 5).
 
 ## What the paper does
 
@@ -13,22 +13,29 @@ production compares a written text with the same sentences in the reversed
 order, and Ref. [1] finds larger values for causal texts than for non-causal
 texts.
 
-The paper tests the reading of the quantity as an entropy production.
+The comparison mixes two reversals: the reversal of the order of the sentences
+in the token sequence and the reversal of the order of generation. In the
+stochastic thermodynamics of Ref. [1], time corresponds to the order of
+generation. The paper separates the two reversals with masked language models.
 
-- It computes the quantity, divided by the number of tokens, for all 24
-  arrangements of the four sentences of each written text, and reproduces the
-  1000 published values of Ref. [1].
+- It computes the block-level quantity, divided by the number of tokens, for
+  all 24 arrangements of the four sentences of each written text, and
+  reproduces the 1000 published values of Ref. [1].
 - Five autoregressive models separate causal texts from non-causal texts
   clearly, also on two new corpora whose causal texts are defined by causal
   graphs fixed before generation and checked by two judge models.
+- For two masked diffusion language models (LLaDA-8B-Base and iLLaDA-8B-Base),
+  the block-level quantity with left-to-right unmasking separates causal texts
+  clearly. The second quantity, `sigma`, compares left-to-right and
+  right-to-left unmasking of the same token sequence, so that it reverses only
+  the order of generation; `sigma` hardly separates causal texts (Figure 2 of
+  the paper, step `70_fig_r`).
+- The separation therefore comes from the reversal of the order of the
+  sentences, and is not evidence of an irreversibility of the generation
+  process.
 - The separation depends on a choice outside the definition of the quantity:
   the leading space that Ref. [1] adds before tokenization. Without the
   leading space, the causal share drops to 0% to 21%.
-- Two masked diffusion language models (LLaDA-8B-Base and iLLaDA-8B-Base) give
-  a second quantity, `sigma`, which compares left-to-right and right-to-left
-  unmasking of the same token sequence and has a zero on each token sequence.
-  `sigma` separates causal texts only weakly, whereas the block-level quantity
-  of the same models separates causal texts clearly.
 
 ## Versions of the paper
 
@@ -40,16 +47,23 @@ The paper tests the reading of the quantity as an entropy production.
 - Version 3 (2 December 2026) is posted on arXiv under the earlier title
   *Separating causal texts from non-causal texts is not evidence of entropy
   production in language models*.
-- Version 4 carries the title above. Version 4 adds a paragraph on the sample
+- Version 4 carries the title *The block-level entropy production of language
+  models: tokenization dependence and a comparison with masked diffusion
+  models*. Version 4 adds a paragraph on the sample
   sizes, with a sensitivity power analysis (step `60_power_sensitivity` of
   `correction/`), and the DOIs of the references. The other numbers of
   version 4 are the numbers of version 3. The source of version 4
   is in `paper_v4/`, with a PDF that has line numbers; the version on arXiv has
   no line numbers, because arXiv does not allow line numbers.
+- Version 5 carries the title above. The paper is rewritten around the two
+  reversals. Figure 2 adds 95% bootstrap confidence intervals and the
+  rank-biserial correlation of the five autoregressive models on the five
+  corpora of Ref. [1] pooled (step `70_fig_r` of `correction/`). The other
+  numbers of version 5 are the numbers of version 4.
 
 The README of version 1 is kept as `README_v1.md`, and the material of version
 1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of versions
-3 and 4 come only from `correction/`.
+3, 4 and 5 come only from `correction/`.
 
 ## Reproducing every number
 
@@ -83,6 +97,7 @@ correction/
   run_all.sh             runs every step and writes logs/STATUS.txt
   check_english.py       checks the English of the paper sources
   check_terms.py         checks the term table in CLAIMS.md
+  check_numbers.py       checks the numbers of the paper sources against the logs
 paper_v2/
   elsarticle-template-num-names.tex   source of the paper (version 3)
   refs.bib                            bibliography

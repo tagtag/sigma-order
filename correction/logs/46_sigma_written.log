@@ -1,4 +1,4 @@
-# 46_sigma_written   2026-12-17 21:40:54   host cs01
+# 46_sigma_written   2026-12-17 22:45:35   host cs34
 # step md5 dd0b083fa32bf8f14a2ef8e50e6df9c4
 WARNING: Could not find any nv files on this host!
 LLaDA-ours     mean causal +0.0518 non-causal +0.0326  diff +0.0191  Welch p 1.5e-01  (n 338/350)
