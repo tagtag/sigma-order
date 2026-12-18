@@ -1,0 +1,51 @@
+% fig1_reversals.tex -- Figure 1: the two reversals (TikZ; needs \usetikzlibrary{arrows.meta}).
+% Drawn with the help of an AI assistant (Claude); checked by the author.
+% Boxes: the four sentences, in the order in which they stand in the token sequence.
+% Circled numbers: the order in which the sentences are generated.
+% Arrow under a row of boxes: the direction of generation.
+\begin{tikzpicture}[
+  font=\small,
+  sent/.style={draw, rounded corners=1pt, minimum width=7mm, minimum height=5.5mm, inner sep=0pt},
+  ord/.style={circle, draw, inner sep=0pt, minimum size=3.8mm, font=\scriptsize},
+  gen/.style={-{Stealth[length=1.8mm]}, semithick},
+  lab/.style={font=\footnotesize, anchor=south},
+  res/.style={font=\footnotesize, align=left, anchor=west}]
+  % ---- (a) Delta_block ---------------------------------------------------
+  \node[anchor=west, font=\small] at (-0.45, 1.75)
+    {(a)\enspace $\Delta_{\mathrm{block}}$: autoregressive model, or MLM with left-to-right unmasking};
+  \foreach \s/\n [count=\i from 0] in {A/1, B/2, C/3, D/4} {
+    \node[sent] at (0.8*\i, 0) {\s};
+    \node[ord]  at (0.8*\i, 0.62) {\n};
+  }
+  \draw[gen] (-0.35, -0.5) -- (2.75, -0.5);
+  \node[lab] at (1.2, 0.95) {$x_\pi$};
+  \node at (3.8, 0) {vs.};
+  \foreach \s/\n [count=\i from 0] in {D/1, C/2, B/3, A/4} {
+    \node[sent] at (5.2+0.8*\i, 0) {\s};
+    \node[ord]  at (5.2+0.8*\i, 0.62) {\n};
+  }
+  \draw[gen] (4.85, -0.5) -- (7.95, -0.5);
+  \node[lab] at (6.4, 0.95) {$x_{\bar{\pi}}$};
+  \node[res] at (8.7, 0.25) {order of the sentences: reversed};
+  \node[res] at (8.7, -0.25) {order of generation: reversed};
+  % ---- (b) sigma -----------------------------------------------------------
+  \begin{scope}[yshift=-2.9cm]
+  \node[anchor=west, font=\small] at (-0.45, 1.75)
+    {(b)\enspace $\sigma$: MLM};
+  \foreach \s/\n [count=\i from 0] in {A/1, B/2, C/3, D/4} {
+    \node[sent] at (0.8*\i, 0) {\s};
+    \node[ord]  at (0.8*\i, 0.62) {\n};
+  }
+  \draw[gen] (-0.35, -0.5) -- (2.75, -0.5);
+  \node[lab] at (1.2, 0.95) {$x_\pi$, left-to-right unmasking};
+  \node at (3.8, 0) {vs.};
+  \foreach \s/\n [count=\i from 0] in {A/4, B/3, C/2, D/1} {
+    \node[sent] at (5.2+0.8*\i, 0) {\s};
+    \node[ord]  at (5.2+0.8*\i, 0.62) {\n};
+  }
+  \draw[gen] (7.95, -0.5) -- (4.85, -0.5);
+  \node[lab] at (6.4, 0.95) {$x_\pi$, right-to-left unmasking};
+  \node[res] at (8.7, 0.25) {order of the sentences: kept};
+  \node[res] at (8.7, -0.25) {order of generation: reversed};
+  \end{scope}
+\end{tikzpicture}

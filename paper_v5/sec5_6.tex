@@ -1,0 +1,69 @@
+\section{Limitations}
+\label{sec:limitations}
+
+% 日本語の下書き 5 限界 (2026-12-17 承認).  check_english.py passes.
+
+\paragraph{Causal order and temporal order}
+The comparison of this paper sets causal texts against non-causal texts.
+In causal texts, the content fixes the order of the sentences through a chain
+of causes, and in non-causal texts nothing fixes the order.
+This paper uses no texts in which the events follow a temporal order without a
+causal relation.
+The results therefore do not determine whether the separation responds to
+causal order itself or to any order that the content fixes.
+
+\paragraph{Unit of the reversal of the order of generation}
+The reversal of the order of generation in $\Delta_{\mathrm{block}}$ and in
+$\sigma$ agrees at the level of sentences.
+At the level of tokens, the two reversals differ, because right-to-left
+unmasking also reverses the order of the tokens within each sentence.
+
+\paragraph{Generation and judging by large language models}
+Large language models generated the written texts of all corpora.
+Two judge models, not human readers, checked the causal graph of each written
+text of the two new corpora.
+The judge models came from companies whose large language models did not
+generate the written text, but the judge models and the generating models may
+still share biases.
+Each batch of 40 written texts came from one response of one large language
+model, so that the written texts within one batch are not guaranteed to be
+statistically independent.
+Ref.~\cite[App.~B~4]{sagawa2026} notes the same point for the corpora of
+Ref.~\cite{sagawa2026}.
+
+\paragraph{Form of the written texts}
+Every written text consists of four short English sentences.
+The results may not carry over to longer texts, to texts with a different
+number of sentences, or to other languages.
+
+\paragraph{Weaker separation in some corpora}
+For gpt2 and gpt2-large, $r$ is at most 0.2 in the two corpora of
+Ref.~\cite{sagawa2026} that GPT-5.4 Pro and GPT-5.6 Pro generated.
+The weaker separation may come from a similarity between the causal texts and
+the non-causal texts of these corpora, or from properties of the large language
+models that generated them.
+The results do not distinguish between the two possibilities.
+
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+% 日本語の下書き 6 結論 (2026-12-17 承認).  check_english.py passes.
+
+The quantity $\Delta_{\mathrm{block}}$ of Ref.~\cite{sagawa2026} mixes two
+reversals, the reversal of the order of the sentences and the reversal of the
+order of generation.
+When masked diffusion language models separate the two reversals, the ability
+to separate causal texts from non-causal texts lies with the reversal of the
+order of the sentences.
+Almost none of it remains in $\sigma$, which reverses only the order of
+generation.
+With the construction that reproduces the values of Ref.~\cite{sagawa2026},
+$\Delta_{\mathrm{block}}$ separates causal texts clearly, both on the corpora of
+Ref.~\cite{sagawa2026} and on two new corpora whose causal texts are defined by
+causal graphs.
+The separation, however, reflects how probable the content is in one order of
+the sentences relative to the reversed order, and not an irreversibility of the
+generation process.
+The ability of a quantity to separate causal texts from non-causal texts is
+therefore not evidence that the quantity is an entropy production.

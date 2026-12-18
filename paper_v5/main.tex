@@ -1,0 +1,120 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{url}
+\usepackage[title]{appendix}
+\usepackage{sectsty}
+\allsectionsfont{\raggedright}
+\usepackage[hidelinks]{hyperref}
+
+\title{Two reversals in the block-level entropy production of language models:
+sentence order and generation order}
+\author{Y-h. Taguchi\\[2pt]
+\small Bioinformatics Center, Institute for Chemical Research, Kyoto University,\\
+\small Gokasho, Uji, Kyoto 611-0011, Japan\\[2pt]
+\small Permanent address: Department of Physics, Chuo University,\\
+\small 1-13-27 Kasuga, Bunkyo-ku, Tokyo 112-8551, Japan\\[2pt]
+\small \texttt{tag@granular.com}}
+\date{}
+
+\begin{document}
+% Ref. [1] is Sagawa (2026), as in version 4 and in the panel title of Fig. 2.
+\nocite{sagawa2026}
+\maketitle
+
+\begin{abstract}
+\noindent
+A recent study reads a quantity computed with autoregressive language models,
+the block-level entropy production $\Delta_{\mathrm{block}}$, as an entropy
+production.
+The study finds larger values of $\Delta_{\mathrm{block}}$ for texts whose
+sentences follow a causal order.
+$\Delta_{\mathrm{block}}$ compares the generation of a written text with the
+generation of the same sentences in the reversed order.
+The comparison mixes two reversals: the reversal of the order of the sentences
+in the token sequence and the reversal of the order of generation.
+In the stochastic thermodynamics of the study, time corresponds to the order of
+generation.
+For a masked language model (MLM), a quantity $\sigma$ compares left-to-right
+unmasking and right-to-left unmasking of the same token sequence, so that
+$\sigma$ reverses only the order of generation.
+For 1847 written texts in seven corpora, this paper computes the quantities for
+all 24 arrangements of the four sentences of each written text.
+$\Delta_{\mathrm{block}}$ is computed for five autoregressive models and two
+MLMs, and $\sigma$ for the two MLMs.
+$\Delta_{\mathrm{block}}$ separates causal texts from non-causal texts clearly
+for every model, with a rank-biserial correlation $r$ of $+0.35$ to $+0.57$ for
+the two MLMs.
+For the same two MLMs, $\sigma$ hardly separates causal texts from non-causal
+texts, with $r$ from $-0.15$ to $+0.05$.
+The separation therefore comes from the reversal of the order of the sentences.
+The ability to separate causal texts from non-causal texts is not evidence of
+an irreversibility of the generation process.
+In addition, the separation by $\Delta_{\mathrm{block}}$ depends on whether a
+leading space is added before tokenization, a choice that lies outside the
+definition of the quantity.
+\end{abstract}
+
+\noindent\textbf{Keywords:} entropy production; language models; time reversal;
+causal order; tokenization; masked diffusion language models
+
+\input{sec1_intro.tex}
+\input{sec2_methods.tex}
+\input{sec3_results.tex}
+\input{sec4_discussion.tex}
+\input{sec5_6.tex}
+
+\section*{Acknowledgements}
+Computation time was provided by the SuperComputer System, Institute for
+Chemical Research, Kyoto University.
+
+During the preparation of this manuscript, the author used Claude Opus 5.5
+(Anthropic) to support the drafting and revision of the English text.
+The author also used Claude Opus 5.5 to support the writing of the analysis and
+verification scripts and of the TikZ code of Fig.~\ref{fig:reversals}.
+The author designed the study and fixed every claim and every term of the
+paper.
+The AI-assisted outputs are the English text of every section, the analysis and
+verification scripts and the TikZ code of Fig.~\ref{fig:reversals}.
+The author reviewed, validated and critically assessed all AI-assisted outputs,
+including every sentence, every number and every script.
+The author validated the scripts by running every step of the verification set
+of the repository (Data, scripts, code, and supplementary information
+availability).
+The author takes full responsibility for the content of the manuscript.
+The use of large language models in the research itself, for the generation
+and the judging of the corpora, is described in Section~\ref{sec:corpus}.
+
+\section*{Funding}
+No funding agency supported the research of this paper.
+
+\section*{Conflict of interest disclosure}
+The author declares no competing interests.
+The authors declare that they comply with the PCI rule of having no financial
+conflicts of interest in relation to the content of the article.
+
+\section*{Data, scripts, code, and supplementary information availability}
+The corpora generated for this paper, the computed values and the code that
+produces every number and Fig.~\ref{fig:r} of this paper are available at
+\url{https://github.com/tagtag/sigma-order}.
+The version used for this paper is release v2.2.0 (commit dbc0ff6) of the
+repository, archived on Zenodo with the DOI
+10.5281/zenodo.25331342~\cite{zenodo2026}.
+The corpora and the published values of Ref.~\cite{sagawa2026} are available
+from \url{https://github.com/taksagawa/Paper2026}.
+
+\begin{appendices}
+\input{appendix.tex}
+\end{appendices}
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\end{document}

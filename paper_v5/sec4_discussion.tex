@@ -1,0 +1,90 @@
+\section{Discussion}
+\label{sec:discussion}
+
+% 日本語の下書き 4 議論 (2026-12-17 承認).  check_english.py passes.
+
+\subsection{Which reversal produces the separation}
+\label{sec:which}
+
+The results of Section~\ref{sec:results} locate the source of the separation.
+The ability to separate causal texts from non-causal texts comes from the
+reversal of the order of the sentences and not from the reversal of the order
+of generation.
+For the same MLM, $\Delta_{\mathrm{block}}$ and $\sigma$ differ only in whether
+the order of the sentences is reversed.
+The quantity $\Delta_{\mathrm{block}}$, which reverses the order of the
+sentences, separates causal texts clearly.
+The quantity $\sigma$, which reverses only the order of generation, hardly
+separates them.
+The separation by $\Delta_{\mathrm{block}}$ thus reflects a property of the
+content of a text: a causal text is more probable in its written order than in
+the reversed order.
+Any model that has learned the language has this property, whether the model
+is autoregressive or an MLM.
+
+In the stochastic thermodynamics of Ref.~\cite{sagawa2026}, time corresponds to
+the order of generation.
+The entropy production therefore concerns the irreversibility of the generation
+process.
+For an autoregressive model, the reverse side of $\Delta_{\mathrm{block}}$ is not
+a process that returns to the initial state.
+Instead, the reverse side generates a different character string from the
+start.
+In $\sigma$, the reversal of the order of generation leaves the token sequence
+unchanged, and almost no separation remains.
+The ability of $\Delta_{\mathrm{block}}$ to separate causal texts from
+non-causal texts is therefore not evidence of an irreversibility of the
+generation process.
+The two quantities agree on the reversal of the order of generation only at the
+level of sentences and not at the level of tokens
+(Sections~\ref{sec:quantities} and~\ref{sec:limitations}).
+
+\subsection{The two open problems of Ref.~\cite{sagawa2026}}
+\label{sec:open}
+
+Ref.~\cite{sagawa2026} states two open problems about the comparison between
+causal texts and non-causal texts.
+In the first open problem, a generation prompt, and not a formal criterion,
+defines which texts are causal texts~\cite[Sec.~V~B]{sagawa2026}.
+In the two new corpora of this paper, a causal graph fixed before generation
+defines each causal text, and two judge models checked the causal graph.
+Because $\Delta_{\mathrm{block}}$ separates causal texts on these corpora as
+well, the separation does not rest on the definition by a generation prompt.
+
+In the second open problem, $\Delta_{\mathrm{block}}$ may mix causal order with
+temporal order and with other properties of the order of the
+sentences~\cite[Sec.~VIII]{sagawa2026}.
+This paper shows that $\Delta_{\mathrm{block}}$ mixes one more pair, the order of
+the sentences and the order of generation, and separates the pair with MLMs.
+The separation lies on the side of the order of the sentences.
+Whether the separation reflects causal order or temporal order is not decided
+by the data of this paper (Section~\ref{sec:limitations}).
+
+\subsection{Dependence on the leading space}
+\label{sec:leading}
+
+Whether $\Delta_{\mathrm{block}}$ shows the separation depends on a detail of
+tokenization.
+The definition of Ref.~\cite{sagawa2026} requires that $x_{\bar{\pi}}$ consist
+of the sentence token sequences of $x_\pi$ in the reversed
+order~\cite[Secs.~IV~D and V]{sagawa2026}.
+Without a leading space, this rearrangement (setting 2A) produces token
+sequences that the tokenizer never outputs.
+The mismatch occurs in every arrangement that does not start with sentence A.
+The causal share then drops to 10\% to 19\% on the corpora of
+Ref.~\cite{sagawa2026} and to 0\% to 21\% on the two new corpora.
+A tokenization of the rearranged character string (setting 2B) has no mismatch
+and keeps the separation.
+In setting 2B, however, $x_{\bar{\pi}}$ is not the reversal of the sentence token
+sequences of $x_\pi$, so that setting 2B does not compute the quantity of
+Ref.~\cite{sagawa2026}.
+The leading space lies outside the definition of the quantity.
+Ref.~\cite{sagawa2026} adds the leading space to preserve the space between
+sentences~\cite[App.~B~4 and App.~C]{sagawa2026}, but does not report how much
+the leading space changes the results.
+
+The first version of this paper~\cite{taguchi2026v1} used setting 2A and reached
+the opposite conclusion, and the first version has been withdrawn.
+The value of $\sigma$ for the written arrangement needs no rearrangement and is
+therefore not affected by the choice.
+Appendix~\ref{app:tokenization} gives the details.

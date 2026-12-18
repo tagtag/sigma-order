@@ -1,0 +1,206 @@
+\section{Quantities and data}
+\label{sec:method}
+
+% 日本語の下書き 2 方法 (2026-12-17 承認).  check_english.py passes.
+
+\subsection{Arrangements and token sequences}
+\label{sec:arrangements}
+
+The four sentences of a written text are named sentences A, B, C and D in the
+order in which they appear.
+An arrangement $\pi$ is an order of the four sentences, and each written text
+has $4! = 24$ arrangements.
+The reversed arrangement $\bar{\pi}$ lists the sentences of $\pi$ in the
+opposite order.
+The reversed arrangement of the written arrangement A B C D is D C B A.
+
+The token sequence $x_\pi$ of an arrangement $\pi$ is constructed as in
+Ref.~\cite{sagawa2026}.
+A leading space is added to the written text before tokenization, and the token
+sequence is split into four sentence token sequences at the sentence
+boundaries.
+The four sentence token sequences are then joined in the order $\pi$.
+With the leading space, $x_\pi$ equals the tokenizer output for the four
+sentences arranged in the order $\pi$.
+The equality holds for every arrangement of every written text of the seven
+corpora (Appendix~\ref{app:tokenization}).
+The number $L$ is the number of tokens in the token sequence of the written
+arrangement.
+
+\subsection{Log-probabilities}
+\label{sec:logprob}
+
+An autoregressive model assigns to a token sequence
+$x = (x_1, \ldots, x_n)$ the log-probability
+\begin{equation}
+\log P(x) \;=\; \sum_{k=1}^{n} \log P(x_k \mid x_1, \ldots, x_{k-1}),
+\label{eq:arlogp}
+\end{equation}
+with a fixed initial context token before $x_1$, as in
+Ref.~\cite[App.~B~1 and App.~C]{sagawa2026}.
+A masked language model (MLM) computes a log-probability of $x$ by unmasking
+its $n$ tokens one at a time.
+The computation starts from the token sequence in which all $n$ tokens are
+masked.
+At each step, the MLM predicts the token at the next position of the unmasking
+order from the tokens already unmasked.
+The token at that position is then set to the actual token of $x$.
+The log-probability is the sum of the $n$ logarithms of the predicted
+probabilities of the actual tokens.
+Left-to-right unmasking uses the unmasking order $1, 2, \ldots, n$ and gives
+$\log P_{\mathrm{l2r}}(x)$.
+Right-to-left unmasking uses the unmasking order $n, n-1, \ldots, 1$ and gives
+$\log P_{\mathrm{r2l}}(x)$.
+
+\subsection{The two quantities and the two reversals}
+\label{sec:quantities}
+
+For an arrangement $\pi$,
+\begin{equation}
+\Delta_{\mathrm{block}}(\pi) \;=\;
+\frac{\log P(x_\pi) - \log P(x_{\bar{\pi}})}{L},
+\label{eq:dblock-pi}
+\end{equation}
+so that $\Delta_{\mathrm{block}}(\bar{\pi}) = -\Delta_{\mathrm{block}}(\pi)$.
+For an MLM, $\log P$ in Eq.~\eqref{eq:dblock-pi} is $\log P_{\mathrm{l2r}}$,
+because left-to-right unmasking corresponds to the generation of an
+autoregressive model.
+For an MLM and an arrangement $\pi$,
+\begin{equation}
+\sigma(x_\pi) \;=\;
+\frac{\log P_{\mathrm{l2r}}(x_\pi) - \log P_{\mathrm{r2l}}(x_\pi)}{L}.
+\label{eq:sigma}
+\end{equation}
+
+The two quantities differ in what they reverse (Fig.~\ref{fig:reversals}).
+In $\Delta_{\mathrm{block}}$, the sentences are generated in the reversed order
+only because they also stand in the reversed order in the token sequence
+$x_{\bar{\pi}}$.
+In $\sigma$, the token sequence stays the same, and only the order of
+generation is reversed.
+At the level of sentences, both quantities compare a generation that starts
+with the first sentence of $\pi$ with a generation that starts with the last
+sentence of $\pi$.
+At the level of tokens, the two quantities differ: under right-to-left
+unmasking, the tokens within each sentence are also generated from right to
+left.
+Appendix~\ref{app:sigma} discusses the value of $\sigma$ for an MLM whose
+conditional probabilities come from one joint distribution.
+
+\begin{figure}[t]
+\centering
+\input{fig1_reversals.tex}
+\caption{The two reversals.
+(a) $\Delta_{\mathrm{block}}$ compares the generation of $x_\pi$ for the
+arrangement $\pi$ = A B C D with the generation of $x_{\bar{\pi}}$ (D C B A).
+For an MLM, both generations use left-to-right unmasking.
+Both the order of generation and the order of the sentences in the token
+sequence are reversed.
+(b) $\sigma$ compares left-to-right unmasking and right-to-left unmasking of
+the same token sequence $x_\pi$.
+Only the order of generation is reversed.
+The boxes show the sentences in the order in which they stand in the token
+sequence.
+The circled numbers give the order in which the sentences are generated, and
+the arrows give the direction of generation.}
+\label{fig:reversals}
+\end{figure}
+
+\subsection{Measures of separation}
+\label{sec:measures}
+
+The separation is measured within each written text.
+For each written text, the midrank of the written arrangement among the 24
+values of a quantity is
+\begin{equation}
+m \;=\; \frac{n_{<} + \tfrac{1}{2}\,n_{=}}{24},
+\label{eq:midrank}
+\end{equation}
+where $n_{<}$ counts the arrangements with a smaller value than the written
+arrangement, and $n_{=}$ counts the arrangements with an equal value, including
+the written arrangement itself.
+A midrank of 0.5 is the middle of the 24 values.
+The rank-biserial correlation $r$ compares the midrank between causal texts and
+non-causal texts, as in Ref.~\cite{sagawa2026}, and the $p$-value comes from
+the two-sided Mann--Whitney $U$ test.
+A positive value of $r$ means that the written arrangement tends to rank higher
+in causal texts.
+Because the same measure applies to $\Delta_{\mathrm{block}}$ and $\sigma$, the
+main comparisons of this paper use $r$.
+
+For the autoregressive models on the corpora of Ref.~\cite{sagawa2026}, this
+paper also reports the causal share, which allows a comparison with the first
+version of this paper~\cite{taguchi2026v1}.
+The authored component is the median midrank of non-causal texts minus 0.5.
+The causal component is the median midrank of causal texts minus the median
+midrank of non-causal texts.
+The causal share is the causal component divided by the sum of the two
+components, and the medians over the five corpora of Ref.~\cite{sagawa2026}
+enter the causal share.
+
+\subsection{Corpora}
+\label{sec:corpus}
+
+This paper uses seven corpora with 1847 written texts in total, each written
+text consisting of four sentences.
+The five corpora of Ref.~\cite{sagawa2026} come from five large language models,
+each of which generated 100 causal texts and 100 non-causal texts from the same
+generation prompt~\cite[Sec.~V~B]{sagawa2026}.
+The Claude--Gemini corpus has 338 causal texts and 350 non-causal texts, and
+the ChatGPT corpus has 79 causal texts and 80 non-causal texts.
+For these two corpora, a causal graph was fixed before generation.
+The causal graph is the chain graph A$\to$B$\to$C$\to$D for a causal text and
+the empty graph for a non-causal text.
+Two judge models checked that the causal graph of every written text agrees with
+the causal graph fixed before generation.
+The judge models came from companies whose large language models did not
+generate the written text.
+Appendix~\ref{app:corpora} describes the generation and the judging.
+Appendix~\ref{app:power} gives the reasons for the sample sizes and the
+smallest detectable $r$, which is 0.10 to 0.26.
+
+\subsection{Models}
+\label{sec:models}
+
+The autoregressive models are gpt2, gpt2-medium, gpt2-large and
+gpt2-xl~\cite{gpt2}, and Qwen3-4B-Base~\cite{qwen3}
+(Table~\ref{tab:models}).
+Ref.~\cite{sagawa2026} uses gpt2 and Qwen3-4B-Base.
+The MLMs are LLaDA-8B-Base~\cite{llada} and iLLaDA-8B-Base~\cite{illada}.
+Their training masks a fraction of the tokens that ranges over all values from
+0 to 1~\cite{llada,illada}.
+Every step of left-to-right unmasking and right-to-left unmasking therefore
+lies within the range of their training.
+Appendix~\ref{app:bert} gives the results of bert-base-uncased~\cite{bert},
+whose training masks 15\% of the tokens.
+
+\begin{table}[t]
+\centering
+\caption{Models of this paper.
+The autoregressive models and bert-base-uncased compute log-probabilities in
+32-bit floating point, and LLaDA-8B-Base and iLLaDA-8B-Base in bfloat16.}
+\label{tab:models}
+\small
+\begin{tabular}{llrl}
+\hline
+Model & Kind & Parameters & Quantities \\
+\hline
+gpt2 & autoregressive & 124 million & $\Delta_{\mathrm{block}}$ \\
+gpt2-medium & autoregressive & 355 million & $\Delta_{\mathrm{block}}$ \\
+gpt2-large & autoregressive & 774 million & $\Delta_{\mathrm{block}}$ \\
+gpt2-xl & autoregressive & 1.5 billion & $\Delta_{\mathrm{block}}$ \\
+Qwen3-4B-Base & autoregressive & 4.0 billion & $\Delta_{\mathrm{block}}$ \\
+LLaDA-8B-Base & MLM & 8 billion & $\Delta_{\mathrm{block}}$, $\sigma$ \\
+iLLaDA-8B-Base & MLM & 8 billion & $\Delta_{\mathrm{block}}$, $\sigma$ \\
+bert-base-uncased & MLM & 110 million & $\Delta_{\mathrm{block}}$, $\sigma$ (Appendix~\ref{app:bert}) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Reproducibility}
+\label{sec:repro}
+
+The corpora, the computed values and the code are available
+online~\cite{zenodo2026}.
+A single script reproduces every number of this paper and writes one log for
+each step.

@@ -1,0 +1,133 @@
+\section{Introduction}
+\label{sec:introduction}
+
+% 日本語の下書き 1 序論 (2026-12-17 承認).  check_english.py passes.
+
+Entropy production measures the irreversibility of a stochastic process.
+In stochastic thermodynamics, the entropy production of a trajectory compares
+the probability of the trajectory with the probability of its time-reversed
+trajectory~\cite{seifert2012}.
+Language also has a direction in time.
+Language models trained to predict the next token reach a slightly lower
+log-perplexity than language models trained to predict the previous
+token~\cite{papadopoulos2024}.
+Ref.~\cite{sagawa2026} brings the two ideas together.
+
+Ref.~\cite{sagawa2026} develops stochastic thermodynamics for autoregressive
+generative models and defines the entropy production of a token sequence.
+This paper calls the autoregressive generative models of
+Ref.~\cite{sagawa2026} autoregressive models.
+The block-level entropy production reverses the order of the sentences of a
+text, and Ref.~\cite{sagawa2026} evaluates it on externally prepared
+texts~\cite[Sec.~V~B]{sagawa2026}.
+The values are larger for causal texts than for non-causal texts.
+In a causal text, each sentence states a consequence of the preceding
+sentence, whereas in a non-causal text the order of the sentences carries no
+causal relation.
+Ref.~\cite{sagawa2026} regards this finding as a first step toward probing the
+temporal order or the causal order of the events that a text
+describes~\cite[Sec.~I]{sagawa2026}.
+
+Consider a written text of four sentences, named sentences A, B, C and D in the
+order in which they appear.
+Let $x$ be the token sequence of the written arrangement A B C D, and let
+$\tilde{x}$ be the token sequence of the reversed arrangement D C B A.
+The quantity
+\begin{equation}
+\Delta_{\mathrm{block}} \;=\; \frac{\log P(x) - \log P(\tilde{x})}{L}
+\label{eq:dblock}
+\end{equation}
+compares the log-probabilities of the two token sequences, where $L$ is the
+number of tokens in $x$.
+For the written arrangement, $L\,\Delta_{\mathrm{block}}$ is the block-level
+entropy production of Ref.~\cite{sagawa2026}.
+
+The quantity $\Delta_{\mathrm{block}}$ compares the generation of the sentences
+in the order A B C D with their generation in the order D C B A.
+An autoregressive model generates tokens only from left to right.
+It can therefore generate sentence D first only by placing sentence D at the
+start of the token sequence.
+In $\Delta_{\mathrm{block}}$, the reversal of the order of generation thus comes
+with the reversal of the order of the sentences in the token sequence.
+The quantity $\Delta_{\mathrm{block}}$ mixes these two reversals.
+In the stochastic thermodynamics of Ref.~\cite{sagawa2026}, time corresponds to
+the order of generation.
+Whether the separation of causal texts from non-causal texts can be read as an
+entropy production therefore depends on which of the two reversals produces
+the separation.
+
+This paper separates the two reversals with two masked diffusion language
+models, LLaDA-8B-Base~\cite{llada} and iLLaDA-8B-Base~\cite{illada}.
+A masked language model (MLM) computes the log-probability of a token sequence
+by unmasking its tokens one at a time.
+The computation starts from the token sequence in which all tokens are masked,
+and the unmasking order can be chosen freely.
+Under left-to-right unmasking, each token is conditioned on the same tokens as
+in an autoregressive model.
+Under right-to-left unmasking, the same token sequence is generated in the
+reversed order of generation.
+The quantity $\sigma$ compares these two log-probabilities of one token
+sequence, and therefore reverses only the order of generation.
+By contrast, $\Delta_{\mathrm{block}}$ of the same MLM, computed with
+left-to-right unmasking, contains both reversals (Fig.~\ref{fig:reversals}).
+
+The separation is measured within each written text.
+For each written text, a quantity is computed for all $4! = 24$ arrangements of
+the four sentences.
+The midrank of the written arrangement among the 24 values is then compared
+between causal texts and non-causal texts.
+The comparison uses the five corpora of Ref.~\cite{sagawa2026}, with 1000
+written texts, and two new corpora, the Claude--Gemini corpus and the ChatGPT
+corpus.
+In the two new corpora, a causal graph fixed before generation defines each
+causal text, and two judge models checked every written text.
+The judge models came from companies whose large language models did not
+generate the written text.
+
+The results are the following.
+\begin{enumerate}
+\item
+The values of $\Delta_{\mathrm{block}}$ for the written arrangement reproduce
+all 1000 published values of Ref.~\cite{sagawa2026}.
+\item
+For five autoregressive models, $\Delta_{\mathrm{block}}$ separates causal texts
+from non-causal texts clearly.
+The causal share is 71\% to 93\% on the corpora of Ref.~\cite{sagawa2026}, and
+the separation holds on the two new corpora.
+\item
+For LLaDA-8B-Base and iLLaDA-8B-Base, $\Delta_{\mathrm{block}}$ separates causal
+texts from non-causal texts as clearly as for the autoregressive models.
+The rank-biserial correlation $r$ of the midrank is $+0.35$ to $+0.57$.
+\item
+For the same two MLMs, $\sigma$ hardly separates causal texts from non-causal
+texts, with $r$ from $-0.15$ to $+0.05$.
+\item
+The separation therefore comes from the reversal of the order of the sentences
+and not from the reversal of the order of generation.
+The ability to separate causal texts from non-causal texts is not evidence of
+an irreversibility of the generation process.
+\item
+Without the leading space that Ref.~\cite{sagawa2026} adds before
+tokenization, the separation by $\Delta_{\mathrm{block}}$ largely disappears.
+The causal share is then 10\% to 19\% instead of 71\% to 93\% on the corpora of
+Ref.~\cite{sagawa2026}, and 0\% to 21\% on the two new corpora.
+\end{enumerate}
+
+The values of $\Delta_{\mathrm{block}}$ depend on how the token sequences are
+constructed.
+As in Ref.~\cite{sagawa2026}, this paper adds a leading space before
+tokenization.
+Without the leading space, the rearrangement of the sentence token sequences
+that the definition of Ref.~\cite{sagawa2026} requires produces token sequences
+that the tokenizer never outputs (result~6).
+The first version of this paper~\cite{taguchi2026v1} computed
+$\Delta_{\mathrm{block}}$ in this way and reached the opposite conclusion
+(Section~\ref{sec:leading} and Appendix~\ref{app:tokenization}).
+
+Section~\ref{sec:method} defines the quantities and describes the data, and
+Section~\ref{sec:results} gives the results.
+Section~\ref{sec:discussion} discusses which reversal produces the separation
+and how the results relate to the two open problems of
+Ref.~\cite{sagawa2026}.
+Section~\ref{sec:limitations} states the limitations, and
+Section~\ref{sec:conclusions} concludes.

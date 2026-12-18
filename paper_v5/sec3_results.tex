@@ -1,0 +1,137 @@
+\section{Results}
+\label{sec:results}
+
+% 日本語の下書き 3 結果 (2026-12-17 承認).  Numbers: correction/logs 20, 30, 31,
+% 42, 43, 45, 52.  check_english.py passes.
+
+\subsection{$\Delta_{\mathrm{block}}$ of the autoregressive models}
+\label{sec:delta}
+
+For the autoregressive models, $\Delta_{\mathrm{block}}$ separates causal texts
+from non-causal texts clearly in every corpus.
+As a check of the construction, the values of $\Delta_{\mathrm{block}}$ for the
+written arrangement agree with the 1000 values published by
+Ref.~\cite{sagawa2026}.
+The largest difference is $2.4 \times 10^{-5}$ for gpt2 and
+$7.7 \times 10^{-3}$ for Qwen3-4B-Base (Appendix~\ref{app:reproduction}).
+
+On the corpora of Ref.~\cite{sagawa2026}, the causal share is 71\% to 93\% for
+the five autoregressive models (Table~\ref{tab:delta}).
+Over the five corpora, the median midrank of non-causal texts is 0.52 to 0.60,
+close to the middle, whereas that of causal texts is 0.73 to 0.81.
+With the five corpora pooled, $r$ is $+0.25$ to $+0.43$ (Fig.~\ref{fig:r}).
+The separation also holds on the two new corpora, whose causal texts are
+defined by causal graphs.
+The value of $r$ is $+0.14$ to $+0.27$ on the Claude--Gemini corpus and $+0.33$
+to $+0.46$ on the ChatGPT corpus, and every comparison is significant.
+On the two new corpora, the value of $\Delta_{\mathrm{block}}$ for the written
+arrangement itself has a median close to zero for non-causal texts, from
+$-0.014$ to $+0.028$.
+For causal texts, the median is positive, from $+0.029$ to $+0.123$.
+
+\begin{table}[t]
+\centering
+\caption{$\Delta_{\mathrm{block}}$ of the autoregressive models.
+For the corpora of Ref.~\cite{sagawa2026}, the authored component, the causal
+component and the causal share are medians over the five corpora
+(Section~\ref{sec:measures}).
+For the two new corpora, $r$ compares the midrank of the written arrangement
+between causal texts and non-causal texts.
+The $p$-value of the two-sided Mann--Whitney $U$ test is in parentheses.}
+\label{tab:delta}
+\small
+\begin{tabular}{lrrrll}
+\hline
+ & \multicolumn{3}{c}{Corpora of Ref.~\cite{sagawa2026}} &
+ Claude--Gemini corpus & ChatGPT corpus \\
+Model & authored & causal & share & $r$ ($p$) & $r$ ($p$) \\
+\hline
+gpt2 & $+0.062$ & $+0.187$ & 75\% & $+0.14$ ($1.5\times10^{-3}$) & $+0.33$ ($3.8\times10^{-4}$) \\
+gpt2-medium & $+0.062$ & $+0.208$ & 77\% & $+0.19$ ($1.1\times10^{-5}$) & $+0.46$ ($5.3\times10^{-7}$) \\
+gpt2-large & $+0.062$ & $+0.250$ & 80\% & $+0.27$ ($1.3\times10^{-9}$) & $+0.41$ ($9.0\times10^{-6}$) \\
+gpt2-xl & $+0.104$ & $+0.250$ & 71\% & $+0.23$ ($1.1\times10^{-7}$) & $+0.33$ ($3.7\times10^{-4}$) \\
+Qwen3-4B-Base & $+0.021$ & $+0.292$ & 93\% & $+0.27$ ($5.3\times10^{-10}$) & $+0.45$ ($1.1\times10^{-6}$) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{$\Delta_{\mathrm{block}}$ of the MLMs}
+\label{sec:mlmdelta}
+
+For LLaDA-8B-Base and iLLaDA-8B-Base, $\Delta_{\mathrm{block}}$ with
+left-to-right unmasking separates causal texts from non-causal texts as clearly
+as for the autoregressive models, or more clearly.
+For LLaDA-8B-Base, $r$ is $+0.37$ on the Claude--Gemini corpus, $+0.57$ on the
+ChatGPT corpus and $+0.45$ on the five corpora of Ref.~\cite{sagawa2026} pooled
+(Table~\ref{tab:mlm}).
+For iLLaDA-8B-Base, the corresponding values are $+0.35$, $+0.51$ and $+0.41$.
+Every $p$-value is below $10^{-7}$.
+The MLMs differ from the autoregressive models in their training and in their
+generation, yet $\Delta_{\mathrm{block}}$, which contains both reversals,
+separates causal texts in the same way.
+
+\subsection{$\sigma$ of the MLMs}
+\label{sec:sigma}
+
+For the same two MLMs, $\sigma$ hardly separates causal texts from non-causal
+texts.
+The value of $r$ is $+0.05$, $-0.07$ and $-0.10$ for LLaDA-8B-Base, and $-0.05$,
+$-0.15$ and $-0.08$ for iLLaDA-8B-Base (Table~\ref{tab:mlm}).
+Only two of the six comparisons are significant, both on the corpora of
+Ref.~\cite{sagawa2026} ($p = 0.005$ and $p = 0.036$), and both have a negative
+sign.
+Within the 24 arrangements, causal texts show a small bias that non-causal texts
+do not show.
+A test fixed before the computation for iLLaDA-8B-Base supports the bias in the
+pooled data, but the effect is small: 0.308 against the chance level of 1/3
+(Appendix~\ref{app:sigma}).
+
+\begin{table}[t]
+\centering
+\caption{$\Delta_{\mathrm{block}}$ and $\sigma$ of the two MLMs.
+The table gives $r$ for the midrank of the written arrangement, with the
+$p$-value of the two-sided Mann--Whitney $U$ test in parentheses.
+The column for Ref.~\cite{sagawa2026} pools the five corpora of
+Ref.~\cite{sagawa2026}.}
+\label{tab:mlm}
+\small
+\begin{tabular}{lllll}
+\hline
+Model & Quantity & Claude--Gemini corpus & ChatGPT corpus & Corpora of Ref.~\cite{sagawa2026} \\
+\hline
+LLaDA-8B-Base & $\Delta_{\mathrm{block}}$ & $+0.37$ ($6.0\times10^{-17}$) & $+0.57$ ($6.8\times10^{-10}$) & $+0.45$ ($5.2\times10^{-35}$) \\
+ & $\sigma$ & $+0.05$ ($0.30$) & $-0.07$ ($0.46$) & $-0.10$ ($4.8\times10^{-3}$) \\
+iLLaDA-8B-Base & $\Delta_{\mathrm{block}}$ & $+0.35$ ($8.6\times10^{-16}$) & $+0.51$ ($2.5\times10^{-8}$) & $+0.41$ ($3.0\times10^{-29}$) \\
+ & $\sigma$ & $-0.05$ ($0.22$) & $-0.15$ ($0.10$) & $-0.08$ ($0.036$) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{$\Delta_{\mathrm{block}}$ and $\sigma$ of the same models}
+\label{sec:compare}
+
+Figure~\ref{fig:r} places $r$ for $\Delta_{\mathrm{block}}$ and $r$ for $\sigma$
+side by side for every model and corpus group.
+For LLaDA-8B-Base and iLLaDA-8B-Base, both quantities use the same written
+texts, the same token sequences and the same left-to-right log-probabilities.
+Nevertheless, $r$ is $+0.35$ to $+0.57$ for $\Delta_{\mathrm{block}}$ and
+$-0.15$ to $+0.05$ for $\sigma$.
+The separation therefore appears exactly when the order of the sentences is
+reversed.
+
+\begin{figure}[t]
+\centering
+\includegraphics{fig2_r.pdf}
+\caption{Rank-biserial correlation $r$ of the midrank of the written
+arrangement between causal texts and non-causal texts.
+The three panels are the Claude--Gemini corpus (338 causal and 350 non-causal
+texts), the ChatGPT corpus (79 and 80) and the five corpora of
+Ref.~\cite{sagawa2026} pooled (500 and 500).
+Filled circles show $\Delta_{\mathrm{block}}$ of the five autoregressive models
+and of the two MLMs, and open triangles show $\sigma$ of the two MLMs.
+All values are for setting~1.
+The bars are 95\% bootstrap confidence intervals from 2000 replicates.
+In each replicate, the causal texts and the non-causal texts of each corpus are
+resampled separately.}
+\label{fig:r}
+\end{figure}

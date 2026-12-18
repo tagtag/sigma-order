@@ -59,7 +59,9 @@ generation. The paper separates the two reversals with masked language models.
   reversals. Figure 2 adds 95% bootstrap confidence intervals and the
   rank-biserial correlation of the five autoregressive models on the five
   corpora of Ref. [1] pooled (step `70_fig_r` of `correction/`). The other
-  numbers of version 5 are the numbers of version 4.
+  numbers of version 5 are the numbers of version 4. The source of version 5
+  is in `paper_v5/`, with a PDF that has line numbers; the version on arXiv
+  has no line numbers.
 
 The README of version 1 is kept as `README_v1.md`, and the material of version
 1 is kept in `paper/` and `bert-affinity/` as a record. The numbers of versions
@@ -105,6 +107,18 @@ paper_v4/
   elsarticle-template-num-names.tex   source of the paper (version 4)
   refs.bib                            bibliography
   LLM_paper_v4_line_numbers.pdf       version 4 with line numbers
+paper_v5/
+  main.tex                            source of the paper (version 5)
+  sec1_intro.tex                      Section 1
+  sec2_methods.tex                    Section 2
+  sec3_results.tex                    Section 3
+  sec4_discussion.tex                 Section 4
+  sec5_6.tex                          Sections 5 and 6
+  appendix.tex                        Appendices A to F
+  fig1_reversals.tex                  Figure 1 (TikZ)
+  fig2_r.pdf                          Figure 2, made by step 70_fig_r of correction/
+  refs.bib                            bibliography
+  LLM_paper_v5_line_numbers.pdf       version 5 with line numbers
 order-intervention/
   block_order_pll.py     block-level quantity over all arrangements
   block_sigma_fb.py      sigma of a masked language model
